@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-11-28T10:10:41Z",
+  "generated_at": "2026-11-28T22:10:05Z",
   "summaries": {
-    "a669c0178822": {
-      "resumen": "OncLive presenta su quiz semanal de noticias (11/27/2026), un repaso en formato de preguntas y respuestas con las actualizaciones más relevantes de la semana en cáncer de mama, tumor del estroma gastrointestinal (GIST), mieloma múltiple y leucemia mieloide aguda (LMA). Sirve como resumen rápido de lo más destacado publicado en estas áreas durante la semana.",
-      "destacado": false
-    },
-    "6633f881407e": {
-      "resumen": "OncLive presenta un caso clínico comentado por especialistas sobre cómo planificar el tratamiento con células T con receptor de antígeno quimérico (CAR-T) en la leucemia linfocítica crónica (LLC) recaída o refractaria. Sirve para entender, a través de un caso real, los criterios prácticos que guían la indicación de esta terapia celular en la LLC.",
-      "destacado": false
-    },
-    "6b46e7c70b66": {
-      "resumen": "OncLive repasa los datos de supervivencia global del estudio DESTINY-Lung04 y cómo secuenciar los tratamientos en el cáncer de pulmón de células no pequeñas (NSCLC, por su sigla en inglés) con mutación en HER2. Interesa porque este subtipo molecular tiene opciones terapéuticas dirigidas en expansión, como el anticuerpo conjugado trastuzumab deruxtecan.",
+    "bb580c74fe75": {
+      "resumen": "Cosibelimab es un anticuerpo inhibidor de punto de control inmunitario dirigido contra PD-L1 (ligando de muerte programada 1), usado en el carcinoma escamoso cutáneo (CSCC, por su sigla en inglés) avanzado. OncLive reporta datos de seguimiento a largo plazo que ampliarían las opciones dentro de esta clase de fármacos para esta enfermedad, consolidando una alternativa más de inmunoterapia para un tumor de piel con buena respuesta a estos agentes.",
       "destacado": false,
-      "analisis": "Diseño: Comentario de expertos de OncLive sobre el estudio DESTINY-Lung04, un ensayo clínico que evalúa trastuzumab deruxtecan (un anticuerpo conjugado a quimioterapia dirigido contra HER2) en cáncer de pulmón de células no pequeñas (NSCLC) con mutación en HER2; no se trata del artículo primario, sino de una discusión de sus datos de supervivencia global y de secuenciación de tratamiento.\nPoblación: Pacientes con NSCLC HER2-mutante, previamente tratados, en los que se discute dónde ubicar la terapia dirigida dentro de la secuencia de tratamiento.\nIntervención: Trastuzumab deruxtecan frente a las alternativas estándar de tratamiento según línea de terapia.\nResultados: No disponibles; el artículo es un comentario de expertos y no se pudo acceder al estudio primario ni a cifras concretas de supervivencia global.\nLimitaciones: Al tratarse de un análisis periodístico/de expertos y no del artículo original, no permite verificar los datos estadísticos ni el diseño metodológico del ensayo.\nMensaje: Confirma a trastuzumab deruxtecan como pieza central del tratamiento del NSCLC HER2-mutante, con el debate clínico centrado ahora en cuándo y en qué orden usarlo respecto de otras líneas.\nNota: análisis sin acceso al abstract."
+      "analisis": "Diseño: Nota de OncLive sobre datos de seguimiento a largo plazo de un estudio con cosibelimab, un anticuerpo anti-PD-L1 (ligando de muerte programada 1); sin acceso al abstract no se puede precisar la fase del ensayo, la aleatorización, el cegamiento ni la cantidad de centros y de pacientes.\nPoblación: Pacientes con carcinoma escamoso cutáneo (CSCC) localmente avanzado o metastásico, probablemente sin opción de cirugía o radioterapia curativa.\nIntervención: Cosibelimab (inhibidor de punto de control PD-L1) en monoterapia; no se especifica comparador en el título.\nResultados: No disponibles; no se pudo acceder al abstract con las cifras de tasa de respuesta, duración de la respuesta o supervivencia a largo plazo.\nLimitaciones: Sin el texto completo no se puede evaluar la magnitud ni la durabilidad del beneficio, ni el perfil de toxicidad a largo plazo.\nMensaje: Si se confirma, estos datos a largo plazo reforzarían a cosibelimab como alternativa consolidada dentro de los inhibidores de punto de control para el CSCC avanzado, ampliando las opciones terapéuticas en esta población.\nNota: análisis sin acceso al abstract."
+    },
+    "0eaa1cada059": {
+      "resumen": "OncLive reúne en \"The OncFive\" los cinco artículos más relevantes de oncología publicados durante la semana del 22 de noviembre. Sirve como resumen rápido de lo más destacado de la semana, sin profundizar en un estudio en particular.",
+      "destacado": false
+    },
+    "c201a0e87197": {
+      "resumen": "OncLive repasa cómo manejar la toxicidad ocular (queratopatía) asociada al uso de belantamab mafodotin, un anticuerpo conjugado dirigido contra BCMA (antígeno de maduración de células B) usado en el mieloma múltiple recaído o refractario. Es útil porque este efecto adverso es frecuente con esta terapia y su manejo adecuado permite mantener el tratamiento.",
+      "destacado": false
     },
     "c1f4d20d5df3": {
       "resumen": "La FDA (agencia regulatoria de medicamentos de Estados Unidos) otorgó la aprobación acelerada a la combinación de amivantamab e hialuronidasa para el carcinoma escamoso de cabeza y cuello (HNSCC, por su sigla en inglés) ya tratado previamente. Es relevante porque suma una opción de tratamiento dirigido para un tumor con pocas alternativas eficaces luego de la primera línea.",
@@ -51,44 +51,38 @@
     "2213893d8bf3": {
       "resumen": "Vogue presenta la colección Pre-Fall 2027 de Alexander McQueen."
     },
-    "fe2297266988": {
-      "resumen": "Cosmopolitan reúne cinco peinados vistos en las pasarelas que marcarán tendencia esta Navidad."
+    "613045a32fed": {
+      "resumen": "El País analiza cómo las tendencias de la moda colombiana están ganando terreno en el mercado de Estados Unidos."
     },
-    "e185548f7182": {
-      "resumen": "ELLE repasa las tendencias de maquillaje 2027 que rejuvenecen el rostro: sombras en tonos burdeos, colorete alto y labios difuminados."
+    "d7961e25b1dc": {
+      "resumen": "Vogue México elige seis blusas de inspiración ochentosa de H&M que volvieron a imponerse esta temporada de otoño-invierno."
     },
-    "263d31b0496c": {
-      "resumen": "HSB Noticias repasa las tendencias de moda para climas cálidos en Colombia, para hombres y mujeres, de cara a 2026."
+    "d40ccbe9db14": {
+      "resumen": "Vogue México propone zapatos de taco en colores elegantes, al estilo de la reina Letizia, para combinar con faldas, pantalones y vestidos en diciembre."
     },
-    "bc803c46e044": {
-      "resumen": "Vogue México repasa los mejores momentos del evento Espacio Vogue Holiday 2026."
+    "afd1bdcf601b": {
+      "resumen": "Telva describe la nueva tendencia que convierte el desgaste, las arrugas y las manchas en un signo de distinción dentro de la moda."
     },
-    "5fb04aa56fa2": {
-      "resumen": "Vogue México propone camperas abrigadas y elegantes para combinar con jeans, pantalones y faldas este otoño-invierno 2026."
+    "d817e2d2e877": {
+      "resumen": "El Generacional repasa la historia del tartán, el estampado de cuadros escocés que marca tendencia desde hace siglos."
     },
-    "f0b15b379154": {
-      "resumen": "Vogue México recomienda qué productos de belleza coreana (K-Beauty) comprar antes de que termine 2026 y dónde conseguirlos."
+    "3678313099cc": {
+      "resumen": "Reforma invita a redescubrir las prendas de la generación de las abuelas como fuente de inspiración para vestir hoy."
     },
-    "42bcbce31e65": {
-      "resumen": "El guitarrista flamenco Yerai Cortés agregó una segunda fecha en Buenos Aires después de agotar las entradas de su primer show."
+    "7e279f029093": {
+      "resumen": "Sergio Lapegüe y Bochi se despidieron con emoción del periodista Javier Lozano, a quien habían elegido padrino de su hijo."
     },
-    "d9c70dd0ecf4": {
-      "resumen": "La banda Los Caballeros de la Quema se presenta en el Teatro Vorterix."
+    "7be8bcb90cb9": {
+      "resumen": "Una selección del cine fantástico y de terror exhibido en los festivales de Sitges y Biarritz llega a Buenos Aires con funciones gratuitas."
     },
-    "78a416cafb9f": {
-      "resumen": "Avanza en la provincia de Buenos Aires un proyecto de ley que impediría el ingreso a recitales y partidos deportivos a quienes adeudan la cuota alimentaria."
+    "b7f73e3fb6cc": {
+      "resumen": "Francisco Leiva estrena \"Hôtel Buenos Aires\", una puesta escénica a gran escala que combina tango, teatro y memoria."
     },
-    "5515f4f2ef82": {
-      "resumen": "El espacio Teatro Acción estrena una nueva obra en Buenos Aires."
+    "85a04523dfdd": {
+      "resumen": "Canal26 presenta un pueblo bonaerense de 120 años y apenas 1.902 habitantes, con un teatro centenario, que lleva el nombre de un prócer que acompañó a San Martín."
     },
-    "976d44421bbd": {
-      "resumen": "Cinco propuestas gratuitas para disfrutar en Buenos Aires este fin de semana, de cara al cierre de noviembre."
-    },
-    "4062c1f45d51": {
-      "resumen": "Trece restaurantes de Buenos Aires y el Gran Buenos Aires para recorrer regiones, cepas y bodegas en el Día Nacional del Vino Argentino."
-    },
-    "9e076d3eb21c": {
-      "resumen": "Una agenda con más de 60 planes para el fin de semana del 27 al 29 de noviembre en Buenos Aires: recitales, teatro, cine, muestras y propuestas gratuitas."
+    "ba2a1896b2bd": {
+      "resumen": "La obra \"Hôtel Buenos Aires\" combina tango, teatro y memoria en una propuesta escénica porteña."
     },
     "b5dbbd8bf066": {
       "resumen": "Hasta el 29 de noviembre, los restaurantes coreanos de Buenos Aires celebran la Semana del Kimchi."
@@ -98,6 +92,15 @@
     },
     "3ca1d6eb4faa": {
       "resumen": "Más de 60 planes entre recitales y teatro para hacer este fin de semana en Buenos Aires."
+    },
+    "34c732213bf4": {
+      "resumen": "Clarín propone más de 60 planes para el fin de semana del 27 al 29 de noviembre en Buenos Aires, entre recitales, teatro, cine y actividades gratuitas."
+    },
+    "976d44421bbd": {
+      "resumen": "Cinco propuestas gratuitas para disfrutar en Buenos Aires este fin de semana, de cara al cierre de noviembre."
+    },
+    "d62227822471": {
+      "resumen": "Revista OHLALÁ! cuenta dónde vivir una experiencia navideña ambientada en Harry Potter, de forma gratuita, en Buenos Aires."
     }
   }
 }
