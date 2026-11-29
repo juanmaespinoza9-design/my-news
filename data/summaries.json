@@ -1,11 +1,6 @@
 {
-  "generated_at": "2026-11-29T10:10:55Z",
+  "generated_at": "2026-11-29T22:10:52Z",
   "summaries": {
-    "920c89678825": {
-      "resumen": "SAFFRON es un ensayo clínico que evalúa la combinación de osimertinib (un inhibidor de tirosina quinasa del receptor del factor de crecimiento epidérmico, o EGFR TKI) más savolitinib (un inhibidor de MET) en pacientes con cáncer de pulmón de células no pequeñas (NSCLC) avanzado que progresaron tras tratamiento con un EGFR TKI. Interesa porque podría convertirse en un nuevo estándar de tratamiento para esta población, que suele tener pocas opciones eficaces tras progresar a la terapia dirigida inicial.",
-      "destacado": true,
-      "analisis": "Diseño: Ensayo clínico, según la cobertura de The ASCO Post presentado como un estudio con potencial de cambiar el estándar de atención; sin acceso al abstract completo no se puede precisar la fase, la aleatorización, el cegamiento ni el número de centros y de pacientes.\nPoblación: Pacientes con cáncer de pulmón de células no pequeñas (NSCLC) avanzado, con mutación de EGFR, que progresaron luego de tratamiento con un inhibidor de tirosina quinasa (TKI) de EGFR como osimertinib.\nIntervención: Combinación de osimertinib (EGFR TKI) más savolitinib (inhibidor de MET) frente al comparador estándar utilizado tras la progresión a EGFR TKI.\nResultados: No disponibles; no se pudo acceder al abstract completo con las cifras del criterio de valoración principal (por ejemplo, supervivencia libre de progresión).\nLimitaciones: Sin el texto completo no se puede evaluar la magnitud del beneficio, la toxicidad de la combinación ni qué subgrupo de pacientes (por ejemplo, con amplificación de MET confirmada) se beneficia más.\nMensaje: Si se confirma el beneficio, SAFFRON podría establecer un nuevo estándar de tratamiento tras la progresión a EGFR TKI en NSCLC, una población con opciones limitadas y mecanismos de resistencia heterogéneos.\nNota: análisis sin acceso al abstract."
-    },
     "389dc82aeeda": {
       "resumen": "La Sociedad Americana de Oncología Clínica (ASCO) actualizó su guía viva (living guideline, un documento que se revisa de forma continua) sobre el tratamiento del cáncer de mama con receptores hormonales positivos (HR-positivo) y HER2 negativo, con foco en adaptar el tratamiento según la biología individual de cada tumor. Importa porque estas guías orientan la práctica clínica diaria en el subtipo de cáncer de mama más frecuente.",
       "destacado": false
@@ -24,7 +19,7 @@
     },
     "7b2ead08492f": {
       "resumen": "Ensayo clínico aleatorizado de fase II (NRG-LU002) publicado en Journal of Clinical Oncology que compara terapia sistémica de mantenimiento sola frente a terapia local consolidativa (radioterapia o cirugía sobre los sitios de enfermedad) más terapia sistémica de mantenimiento en cáncer de pulmón de células no pequeñas (NSCLC) metastásico limitado (oligometastásico). Relevante porque define si tratar agresivamente los sitios de metástasis además del tratamiento sistémico mejora los resultados en esta población.",
-      "destacado": false,
+      "destacado": true,
       "analisis": "Diseño: Ensayo clínico aleatorizado, multicéntrico, de fase II (NRG-LU002); sin acceso al abstract completo no se puede precisar el cegamiento, la cantidad exacta de centros ni el número de pacientes aleatorizados.\nPoblación: Pacientes con cáncer de pulmón de células no pequeñas (NSCLC) metastásico limitado (enfermedad oligometastásica) que respondieron a terapia sistémica inicial.\nIntervención: Terapia sistémica de mantenimiento sola versus terapia local consolidativa (radioterapia y/o cirugía dirigida a los sitios de metástasis) sumada a terapia sistémica de mantenimiento.\nResultados: No disponibles, no se pudo acceder al abstract completo.\nLimitaciones: Sin el texto completo no se puede evaluar la magnitud del beneficio en supervivencia libre de progresión o supervivencia global, la toxicidad de agregar terapia local, ni la duración del seguimiento.\nMensaje: Si confirma beneficio, respaldaría sumar terapia local consolidativa de forma sistemática en NSCLC oligometastásico que responde a tratamiento sistémico, un enfoque cada vez más explorado en tumores sólidos con enfermedad limitada.\nNota: análisis sin acceso al abstract."
     },
     "b0f1195d209c": {
@@ -32,9 +27,6 @@
     },
     "2213893d8bf3": {
       "resumen": "Vogue presenta la colección Pre-Fall 2027 de Alexander McQueen."
-    },
-    "d7961e25b1dc": {
-      "resumen": "Vogue México elige seis blusas de inspiración ochentosa de H&M que volvieron a imponerse esta temporada de otoño-invierno."
     },
     "b5dbbd8bf066": {
       "resumen": "Hasta el 29 de noviembre, los restaurantes coreanos de Buenos Aires celebran la Semana del Kimchi."
@@ -45,46 +37,9 @@
     "3ca1d6eb4faa": {
       "resumen": "Más de 60 planes entre recitales y teatro para hacer este fin de semana en Buenos Aires."
     },
-    "34c732213bf4": {
-      "resumen": "Clarín propone más de 60 planes para el fin de semana del 27 al 29 de noviembre en Buenos Aires, entre recitales, teatro, cine y actividades gratuitas."
-    },
-    "976d44421bbd": {
-      "resumen": "Cinco propuestas gratuitas para disfrutar en Buenos Aires este fin de semana, de cara al cierre de noviembre."
-    },
-    "d62227822471": {
-      "resumen": "Revista OHLALÁ! cuenta dónde vivir una experiencia navideña ambientada en Harry Potter, de forma gratuita, en Buenos Aires."
-    },
-    "6b46e7c70b66": {
-      "resumen": "DESTINY-Lung04 es un ensayo clínico que evalúa trastuzumab deruxtecan (T-DXd, un anticuerpo conjugado dirigido contra HER2), en pacientes con cáncer de pulmón de células no pequeñas (NSCLC) con mutación de HER2. OncLive repasa los datos de supervivencia global del estudio y cómo secuenciar este tratamiento con otras líneas terapéuticas. Interesa porque el NSCLC HER2-mutado es un subgrupo poco frecuente con opciones limitadas, y el orden de tratamientos impacta directamente en el pronóstico.",
-      "destacado": false,
-      "analisis": "Diseño: Nota de OncLive sobre datos de supervivencia global del ensayo DESTINY-Lung04 con trastuzumab deruxtecan (T-DXd, anticuerpo conjugado dirigido contra HER2); sin acceso al abstract no se puede precisar la fase, la aleatorización, el cegamiento ni la cantidad de centros y de pacientes.\nPoblación: Pacientes con cáncer de pulmón de células no pequeñas (NSCLC) con mutación de HER2, mayormente pretratados.\nIntervención: Trastuzumab deruxtecan (T-DXd) en monoterapia; la nota discute además cómo secuenciarlo con otras líneas de tratamiento disponibles para este subgrupo.\nResultados: No disponibles; no se pudo acceder al abstract con las cifras de supervivencia global.\nLimitaciones: Sin el texto completo no se puede evaluar la magnitud del beneficio en supervivencia, el perfil de toxicidad (incluida la enfermedad pulmonar intersticial) ni el impacto de los tratamientos previos recibidos.\nMensaje: Los datos de supervivencia global respaldarían la secuenciación de T-DXd en el NSCLC HER2-mutado, un subgrupo poco frecuente con pocas alternativas dirigidas.\nNota: análisis sin acceso al abstract."
-    },
-    "a29338bfa926": {
-      "resumen": "OncLive repasa el manejo a largo plazo de pacientes tratados con terapia CAR-T (células T con receptor de antígeno quimérico) en leucemia linfocítica crónica (LLC) y los principales puntos a tener en cuenta en el seguimiento. Es útil porque el CAR-T es una terapia celular relativamente nueva en LLC, y su manejo posterior (toxicidades tardías, recaídas, seguimiento clínico) todavía se está consolidando en la práctica diaria.",
-      "destacado": false
-    },
-    "a669c0178822": {
-      "resumen": "OncLive propone su quiz semanal de noticias de oncología, con preguntas sobre las novedades más relevantes de la semana en cáncer de mama, GIST (tumor del estroma gastrointestinal), mieloma múltiple y leucemia mieloide aguda (LMA). Sirve como repaso lúdico de la actualidad oncológica reciente, sin profundizar en un estudio en particular.",
-      "destacado": false
-    },
     "8f9139b04e30": {
       "resumen": "The ASCO Post publica un artículo de opinión sobre el carcinoma de células renales con reordenamiento de TFE (un subtipo raro y agresivo definido por alteraciones moleculares en los genes de la familia TFE3/TFEB), que plantea que ya no puede seguir tratándose como una entidad secundaria. Relevante porque visibiliza un tumor poco frecuente que requiere manejo y reconocimiento diferenciados dentro del cáncer de riñón.",
       "destacado": false
-    },
-    "aea5e452e53e": {
-      "resumen": "Vogue España recomienda seis vitaminas clave para frenar la caída del cabello y fortalecerlo durante el otoño."
-    },
-    "a4b30266c4bd": {
-      "resumen": "Revista Mía repasa las tres tendencias de joyería del invierno 2026 que probablemente ya estén en tu joyero."
-    },
-    "33258e44f52a": {
-      "resumen": "La República (Colombia) detalla las tendencias de moda que arrasan en las redes sociales y cuánto sale llevarlas en el país."
-    },
-    "7feab38ba6ce": {
-      "resumen": "El Mundo explora cómo el tejido de punto se reinventa en prendas atrevidas que conquistan tanto a expertas en moda como al público general."
-    },
-    "de5421595123": {
-      "resumen": "Vogue México muestra cómo la reina Letizia combina mocasines con taco y pantalones rectos, una tendencia para probar este otoño-invierno 2026."
     },
     "702ffe6e7b8b": {
       "resumen": "La actriz Lucía Adúriz, protagonista de la obra 'Las Adoro', habla sobre las dificultades que atraviesa hoy el teatro independiente."
@@ -92,11 +47,55 @@
     "b28a39b6ca13": {
       "resumen": "Estación K2 repasa todo lo que hay que saber sobre la edición 2026 de Primavera Sound Buenos Aires."
     },
-    "146d43ae1161": {
-      "resumen": "La sede marplatense del Instituto Superior de Arte (ISA) del Teatro Colón cerró el ciclo lectivo con una gala en el Teatro Tronador."
+    "bb580c74fe75": {
+      "resumen": "OncLive repasa datos de seguimiento a largo plazo de cosibelimab, un anticuerpo monoclonal inhibidor de PD-L1 (ligando de muerte programada 1), en carcinoma escamocelular cutáneo (CSCC) avanzado. Vale la pena mirarlo porque suma otra opción de inmunoterapia con inhibidores de punto de control para un tumor de piel con pocas alternativas más allá de cirugía y radioterapia.",
+      "destacado": false,
+      "analisis": "Diseño: Nota periodística de OncLive sobre datos de seguimiento a largo plazo de un ensayo clínico de cosibelimab; sin el abstract original no se puede precisar fase, aleatorización, cegamiento, ni número de centros o pacientes.\nPoblación: Pacientes con carcinoma escamocelular cutáneo (CSCC) avanzado, probablemente no candidatos a cirugía curativa ni a radioterapia.\nIntervención: Cosibelimab, anticuerpo monoclonal inhibidor del punto de control inmunitario PD-L1 (ligando de muerte programada 1), en monoterapia.\nResultados: No disponibles a partir del título; la nota alude a mayor duración de seguimiento pero sin cifras concretas de tasa de respuesta ni de supervivencia.\nLimitaciones: Al tratarse de cobertura periodística y no del artículo original, no hay certeza sobre el tamaño muestral, la madurez real del seguimiento ni la comparación directa con otros inhibidores de checkpoint ya aprobados para CSCC, como cemiplimab o pembrolizumab.\nMensaje: Si los datos de seguimiento extendido confirman durabilidad de respuesta, cosibelimab se consolidaría como otra alternativa de inmunoterapia en CSCC avanzado, ampliando las opciones terapéuticas disponibles.\nNota: análisis sin acceso al abstract."
     },
-    "ab00f4208297": {
-      "resumen": "Marila Ducca habla sobre su obra 'Ustedes no vengan, voy yo' y anuncia que sus últimas funciones serán en diciembre."
+    "0eaa1cada059": {
+      "resumen": "OncLive agrupa en 'The OncFive' los cinco artículos más leídos de la semana del 22 de noviembre en oncología. Sirve como repaso rápido de qué temas discutió la comunidad oncológica esa semana, aunque no aporta datos clínicos nuevos por sí mismo.",
+      "destacado": false
+    },
+    "c201a0e87197": {
+      "resumen": "OncLive aborda el manejo de la toxicidad ocular asociada a belantamab mafodotin, un anticuerpo conjugado dirigido contra BCMA (antígeno de maduración de células B) usado en mieloma múltiple recaído o refractario. Interesa porque esa toxicidad ocular es uno de los principales factores que limita el uso de la droga en la práctica diaria.",
+      "destacado": false
+    },
+    "caf5f45a9372": {
+      "resumen": "La Society of Surgical Oncology y el instituto de entrenamiento quirúrgico IRCAD North America anunciaron una alianza estratégica. Es una noticia institucional sobre formación en cirugía oncológica, sin resultados clínicos propios, pero marca una tendencia en cómo se capacita a los cirujanos oncólogos.",
+      "destacado": false
+    },
+    "e73301443516": {
+      "resumen": "Clémentine Vaughn, hija de la supermodelo Claudia Schiffer, eligió un vestido de la marca preferida de su madre para debutar en el tradicional Baile de Debutantes de París."
+    },
+    "3a3d8f28f041": {
+      "resumen": "La estilista Piluka de Echegaray analiza el estilo de la política española Isabel Díaz Ayuso y lo describe como clásico, femenino y poco atado a las tendencias del momento."
+    },
+    "13539046d37d": {
+      "resumen": "Vogue México repasa las botas y botines sin tacón que Zara lanzó para este diciembre, pensados para combinar con jeans, polleras y vestidos."
+    },
+    "d613cbc5ea16": {
+      "resumen": "Harper's Bazaar señala al verde oliva, por delante del negro y el marrón, como el color que se va a imponer esta temporada de otoño-invierno."
+    },
+    "8b84e15835c9": {
+      "resumen": "Vogue México propone combinar pantalones de pana con zapatillas de colores como apuesta elegante para el otoño-invierno 2026."
+    },
+    "42411559563f": {
+      "resumen": "Una estilista evalúa el estilo de Eva Cárdenas, pareja del dirigente español Alberto Núñez Feijóo, y lo define como atemporal, sin caer en la moda por la moda."
+    },
+    "c9b4d837c0fb": {
+      "resumen": "La actriz y cantante Elena Roger se presentará en concierto en el Teatro Coliseo este diciembre."
+    },
+    "41baa21d0e86": {
+      "resumen": "TN repasa los momentos más comentados del Primavera Sound Buenos Aires 2026, desde el cruce entre Marilina Bertoldi y Juliana Gattas hasta el cierre de Gorillaz junto a Trueno y Bizarrap."
+    },
+    "4062c1f45d51": {
+      "resumen": "Para el Día Nacional del Vino Argentino, El Destape sugiere 13 restaurantes de Buenos Aires y el conurbano para recorrer distintas regiones, cepas y bodegas."
+    },
+    "0f90eb914faa": {
+      "resumen": "Buenos Aires Secreta reúne 31 propuestas para el fin de semana del 26 al 29 de noviembre en la ciudad, entre ferias, conciertos y otras experiencias."
+    },
+    "86b9af94da83": {
+      "resumen": "Buenos Aires Connect hace un recorrido por restaurantes, bares y otros lugares argentinos para encontrar en París."
     }
   }
 }
