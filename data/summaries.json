@@ -1,33 +1,31 @@
 {
-  "generated_at": "2026-12-02T10:12:39Z",
+  "generated_at": "2026-12-02T22:10:51Z",
   "summaries": {
-    "7e215942454d": {
-      "resumen": "Cobertura de OncLive sobre cómo secuenciar las terapias por infusión y organizar las transiciones de cuidado en pacientes con enfermedad de injerto contra huésped crónica (cGVHD, chronic graft-versus-host disease) refractaria a corticoides, una complicación frecuente y difícil de manejar tras un trasplante de células madre.",
+    "e602a2193fdd": {
+      "resumen": "Cobertura de OncLive sobre el manejo estratégico del tratamiento con inhibidores de tirosina quinasa (TKI, tyrosine kinase inhibitors) en pacientes con leucemia mieloide crónica (LMC): cómo ajustar dosis, vigilar la tolerancia y usar el testeo de mutaciones para mantener la eficacia a largo plazo. Vale la pena mirarlo porque resume recomendaciones prácticas de manejo clínico vigentes para una enfermedad crónica de alta prevalencia.",
       "destacado": false
     },
-    "0efa581d807e": {
-      "resumen": "Perfil breve de Natalie Collins, doctora en medicina y en ciencias (MD, PhD), publicado por OncLive. El título no precisa el tema puntual, pero suele tratarse de entrevistas a especialistas en oncología sobre avances recientes de su área.",
+    "9575fd90b1bd": {
+      "resumen": "Nota de The ASCO Post sobre un estudio que analizó cuántos pacientes diagnosticados con cáncer de pulmón habrían cumplido los criterios de elegibilidad para el rastreo (screening) aun con las guías ampliadas, y encontró que fueron pocos. Importa porque cuestiona la eficacia real de las guías de detección temprana vigentes.",
+      "destacado": false,
+      "analisis": "Diseño: estudio de cohorte, probablemente retrospectivo y de base poblacional o de registro; el título no precisa aleatorización ni número de centros o pacientes.\nPoblación: pacientes con diagnóstico confirmado de cáncer de pulmón, evaluados retrospectivamente contra los criterios de elegibilidad de las guías de rastreo ampliadas (antecedente de tabaquismo y edad).\nIntervención: no aplica tratamiento; se compara el perfil real de los pacientes diagnosticados contra los criterios vigentes de elegibilidad para el rastreo.\nResultados: sin datos numéricos disponibles a partir del título; no se pudo acceder al abstract.\nLimitaciones: el diseño retrospectivo expone a sesgos de selección, y sin cifras no puede estimarse la magnitud real de la brecha de elegibilidad.\nMensaje: si se confirma que la mayoría de los diagnosticados no habría calificado para el rastreo, esto respaldaría ampliar aún más los criterios de elegibilidad para captar más casos en estadios tempranos.\nNota: análisis sin acceso al abstract."
+    },
+    "c6d2478e4fac": {
+      "resumen": "The ASCO Post difunde un análisis sobre la cobertura de preservación de la fertilidad para pacientes jóvenes con cáncer bajo el mandato de California, que encontró que la mayoría no cumple los requisitos para acceder a esa cobertura. Relevante porque expone una brecha entre la política de salud y el acceso real de los pacientes oncológicos jóvenes.",
+      "destacado": false,
+      "analisis": "Diseño: análisis de cohorte o de elegibilidad administrativa; el título no especifica número de pacientes ni de centros.\nPoblación: pacientes jóvenes con diagnóstico de cáncer en California, candidatos potenciales a preservación de la fertilidad antes de iniciar tratamiento gonadotóxico.\nIntervención: no aplica tratamiento; se evalúa el cumplimiento de los criterios del mandato estatal de cobertura para preservación de la fertilidad.\nResultados: sin cifras disponibles desde el título; no se pudo acceder al abstract.\nLimitaciones: el análisis depende de cómo se definieron los criterios de elegibilidad y puede no capturar vías alternativas de acceso a la cobertura.\nMensaje: si la mayoría de los pacientes jóvenes queda afuera de la cobertura, esto sugiere la necesidad de revisar el mandato para ampliar el acceso real a la preservación de la fertilidad.\nNota: análisis sin acceso al abstract."
+    },
+    "fbfc194d2f44": {
+      "resumen": "The ASCO Post informa que la National Comprehensive Cancer Network (NCCN, red oncológica que elabora las guías de tratamiento más usadas en EE.UU.) incorporó una herramienta de búsqueda con inteligencia artificial a su plataforma online de guías de cuidado oncológico. Interesa porque puede facilitar el acceso rápido a recomendaciones actualizadas en la consulta diaria.",
       "destacado": false
     },
-    "a7bb43085d2f": {
-      "resumen": "The ASCO Post reporta sobre el índice CHARGE, una herramienta que permitiría identificar, al diagnóstico, a los pacientes con mieloma múltiple (cáncer de las células plasmáticas de la médula ósea) con mayor riesgo de fracaso temprano del tratamiento, lo que podría ayudar a ajustar la intensidad terapéutica desde el inicio.",
-      "destacado": false,
-      "analisis": "Diseño: estudio de desarrollo/validación de un índice pronóstico (CHARGE); el título no precisa si es cohorte prospectiva, retrospectiva o de registro, ni el número de pacientes o centros.\nPoblación: pacientes con mieloma múltiple, aparentemente evaluados en o cerca del diagnóstico.\nIntervención: no aplica tratamiento; se trata de una herramienta de estratificación de riesgo basada en variables clínicas.\nResultados: sin datos numéricos disponibles a partir del título.\nLimitaciones: sin abstract no puede evaluarse el tamaño muestral, la validación externa ni el riesgo de sobreajuste del índice.\nMensaje: una herramienta de este tipo podría ayudar a anticipar qué pacientes necesitan esquemas más intensivos desde el arranque, pero su impacto real en la práctica depende de validación en cohortes independientes.\nNota: análisis sin acceso al abstract."
+    "f60bc939de8c": {
+      "resumen": "OncLive repasa los abstracts más destacados sobre leucemia mieloide aguda (LMA) y leucemia linfocítica crónica (LLC) presentados en el congreso de la American Society of Hematology (ASH). Sirve como panorama rápido de hacia dónde avanzan las opciones terapéuticas en estas dos leucemias.",
+      "destacado": false
     },
-    "7ed6290d79d1": {
-      "resumen": "OncLive difunde datos sobre la combinación de bintrafusp alfa (un fármaco bifuncional que bloquea PD-L1 y secuestra TGF-beta) con doxorrubicina, una quimioterapia clásica, y su relación con las estructuras linfoides terciarias (TLS, tertiary lymphoid structures) en sarcomas de tejidos blandos, tumores poco frecuentes y con pocas opciones terapéuticas.",
-      "destacado": false,
-      "analisis": "Diseño: aparenta ser un ensayo clínico temprano (fase I/II) con un componente exploratorio de biomarcadores (TLS tumorales); el título no especifica aleatorización, número de pacientes ni de centros.\nPoblación: pacientes con sarcoma de tejidos blandos, probablemente en estadio avanzado o metastásico.\nIntervención: bintrafusp alfa combinado con doxorrubicina; no queda claro el comparador.\nResultados: no hay cifras de eficacia (supervivencia o respuesta) disponibles desde el título.\nLimitaciones: estudio probablemente pequeño y exploratorio, enfocado en un biomarcador más que en un desenlace clínico duro.\nMensaje: aporta una hipótesis biológica sobre el rol de las TLS como posible biomarcador de respuesta inmunitaria, pero no alcanza para cambiar la práctica todavía.\nNota: análisis sin acceso al abstract."
-    },
-    "3532bb8b1191": {
-      "resumen": "Según una investigación difundida por The ASCO Post, el seguimiento por imágenes luego de la resección quirúrgica de tumores neuroendocrinos (NET, neuroendocrine tumors) de páncreas podría acortarse sin perder seguridad oncológica, lo que aliviaría la carga de estudios para los pacientes operados.",
-      "destacado": false,
-      "analisis": "Diseño: probablemente un estudio de cohorte (prospectiva o retrospectiva); el título no detalla aleatorización, número de pacientes ni de centros.\nPoblación: pacientes operados con resección de un tumor neuroendocrino de páncreas.\nIntervención: comparación de distintos esquemas o duraciones de vigilancia por imágenes tras la cirugía.\nResultados: no se dispone de cifras de recurrencia ni de intervalos de confianza desde el título.\nLimitaciones: sin el abstract no puede valorarse el tiempo de seguimiento, el riesgo de sesgo de selección ni si fue unicéntrico.\nMensaje: de confirmarse, permitiría simplificar los protocolos de seguimiento post-resección y reducir estudios innecesarios, pero se necesita validación en series más amplias.\nNota: análisis sin acceso al abstract."
-    },
-    "697542470932": {
-      "resumen": "The ASCO Post reporta un estudio que evalúa si continuar los controles por tomografía computada (TC) más allá de los 5 años del diagnóstico de cáncer de pulmón aporta beneficio real en la detección de recaídas o segundos tumores, un punto relevante porque la mayoría de las guías actuales acortan el seguimiento a ese plazo.",
-      "destacado": false,
-      "analisis": "Diseño: aparenta ser un estudio de cohorte, probablemente retrospectivo; el título no precisa aleatorización ni número de pacientes o centros.\nPoblación: sobrevivientes de cáncer de pulmón con más de 5 años desde el diagnóstico.\nIntervención: continuar la vigilancia por tomografía computada más allá de los 5 años versus suspenderla según las guías habituales.\nResultados: no hay cifras de detección de recaída ni de impacto en supervivencia disponibles desde el título.\nLimitaciones: riesgo de sesgo de selección propio de los estudios retrospectivos de seguimiento, y posible sobreestimación del beneficio por exceso de diagnóstico.\nMensaje: podría justificar extender el seguimiento en subgrupos de mayor riesgo, pero se requiere confirmación antes de modificar las guías vigentes.\nNota: análisis sin acceso al abstract."
+    "1673e5937391": {
+      "resumen": "OncLive aborda el manejo práctico de efectos adversos frecuentes del tratamiento oncológico: estomatitis (inflamación de la mucosa oral), diarrea y cuidado continuo de la piel. Útil como guía rápida de soporte clínico para pacientes en tratamiento activo.",
+      "destacado": false
     },
     "148ef49da4e4": {
       "resumen": "Ensayo clínico de fase II, aleatorizado, del grupo europeo SIOPEN (grupo de estudio del neuroblastoma) publicado en el Journal of Clinical Oncology, que evaluó si agregar interleucina-2 (IL-2) subcutánea a la infusión prolongada de dinutuximab beta —un anticuerpo anti-GD2 usado en inmunoterapia— mejora los resultados en neuroblastoma de alto riesgo recaído o refractario, un tumor pediátrico agresivo con pocas opciones curativas en esta etapa.",
@@ -36,7 +34,8 @@
     },
     "cad5b09883e8": {
       "resumen": "Carta científica publicada en el Journal of Clinical Oncology sobre el uso de tamoxifeno en dosis baja en mujeres premenopáusicas con neoplasia mamaria, que señala un beneficio en la reducción de eventos en la mama contralateral pero sin beneficio claro en la sobrevida global, reabriendo el debate sobre su uso preventivo.",
-      "destacado": false
+      "destacado": false,
+      "analisis": "Diseño: aparenta ser una correspondencia científica o reporte breve que retoma un análisis secundario de un estudio sobre tamoxifeno en dosis baja; el título no detalla aleatorización, cantidad de centros ni de pacientes.\nPoblación: mujeres premenopáusicas con neoplasia mamaria (lesión de riesgo o carcinoma in situ), candidatas a quimioprevención.\nIntervención: tamoxifeno en dosis baja, evaluado especialmente por su efecto sobre el riesgo de cáncer en la mama contralateral.\nResultados: el título indica beneficio en la reducción de eventos contralaterales pero sin beneficio significativo en la sobrevida global u otros desenlaces generales; no se dispone de las cifras exactas (razones de riesgo, intervalos de confianza, valor de p) por falta de acceso al abstract.\nLimitaciones: al tratarse aparentemente de un análisis secundario o correspondencia, el tamaño muestral y el poder estadístico para evaluar sobrevida global suelen ser limitados, y las cartas asociadas sugieren controversia en la interpretación de los resultados.\nMensaje: el hallazgo matiza el entusiasmo por el tamoxifeno en dosis baja como estrategia preventiva: podría reducir el riesgo contralateral sin modificar el pronóstico global, por lo que la indicación debe sopesar ese balance con cada paciente.\nNota: análisis sin acceso al abstract."
     },
     "e8980f5db006": {
       "resumen": "Carta de respuesta en el Journal of Clinical Oncology que argumenta que, a pesar de los resultados mixtos reportados, todavía no es momento de abandonar el tamoxifeno en dosis baja como estrategia preventiva en mujeres premenopáusicas con lesiones mamarias de riesgo.",
@@ -46,53 +45,65 @@
       "resumen": "Los autores originales responden, en el Journal of Clinical Oncology, a dos cartas críticas sobre su trabajo acerca del tamoxifeno en dosis baja, defendiendo sus conclusiones en el debate sobre la prevención del cáncer de mama en mujeres premenopáusicas.",
       "destacado": false
     },
-    "00bcc352ab95": {
-      "resumen": "Vogue repasa la colección pre-fall 2027 de Diesel, con un adelanto de las prendas que la marca italiana mostrará antes de su próxima temporada."
+    "2d9b2e9a3008": {
+      "resumen": "Vogue presenta la colección pre-fall 2027 del diseñador Prabal Gurung."
     },
-    "9d5d63233993": {
-      "resumen": "Vogue presenta la colección otoño 2027 de moda masculina del diseñador Brett Johnson."
+    "5976d244545c": {
+      "resumen": "Vogue muestra la colección pre-fall 2027 de Chanel."
     },
-    "5f3ca7502ac2": {
-      "resumen": "El hotel JW Marriott Mexico City Polanco invita a vivir las fiestas de fin de año 2026 con una propuesta especial para la temporada."
+    "96a0ae2eef0c": {
+      "resumen": "Vogue repasa la colección pre-fall 2027 de la marca neoyorquina Lafayette 148."
     },
-    "9862350872f9": {
-      "resumen": "Cartier lanza su propuesta navideña con joyas, relojes y accesorios pensados para regalar en estas fiestas."
+    "6a9cd0f6fc8c": {
+      "resumen": "Vogue presenta la colección pre-fall 2027 de Kenzo."
     },
-    "be5b246095d5": {
-      "resumen": "Vogue México cuenta los detalles de una boda en Monterrey inspirada en el cine, la música y el glamour de los años cincuenta."
+    "b33243b5b687": {
+      "resumen": "Vogue México propone los jeans con el ruedo doblado como la opción elegante para combinar con botas o zapatos de tacón este diciembre."
     },
-    "6e2c28a69136": {
-      "resumen": "Elle Argentina presenta al butter yellow, el amarillo suave que se instala como el nuevo color neutro de la temporada."
+    "dae4c3842952": {
+      "resumen": "Vogue México sugiere pantalones palazzo de colores combinados con zapatos de tacón negros para este diciembre."
     },
-    "d7380f0dd238": {
-      "resumen": "La moda suma tecnología a través de los códigos 2D en las etiquetas de las prendas, una tendencia que promete más información y trazabilidad para quien compra."
+    "d7d3b97ddd36": {
+      "resumen": "Vogue México selecciona cinco botas color café ideales para combinar con vestidos en la temporada otoño-invierno."
     },
-    "975f18d3aa0d": {
-      "resumen": "La actriz Dakota Johnson marca tendencia en diciembre de 2026 con una falda midi transparente combinada con botas altas."
+    "8d0a8a635f81": {
+      "resumen": "OkDiario recoge la opinión de dos expertos en moda sobre el estilo elegante de Marta Ortega y Flora Pérez, sin seguir las tendencias al pie de la letra."
     },
-    "bb937b4fef33": {
-      "resumen": "El ranking 50 Best Latinoamérica 2026 ubicó a siete restaurantes argentinos entre los puestos 51 y 100 de la región."
+    "b60ba8ef2e46": {
+      "resumen": "El Litoral explica en qué consiste la silueta cocoon y cómo usar esta tendencia de prendas envolventes en el verano."
     },
-    "81eb991f7e36": {
-      "resumen": "Pepe Cibrián Campoy estrena 'Drácula II - Resurrección' en el Teatro Ópera de Buenos Aires y luego sale de gira por el país."
+    "6c3635407a57": {
+      "resumen": "PuroMarketing presenta a Aqua Splash, el color elegido por Pantone para 2027, que marcará las tendencias de moda del año."
     },
-    "5719a8cc465b": {
-      "resumen": "Una semana gastronómica dedicada a la cocina estadounidense llega a Buenos Aires con platos típicos y promociones especiales."
+    "8f0f9c899127": {
+      "resumen": "Infobae informa que siete restaurantes argentinos quedaron entre los 50 mejores de América Latina en el ranking regional."
     },
-    "2fa73c52276e": {
-      "resumen": "En el barrio de Colegiales impulsan un proyecto para declarar al Teatro Vorterix Sitio de Interés Cultural de la Ciudad."
+    "20ff3fc8a6cd": {
+      "resumen": "Crónica anuncia que Pablito Castillo cierra el año con una función única en el Teatro Coliseo de Buenos Aires."
     },
-    "233bafbaab8a": {
-      "resumen": "El ballet La Bella Durmiente se presenta en el Teatro Vera con 90 bailarines, entre ellos figuras del Teatro Colón."
+    "abca99f00799": {
+      "resumen": "El Comercio destaca que tres restaurantes de Quito quedaron entre los 50 mejores de América Latina."
     },
-    "d487e8ceb6d9": {
-      "resumen": "Time Out recomienda restaurantes temáticos en Buenos Aires pensados para sentirse de viaje sin salir de la ciudad."
+    "c8f73810d1eb": {
+      "resumen": "La Popu cuenta que la Legislatura porteña homenajeó a Teatro Abierto por su legado en defensa de la libertad de expresión."
+    },
+    "d09a6b7665a9": {
+      "resumen": "CUISINE & VINS repasa cuáles son los siete restaurantes argentinos ubicados entre los 50 mejores de Latinoamérica."
+    },
+    "9bd458307c96": {
+      "resumen": "Infobae cuenta que Norman Briski recibió el Premio de Oro de la escena independiente porteña y afirmó que el teatro debe movilizar y emancipar."
+    },
+    "87b12ad01298": {
+      "resumen": "Minutouno informa que Bardero$ anunció su World Tour 2027, una gira por 14 países que cerrará en el Teatro Gran Rex."
+    },
+    "f361d3905720": {
+      "resumen": "Página|12 propone actividades de la cultura LGBTIQ para hacer este fin de semana en Buenos Aires."
+    },
+    "9894eafd2b9a": {
+      "resumen": "Meteored Argentina propone cinco planes para hacer con chicos en Buenos Aires durante el fin de semana largo, del viernes 4 al martes 8 de diciembre."
     },
     "7cdf032b2940": {
       "resumen": "Time Out propone una agenda de actividades para hacer en Buenos Aires durante diciembre."
-    },
-    "d48b99cd16c7": {
-      "resumen": "Time Out propone una agenda de actividades para esta semana y el fin de semana en Buenos Aires."
     }
   }
 }
