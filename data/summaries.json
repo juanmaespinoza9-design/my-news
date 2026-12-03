@@ -1,100 +1,10 @@
 {
-  "generated_at": "2026-12-03T10:09:34Z",
+  "generated_at": "2026-12-03T22:10:59Z",
   "summaries": {
-    "e602a2193fdd": {
-      "resumen": "Cobertura de OncLive sobre el manejo estratégico del tratamiento con inhibidores de tirosina quinasa (TKI, tyrosine kinase inhibitors) en pacientes con leucemia mieloide crónica (LMC): cómo ajustar dosis, vigilar la tolerancia y usar el testeo de mutaciones para mantener la eficacia a largo plazo. Vale la pena mirarlo porque resume recomendaciones prácticas de manejo clínico vigentes para una enfermedad crónica de alta prevalencia.",
-      "destacado": false
-    },
-    "9575fd90b1bd": {
-      "resumen": "Nota de The ASCO Post sobre un estudio que analizó cuántos pacientes diagnosticados con cáncer de pulmón habrían cumplido los criterios de elegibilidad para el rastreo (screening) aun con las guías ampliadas, y encontró que fueron pocos. Importa porque cuestiona la eficacia real de las guías de detección temprana vigentes.",
-      "destacado": false,
-      "analisis": "Diseño: estudio de cohorte, probablemente retrospectivo y de base poblacional o de registro; el título no precisa aleatorización ni número de centros o pacientes.\nPoblación: pacientes con diagnóstico confirmado de cáncer de pulmón, evaluados retrospectivamente contra los criterios de elegibilidad de las guías de rastreo ampliadas (antecedente de tabaquismo y edad).\nIntervención: no aplica tratamiento; se compara el perfil real de los pacientes diagnosticados contra los criterios vigentes de elegibilidad para el rastreo.\nResultados: sin datos numéricos disponibles a partir del título; no se pudo acceder al abstract.\nLimitaciones: el diseño retrospectivo expone a sesgos de selección, y sin cifras no puede estimarse la magnitud real de la brecha de elegibilidad.\nMensaje: si se confirma que la mayoría de los diagnosticados no habría calificado para el rastreo, esto respaldaría ampliar aún más los criterios de elegibilidad para captar más casos en estadios tempranos.\nNota: análisis sin acceso al abstract."
-    },
-    "c6d2478e4fac": {
-      "resumen": "The ASCO Post difunde un análisis sobre la cobertura de preservación de la fertilidad para pacientes jóvenes con cáncer bajo el mandato de California, que encontró que la mayoría no cumple los requisitos para acceder a esa cobertura. Relevante porque expone una brecha entre la política de salud y el acceso real de los pacientes oncológicos jóvenes.",
-      "destacado": false,
-      "analisis": "Diseño: análisis de cohorte o de elegibilidad administrativa; el título no especifica número de pacientes ni de centros.\nPoblación: pacientes jóvenes con diagnóstico de cáncer en California, candidatos potenciales a preservación de la fertilidad antes de iniciar tratamiento gonadotóxico.\nIntervención: no aplica tratamiento; se evalúa el cumplimiento de los criterios del mandato estatal de cobertura para preservación de la fertilidad.\nResultados: sin cifras disponibles desde el título; no se pudo acceder al abstract.\nLimitaciones: el análisis depende de cómo se definieron los criterios de elegibilidad y puede no capturar vías alternativas de acceso a la cobertura.\nMensaje: si la mayoría de los pacientes jóvenes queda afuera de la cobertura, esto sugiere la necesidad de revisar el mandato para ampliar el acceso real a la preservación de la fertilidad.\nNota: análisis sin acceso al abstract."
-    },
-    "fbfc194d2f44": {
-      "resumen": "The ASCO Post informa que la National Comprehensive Cancer Network (NCCN, red oncológica que elabora las guías de tratamiento más usadas en EE.UU.) incorporó una herramienta de búsqueda con inteligencia artificial a su plataforma online de guías de cuidado oncológico. Interesa porque puede facilitar el acceso rápido a recomendaciones actualizadas en la consulta diaria.",
-      "destacado": false
-    },
-    "f60bc939de8c": {
-      "resumen": "OncLive repasa los abstracts más destacados sobre leucemia mieloide aguda (LMA) y leucemia linfocítica crónica (LLC) presentados en el congreso de la American Society of Hematology (ASH). Sirve como panorama rápido de hacia dónde avanzan las opciones terapéuticas en estas dos leucemias.",
-      "destacado": false
-    },
-    "1673e5937391": {
-      "resumen": "OncLive aborda el manejo práctico de efectos adversos frecuentes del tratamiento oncológico: estomatitis (inflamación de la mucosa oral), diarrea y cuidado continuo de la piel. Útil como guía rápida de soporte clínico para pacientes en tratamiento activo.",
-      "destacado": false
-    },
     "148ef49da4e4": {
       "resumen": "Ensayo clínico de fase II, aleatorizado, del grupo europeo SIOPEN (grupo de estudio del neuroblastoma) publicado en el Journal of Clinical Oncology, que evaluó si agregar interleucina-2 (IL-2) subcutánea a la infusión prolongada de dinutuximab beta —un anticuerpo anti-GD2 usado en inmunoterapia— mejora los resultados en neuroblastoma de alto riesgo recaído o refractario, un tumor pediátrico agresivo con pocas opciones curativas en esta etapa.",
       "destacado": true,
       "analisis": "Diseño: ensayo clínico fase II, aleatorizado, multicéntrico, del grupo cooperativo SIOPEN; el título no detalla si fue ciego ni el número exacto de centros o pacientes.\nPoblación: niños y adolescentes con neuroblastoma de alto riesgo, en recaída o refractario a tratamiento previo.\nIntervención: dinutuximab beta en infusión prolongada sola versus dinutuximab beta combinado con interleucina-2 subcutánea.\nResultados: no se dispone de los números de supervivencia libre de progresión, supervivencia global ni de tasas de respuesta, ya que no se pudo acceder al abstract.\nLimitaciones: en esta indicación (recaída/refractariedad en neuroblastoma de alto riesgo) el tamaño muestral suele ser acotado por lo infrecuente de la enfermedad, y la vía de administración subcutánea de la IL-2 dificulta el enmascaramiento.\nMensaje: el estudio busca definir si sumar IL-2 a la inmunoterapia anti-GD2 aporta un beneficio real en una población de muy mal pronóstico, aunque sin los datos numéricos del abstract no puede cuantificarse el impacto para la práctica.\nNota: análisis sin acceso al abstract."
-    },
-    "cad5b09883e8": {
-      "resumen": "Carta científica publicada en el Journal of Clinical Oncology sobre el uso de tamoxifeno en dosis baja en mujeres premenopáusicas con neoplasia mamaria, que señala un beneficio en la reducción de eventos en la mama contralateral pero sin beneficio claro en la sobrevida global, reabriendo el debate sobre su uso preventivo.",
-      "destacado": false,
-      "analisis": "Diseño: aparenta ser una correspondencia científica o reporte breve que retoma un análisis secundario de un estudio sobre tamoxifeno en dosis baja; el título no detalla aleatorización, cantidad de centros ni de pacientes.\nPoblación: mujeres premenopáusicas con neoplasia mamaria (lesión de riesgo o carcinoma in situ), candidatas a quimioprevención.\nIntervención: tamoxifeno en dosis baja, evaluado especialmente por su efecto sobre el riesgo de cáncer en la mama contralateral.\nResultados: el título indica beneficio en la reducción de eventos contralaterales pero sin beneficio significativo en la sobrevida global u otros desenlaces generales; no se dispone de las cifras exactas (razones de riesgo, intervalos de confianza, valor de p) por falta de acceso al abstract.\nLimitaciones: al tratarse aparentemente de un análisis secundario o correspondencia, el tamaño muestral y el poder estadístico para evaluar sobrevida global suelen ser limitados, y las cartas asociadas sugieren controversia en la interpretación de los resultados.\nMensaje: el hallazgo matiza el entusiasmo por el tamoxifeno en dosis baja como estrategia preventiva: podría reducir el riesgo contralateral sin modificar el pronóstico global, por lo que la indicación debe sopesar ese balance con cada paciente.\nNota: análisis sin acceso al abstract."
-    },
-    "e8980f5db006": {
-      "resumen": "Carta de respuesta en el Journal of Clinical Oncology que argumenta que, a pesar de los resultados mixtos reportados, todavía no es momento de abandonar el tamoxifeno en dosis baja como estrategia preventiva en mujeres premenopáusicas con lesiones mamarias de riesgo.",
-      "destacado": false
-    },
-    "179beb422401": {
-      "resumen": "Los autores originales responden, en el Journal of Clinical Oncology, a dos cartas críticas sobre su trabajo acerca del tamoxifeno en dosis baja, defendiendo sus conclusiones en el debate sobre la prevención del cáncer de mama en mujeres premenopáusicas.",
-      "destacado": false
-    },
-    "2d9b2e9a3008": {
-      "resumen": "Vogue presenta la colección pre-fall 2027 del diseñador Prabal Gurung."
-    },
-    "5976d244545c": {
-      "resumen": "Vogue muestra la colección pre-fall 2027 de Chanel."
-    },
-    "96a0ae2eef0c": {
-      "resumen": "Vogue repasa la colección pre-fall 2027 de la marca neoyorquina Lafayette 148."
-    },
-    "6a9cd0f6fc8c": {
-      "resumen": "Vogue presenta la colección pre-fall 2027 de Kenzo."
-    },
-    "b33243b5b687": {
-      "resumen": "Vogue México propone los jeans con el ruedo doblado como la opción elegante para combinar con botas o zapatos de tacón este diciembre."
-    },
-    "dae4c3842952": {
-      "resumen": "Vogue México sugiere pantalones palazzo de colores combinados con zapatos de tacón negros para este diciembre."
-    },
-    "d7d3b97ddd36": {
-      "resumen": "Vogue México selecciona cinco botas color café ideales para combinar con vestidos en la temporada otoño-invierno."
-    },
-    "8d0a8a635f81": {
-      "resumen": "OkDiario recoge la opinión de dos expertos en moda sobre el estilo elegante de Marta Ortega y Flora Pérez, sin seguir las tendencias al pie de la letra."
-    },
-    "b60ba8ef2e46": {
-      "resumen": "El Litoral explica en qué consiste la silueta cocoon y cómo usar esta tendencia de prendas envolventes en el verano."
-    },
-    "6c3635407a57": {
-      "resumen": "PuroMarketing presenta a Aqua Splash, el color elegido por Pantone para 2027, que marcará las tendencias de moda del año."
-    },
-    "8f0f9c899127": {
-      "resumen": "Infobae informa que siete restaurantes argentinos quedaron entre los 50 mejores de América Latina en el ranking regional."
-    },
-    "20ff3fc8a6cd": {
-      "resumen": "Crónica anuncia que Pablito Castillo cierra el año con una función única en el Teatro Coliseo de Buenos Aires."
-    },
-    "abca99f00799": {
-      "resumen": "El Comercio destaca que tres restaurantes de Quito quedaron entre los 50 mejores de América Latina."
-    },
-    "c8f73810d1eb": {
-      "resumen": "La Popu cuenta que la Legislatura porteña homenajeó a Teatro Abierto por su legado en defensa de la libertad de expresión."
-    },
-    "d09a6b7665a9": {
-      "resumen": "CUISINE & VINS repasa cuáles son los siete restaurantes argentinos ubicados entre los 50 mejores de Latinoamérica."
-    },
-    "9bd458307c96": {
-      "resumen": "Infobae cuenta que Norman Briski recibió el Premio de Oro de la escena independiente porteña y afirmó que el teatro debe movilizar y emancipar."
-    },
-    "87b12ad01298": {
-      "resumen": "Minutouno informa que Bardero$ anunció su World Tour 2027, una gira por 14 países que cerrará en el Teatro Gran Rex."
     },
     "f361d3905720": {
       "resumen": "Página|12 propone actividades de la cultura LGBTIQ para hacer este fin de semana en Buenos Aires."
@@ -102,8 +12,107 @@
     "9894eafd2b9a": {
       "resumen": "Meteored Argentina propone cinco planes para hacer con chicos en Buenos Aires durante el fin de semana largo, del viernes 4 al martes 8 de diciembre."
     },
-    "7cdf032b2940": {
-      "resumen": "Time Out propone una agenda de actividades para hacer en Buenos Aires durante diciembre."
+    "8f0f9c899127": {
+      "resumen": "Infobae informa que siete restaurantes argentinos quedaron entre los 50 mejores de América Latina en el ranking regional."
+    },
+    "979b002b6024": {
+      "resumen": "Repaso de fin de año de OncLive sobre tres desarrollos clave en oncología genitourinaria (GU, por sus siglas en inglés) que marcaron la agenda de 2026. Sirve como panorama rápido de las novedades más comentadas en cáncer de próstata, vejiga y riñón durante el año.",
+      "destacado": false
+    },
+    "796f75f69fab": {
+      "resumen": "Cobertura de OncLive sobre los abstracts más destacados de linfoma presentados en el congreso de la American Society of Hematology (ASH, Sociedad Americana de Hematología), que muestran una tendencia a dejar de lado la quimioterapia de primera línea en favor de otros esquemas. Útil para entender hacia dónde se mueve el tratamiento de los linfomas.",
+      "destacado": false
+    },
+    "929e2d07ddee": {
+      "resumen": "La Administración de Alimentos y Medicamentos de Estados Unidos (FDA, Food and Drug Administration) otorgó la aprobación acelerada a tirabrutinib, un inhibidor de la tirosina quinasa de Bruton (BTK), para el linfoma primario del sistema nervioso central (PCNSL). Relevante porque amplía las opciones terapéuticas en un linfoma poco frecuente y de difícil manejo.",
+      "destacado": false
+    },
+    "0357bd3145ac": {
+      "resumen": "OncLive confirma la aprobación de la Administración de Alimentos y Medicamentos de Estados Unidos (FDA) para tirabrutinib en el linfoma primario del sistema nervioso central (PCNSL), la misma novedad regulatoria reportada por otros medios especializados. Importa por la escasez de tratamientos dirigidos disponibles para este linfoma.",
+      "destacado": false
+    },
+    "64c7b65e9205": {
+      "resumen": "The ASCO Post difunde los resultados del estudio Nightingale, que no halló asociación entre el trabajo en turnos nocturnos y el riesgo de cáncer de mama. Interesa porque desafía una hipótesis sostenida durante años sobre la alteración del ritmo circadiano como factor de riesgo oncológico.",
+      "destacado": false,
+      "analisis": "Diseño: estudio observacional, probablemente de cohorte, orientado a evaluar la asociación entre el trabajo en turnos nocturnos y el riesgo de cáncer de mama; el título no precisa aleatorización, número de centros ni de participantes.\nPoblación: mujeres trabajadoras, con y sin antecedente de turnos nocturnos, seguidas para evaluar la incidencia de cáncer de mama.\nIntervención: no aplica un tratamiento; se compara la exposición al trabajo nocturno (turno) contra la ausencia de esa exposición.\nResultados: según el título, no se encontró asociación significativa entre el trabajo nocturno y el riesgo de cáncer de mama; no se dispone de las cifras exactas (riesgos relativos, intervalos de confianza) por falta de acceso al abstract.\nLimitaciones: los estudios observacionales sobre exposición laboral suelen tener dificultades para medir con precisión la duración y el tipo de turno, y pueden estar sujetos a factores de confusión no controlados.\nMensaje: si se confirma la ausencia de asociación, este hallazgo ayudaría a bajar el nivel de alarma en torno al trabajo nocturno como factor de riesgo oncológico, aunque conviene esperar la publicación completa antes de modificar recomendaciones.\nNota: análisis sin acceso al abstract."
+    },
+    "fd1e059da965": {
+      "resumen": "The ASCO Post reporta un estudio sobre el uso neoadyuvante (antes de la cirugía) de la combinación nivolumab más ipilimumab —dos inhibidores de punto de control inmunológico (checkpoint)— en pacientes con carcinoma hepatocelular (HCC) resecable. Es un estudio para seguir de cerca porque la inmunoterapia neoadyuvante en HCC operable es un área en plena expansión.",
+      "destacado": false,
+      "analisis": "Diseño: ensayo clínico, probablemente de fase II, que evalúa un esquema neoadyuvante combinado; el título no especifica aleatorización, enmascaramiento ni número de centros o pacientes.\nPoblación: pacientes con carcinoma hepatocelular (HCC) resecable, candidatos a cirugía curativa.\nIntervención: nivolumab (anticuerpo anti-PD-1) combinado con ipilimumab (anticuerpo anti-CTLA-4) administrados antes de la resección quirúrgica, sin un comparador explícito mencionado en el título.\nResultados: no se dispone de cifras de respuesta patológica, supervivencia libre de recurrencia ni de toxicidad, ya que no se pudo acceder al abstract.\nLimitaciones: los estudios neoadyuvantes de inmunoterapia en HCC suelen incluir pocos pacientes y requieren seguimiento prolongado para establecer el beneficio en recurrencia y supervivencia; además, la toxicidad de la combinación doble de checkpoint puede retrasar la cirugía.\nMensaje: si los resultados son favorables, respaldaría explorar la inmunoterapia neoadyuvante combinada como puente hacia la cirugía en HCC resecable, una estrategia que todavía no es estándar de práctica.\nNota: análisis sin acceso al abstract."
+    },
+    "778457b9b2e1": {
+      "resumen": "Carta de respuesta publicada en el Journal of Clinical Oncology (JCO) sobre la frecuencia de la progresión exclusiva en el cerebro en el cáncer de pulmón de células pequeñas en estadio extendido, en el marco del debate generado por un estudio reciente. Completa la discusión científica sobre un tema relevante para el seguimiento de estos pacientes.",
+      "destacado": false
+    },
+    "e68e41037fd8": {
+      "resumen": "Estudio publicado en el Journal of Clinical Oncology (JCO) que reevalúa con qué frecuencia el cáncer de pulmón de células pequeñas en estadio extendido progresa exclusivamente en el cerebro, un dato clave para decidir la vigilancia con resonancia magnética y el uso de irradiación craneal profiláctica. Generó una réplica de otros autores, lo que muestra que el tema es controvertido.",
+      "destacado": false,
+      "analisis": "Diseño: probablemente un análisis de cohorte retrospectivo o una revisión secundaria de datos de pacientes con cáncer de pulmón de células pequeñas en estadio extendido; el título no detalla aleatorización, cantidad de centros ni de pacientes.\nPoblación: pacientes con cáncer de pulmón de células pequeñas en estadio extendido que recibieron tratamiento de primera línea y fueron seguidos para detectar patrones de progresión, en particular la progresión exclusiva a nivel cerebral.\nIntervención: no aplica un tratamiento nuevo; se analiza la frecuencia de progresión cerebral aislada como desenlace de seguimiento.\nResultados: no se dispone de las cifras exactas de incidencia de progresión cerebral aislada, ya que no se pudo acceder al abstract.\nLimitaciones: la estimación de la frecuencia de progresión cerebral depende fuertemente de la intensidad y el momento de la vigilancia con imágenes, lo que puede introducir sesgos de detección; la existencia de una réplica crítica sugiere discrepancias metodológicas con otros grupos.\nMensaje: una frecuencia distinta a la asumida previamente podría modificar las recomendaciones sobre la vigilancia cerebral con resonancia magnética y el uso de irradiación craneal profiláctica en esta población.\nNota: análisis sin acceso al abstract."
+    },
+    "c9526ce19b42": {
+      "resumen": "Artículo de perspectiva en el Journal of Clinical Oncology (JCO) que analiza en qué situaciones los ensayos clínicos aleatorizados (RCT, randomized controlled trials) no serían estrictamente necesarios para aprobar o adoptar un tratamiento oncológico. Aporta un marco de discusión metodológica relevante para interpretar la evidencia que sostiene las nuevas terapias.",
+      "destacado": false
+    },
+    "1aace75518af": {
+      "resumen": "Las principales revistas de oncología —entre ellas Journal of Clinical Oncology (JCO) y The Lancet Oncology— acordaron nuevas guías editoriales conjuntas sobre cómo deben divulgarse los eventos adversos y qué terminología subjetiva evitar al reportar resultados de ensayos clínicos oncológicos. Importa porque busca mejorar la transparencia y la comparabilidad de la evidencia que leemos a diario.",
+      "destacado": false
+    },
+    "2ec5d91a42a4": {
+      "resumen": "Consenso Delphi de las sociedades europeas de radioterapia, urología y medicina nuclear (ESTRO, EAU y EANM) sobre cómo integrar la tomografía por emisión de positrones con antígeno prostático específico de membrana (PSMA PET-CT) en el manejo con radioterapia del cáncer de próstata. Relevante porque esta técnica de imagen está cambiando la forma de planificar el tratamiento radiante en esta enfermedad.",
+      "destacado": false,
+      "analisis": "Diseño: consenso formal mediante metodología Delphi (rondas sucesivas de votación con un panel de expertos hasta alcanzar acuerdo), elaborado conjuntamente por las sociedades europeas ESTRO (radioterapia), EAU (urología) y EANM (medicina nuclear); no es un ensayo clínico sino un proceso de consenso de expertos.\nPoblación: pacientes con cáncer de próstata en los que se evalúa el uso de la tomografía por emisión de positrones con antígeno prostático específico de membrana (PSMA PET-CT) para la planificación del tratamiento con radioterapia.\nIntervención: integración de la PSMA PET-CT en distintos escenarios de radioterapia (estadificación, delineación de volúmenes, decisiones de retratamiento), sin comparador farmacológico porque se trata de un documento de consenso.\nResultados: el título no aporta cifras de acuerdo del panel ni recomendaciones específicas; no se pudo acceder al abstract para precisar el nivel de consenso alcanzado en cada escenario.\nLimitaciones: los consensos Delphi reflejan la opinión experta disponible en el momento y no sustituyen la evidencia de ensayos aleatorizados; además, su aplicabilidad depende de la disponibilidad local de PSMA PET-CT, que varía mucho entre centros y países.\nMensaje: el documento ofrece una guía práctica para estandarizar el uso de PSMA PET-CT en la planificación de la radioterapia del cáncer de próstata mientras se espera evidencia de mayor nivel, y puede influir en protocolos locales e internacionales.\nNota: análisis sin acceso al abstract."
+    },
+    "a121a5b9285f": {
+      "resumen": "Vogue presenta la colección pre-fall 2027 del diseñador Frederick Anderson."
+    },
+    "07a6a6cdb8fc": {
+      "resumen": "Vogue presenta la colección pre-fall 2027 de la marca Veronica Beard."
+    },
+    "90adac2d5ec0": {
+      "resumen": "Vogue presenta la colección pre-fall 2027 de la marca Cinq à Sept."
+    },
+    "47be5d3214c1": {
+      "resumen": "Vogue presenta la colección pre-fall 2027 de la casa Lanvin."
+    },
+    "66148ec12769": {
+      "resumen": "Perfil explora por qué la moda vintage y las prendas de archivo, cada vez más difíciles de conseguir, se convirtieron en el nuevo símbolo de lujo."
+    },
+    "4ca6e84bf119": {
+      "resumen": "Vogue México cubre la Bogotá Fashion Weekend 2026, el evento que celebra la moda colombiana."
+    },
+    "69f012a07c18": {
+      "resumen": "Vogue México propone combinar zapatos de tacón con abrigo midi, en lugar del clásico vestido, inspirados en el estilo de Kate Middleton para este diciembre."
+    },
+    "1732b5041d0f": {
+      "resumen": "Vogue México anima a probar el corte pixie mullet que luce Zendaya como la apuesta del mes para diciembre."
+    },
+    "89bf2abc48cd": {
+      "resumen": "Vogue México repasa las principales tendencias que se vieron en la Guatemala Fashion Week 2026."
+    },
+    "caedeccc3d95": {
+      "resumen": "InStyle entrevista a la estilista Sheila Picher, quien analiza el estilo de Shakira y por qué está poco pendiente de las tendencias."
+    },
+    "c9cd46315be0": {
+      "resumen": "Indie Hoy anuncia la llegada de la banda Midnight Generation a la Argentina."
+    },
+    "420295201694": {
+      "resumen": "El Destape propone planes de teatro, música y cultura para el fin de semana largo en el Centro Cultural Morán de Buenos Aires."
+    },
+    "c46bafe9e006": {
+      "resumen": "La Municipalidad de Merlo invita a la Expo Joven XXI en el Teatro Municipal."
+    },
+    "5d407c0a91d8": {
+      "resumen": "La Municipalidad de Merlo presenta un ciclo de músicos locales en el Teatro Municipal."
+    },
+    "13b9c6ac239c": {
+      "resumen": "Agencia NOVA informa que Buenos Aires premió a los mejores restaurantes, bares y propuestas gastronómicas de 2026."
+    },
+    "04fbd039721d": {
+      "resumen": "El Destape sugiere cinco planes para disfrutar el fin de semana largo de diciembre sin salir de Buenos Aires."
+    },
+    "0c9a227f7aeb": {
+      "resumen": "Infobae repasa a los protagonistas del año elegidos por la gastronomía porteña, entre bodegones, parrillas y alta cocina."
     }
   }
 }
