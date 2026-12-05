@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T22:10:30Z",
+  "generated_at": "2026-12-05T10:09:43Z",
   "summaries": {
     "8f0f9c899127": {
       "resumen": "Infobae informa que siete restaurantes argentinos quedaron entre los 50 mejores de América Latina en el ranking regional."
@@ -7,11 +7,6 @@
     "778457b9b2e1": {
       "resumen": "Carta de respuesta publicada en el Journal of Clinical Oncology (JCO) sobre la frecuencia de la progresión exclusiva en el cerebro en el cáncer de pulmón de células pequeñas en estadio extendido, en el marco del debate generado por un estudio reciente. Completa la discusión científica sobre un tema relevante para el seguimiento de estos pacientes.",
       "destacado": false
-    },
-    "e68e41037fd8": {
-      "resumen": "Estudio publicado en el Journal of Clinical Oncology (JCO) que reevalúa con qué frecuencia el cáncer de pulmón de células pequeñas en estadio extendido progresa exclusivamente en el cerebro, un dato clave para decidir la vigilancia con resonancia magnética y el uso de irradiación craneal profiláctica. Generó una réplica de otros autores, lo que muestra que el tema es controvertido.",
-      "destacado": false,
-      "analisis": "Diseño: probablemente un análisis de cohorte retrospectivo o una revisión secundaria de datos de pacientes con cáncer de pulmón de células pequeñas en estadio extendido; el título no detalla aleatorización, cantidad de centros ni de pacientes.\nPoblación: pacientes con cáncer de pulmón de células pequeñas en estadio extendido que recibieron tratamiento de primera línea y fueron seguidos para detectar patrones de progresión, en particular la progresión exclusiva a nivel cerebral.\nIntervención: no aplica un tratamiento nuevo; se analiza la frecuencia de progresión cerebral aislada como desenlace de seguimiento.\nResultados: no se dispone de las cifras exactas de incidencia de progresión cerebral aislada, ya que no se pudo acceder al abstract.\nLimitaciones: la estimación de la frecuencia de progresión cerebral depende fuertemente de la intensidad y el momento de la vigilancia con imágenes, lo que puede introducir sesgos de detección; la existencia de una réplica crítica sugiere discrepancias metodológicas con otros grupos.\nMensaje: una frecuencia distinta a la asumida previamente podría modificar las recomendaciones sobre la vigilancia cerebral con resonancia magnética y el uso de irradiación craneal profiláctica en esta población.\nNota: análisis sin acceso al abstract."
     },
     "0c9a227f7aeb": {
       "resumen": "Infobae repasa a los protagonistas del año elegidos por la gastronomía porteña, entre bodegones, parrillas y alta cocina."
@@ -25,23 +20,6 @@
       "resumen": "Un estudio asocia la cercanía geográfica a sitios Superfund (áreas contaminadas identificadas por la agencia ambiental de Estados Unidos para su remediación) con una mayor incidencia de leucemia y linfoma de aparición temprana. Relevante por el vínculo entre exposición ambiental y cáncer hematológico en población joven.",
       "destacado": false,
       "analisis": "Diseño: probablemente un estudio ecológico o de cohorte poblacional que cruza registros de cáncer con la ubicación geográfica de sitios Superfund (zonas contaminadas catalogadas por la Agencia de Protección Ambiental de Estados Unidos); no se especifica aleatorización ni cantidad de centros sin el abstract.\nPoblación: personas con diagnóstico de leucemia o linfoma de aparición temprana residentes cerca de sitios Superfund, comparadas con población sin esa exposición.\nIntervención: no hay intervención terapéutica; se evalúa la exposición ambiental por proximidad geográfica al sitio contaminado.\nResultados: no se dispone de cifras de riesgo relativo ni intervalos de confianza por falta de acceso al abstract.\nLimitaciones: los estudios ecológicos no permiten establecer causalidad individual, hay riesgo de factores de confusión socioeconómicos y ambientales no medidos, y la proximidad geográfica no equivale necesariamente a exposición real.\nMensaje: suma evidencia a favor de la vigilancia ambiental como parte de la prevención oncológica, aunque todavía no cambia las recomendaciones clínicas individuales.\nNota: análisis sin acceso al abstract."
-    },
-    "3ca667826da6": {
-      "resumen": "La irradiación parcial de la mama (radioterapia acotada a la zona del tumor, en lugar de toda la glándula) mostró bajas tasas de recurrencia a 5 años en pacientes con cáncer de mama de bajo riesgo. Respalda la tendencia a achicar el campo de radioterapia en pacientes seleccionadas, con menor toxicidad.",
-      "destacado": false,
-      "analisis": "Diseño: por el título parece un estudio con seguimiento a 5 años (ensayo clínico o cohorte prospectiva) que evalúa la irradiación parcial de la mama; no se precisan aleatorización, cegamiento, cantidad de centros ni de pacientes sin el abstract.\nPoblación: pacientes con cáncer de mama de bajo riesgo, presumiblemente en estadios tempranos y con características tumorales favorables.\nIntervención: irradiación parcial de la mama (tratamiento acotado a la zona del tumor), con comparación implícita frente a la irradiación de toda la mama.\nResultados: se reportan 'bajas tasas de recurrencia a 5 años', pero sin cifras exactas de supervivencia libre de recurrencia, razones de riesgo ni intervalos de confianza por falta de acceso al abstract.\nLimitaciones: sin el abstract no se puede evaluar el tamaño de muestra ni si hubo comparación directa con irradiación total de la mama; un seguimiento de 5 años puede ser insuficiente para captar recurrencias tardías.\nMensaje: si se confirman las cifras, refuerza la tendencia a acortar y acotar los campos de radioterapia en pacientes seleccionadas de bajo riesgo, reduciendo toxicidad sin resignar control local.\nNota: análisis sin acceso al abstract."
-    },
-    "569cbcf66f6a": {
-      "resumen": "La FDA (Administración de Alimentos y Medicamentos de Estados Unidos) otorgó la designación de vía rápida (Fast Track) a la droga en investigación JNJ-1900 para el cáncer de pulmón de células no pequeñas (NSCLC, por su sigla en inglés) irresecable. Acelera el desarrollo clínico y la revisión regulatoria, aunque todavía no implica resultados de eficacia.",
-      "destacado": false
-    },
-    "ace17d08b812": {
-      "resumen": "OncLive repasa en formato de quiz semanal las noticias oncológicas más relevantes de los últimos días, con temas de linfoma del sistema nervioso central, cáncer de endometrio, melanoma uveal y cáncer de pulmón. Sirve como repaso rápido de actualizaciones recientes del área.",
-      "destacado": false
-    },
-    "864601f8d337": {
-      "resumen": "Especialistas en cáncer de mama destacan los resúmenes (abstracts) más relevantes a seguir en el Simposio de Cáncer de Mama de San Antonio (SABCS, por su sigla en inglés) 2026, el congreso internacional de referencia en el área. Sirve de guía para anticipar las novedades que se presentarán en el encuentro.",
-      "destacado": false
     },
     "38fb9457e0ad": {
       "resumen": "Artículo de revisión publicado en el Journal of Clinical Oncology (JCO) sobre las estrategias terapéuticas en expansión para el cáncer de próstata metastásico resistente a los moduladores de la vía de los andrógenos (hormonoterapia de nueva generación). Repasa el panorama de tratamiento en una población de manejo clínico complejo.",
@@ -61,9 +39,6 @@
     "05be97fdc18e": {
       "resumen": "Vogue muestra la colección Pre-Fall 2027 de la marca Sea, de cara a la próxima temporada."
     },
-    "391030d7e30b": {
-      "resumen": "Vogue presenta la colección Pre-Fall 2027 del diseñador Yigal Azrouël."
-    },
     "b218138aec3d": {
       "resumen": "La actriz Jessica Alba combinó una campera estilo motoquero con jeans, un look recomendado para el invierno 2026."
     },
@@ -72,15 +47,6 @@
     },
     "b24e3a2b88fd": {
       "resumen": "InStyle México repasa las bufandas que marcan tendencia esta temporada de invierno."
-    },
-    "9dfe9e77a8eb": {
-      "resumen": "La cuarta edición de Global Couture U.S. reunió a diseñadores latinoamericanos que mostraron sus creaciones en Estados Unidos."
-    },
-    "6628e416824c": {
-      "resumen": "Emma Watson combinó zapatos bicolor con una falda midi de cuero en uno de los looks más elegantes de diciembre."
-    },
-    "9676d02ea20f": {
-      "resumen": "La revista OHLALÁ repasa los looks de la reina Máxima de Holanda durante 2026 y las tendencias que marcaron su estilo."
     },
     "408464e64872": {
       "resumen": "El Teatro Colón presentó su temporada 2027, con una programación de alcance internacional."
@@ -91,20 +57,51 @@
     "a127ec1cb57b": {
       "resumen": "Una guía con más de 60 propuestas para el fin de semana largo del 4 al 8 de diciembre en Buenos Aires, entre recitales, teatro, cine, streaming y muestras, muchas gratuitas."
     },
-    "7ce8c57485ea": {
-      "resumen": "El Teatro Colón anunció su temporada 2027 con siete óperas y una presentación de ballet en Nueva York."
-    },
-    "6d0247c86c8a": {
-      "resumen": "Una propuesta que combina teatro y degustación de vinos para una salida distinta en Buenos Aires."
-    },
     "0ac832f1a4ff": {
       "resumen": "The Gourmet Journal presenta el ranking de los 50 mejores restaurantes de América Latina en 2026."
     },
-    "67ee7ecb82dd": {
-      "resumen": "Una selección de actividades para hacer este fin de semana en los barrios de Palermo y Recoleta."
-    },
     "e1fe09081903": {
       "resumen": "El Destape recomienda actividades de teatro, música y cultura en el Centro Cultural Morán para el fin de semana largo."
+    },
+    "a36636e6a180": {
+      "resumen": "Perfil del Dr. Ismaheel O. Lawal, médico citado por OncLive en su cobertura sobre terapia con radioligandos dirigida al PSMA (antígeno prostático específico de membrana) en cáncer de próstata. Sirve como referencia de la fuente de la nota relacionada.",
+      "destacado": false
+    },
+    "35d0d4837b29": {
+      "resumen": "El Dr. Ismaheel Lawal opina en OncLive sobre adelantar el uso de la terapia con radioligandos dirigida al PSMA (antígeno prostático específico de membrana, una diana molecular de las células prostáticas) a etapas más tempranas del cáncer de próstata, hoy reservada mayormente para enfermedad avanzada.",
+      "destacado": false
+    },
+    "f9b2012bbf9e": {
+      "resumen": "Un biomarcador histológico basado en inteligencia artificial identificó mayor riesgo de recurrencia en pacientes con cáncer de vejiga no músculo-invasivo (NMIBC, por su sigla en inglés) de alto grado que no recibieron BCG (bacilo de Calmette-Guérin, la inmunoterapia intravesical estándar). Podría ayudar a seleccionar mejor a quién vigilar más de cerca o tratar de forma más intensiva.",
+      "destacado": false,
+      "analisis": "Diseño: por el título parece un estudio de validación de un biomarcador histológico basado en inteligencia artificial (modelo que analiza imágenes de histopatología); no se especifican aleatorización, cegamiento, cantidad de centros ni de pacientes sin acceso a la fuente original.\nPoblación: pacientes con cáncer de vejiga no músculo-invasivo (NMIBC) de alto grado que no habían recibido tratamiento con BCG (bacilo de Calmette-Guérin).\nIntervención: aplicación de un biomarcador de inteligencia artificial sobre muestras de histología para estratificar el riesgo de recurrencia; no hay una intervención terapéutica activa en comparación.\nResultados: no se dispone de cifras de riesgo relativo, sensibilidad ni intervalos de confianza por no contar con el artículo original.\nLimitaciones: los biomarcadores de inteligencia artificial requieren validación externa en cohortes independientes antes de uso clínico, y el título no permite conocer el tamaño muestral ni el diseño exacto.\nMensaje: si se valida, podría ayudar a identificar con más precisión a los pacientes con NMIBC de alto grado con mayor riesgo de recurrencia que se beneficiarían de vigilancia más estrecha o tratamiento intensificado.\nNota: análisis sin acceso al abstract."
+    },
+    "d4ae43c81bdb": {
+      "resumen": "Cobertura del Congreso Anual de la Sociedad Radiológica de Norteamérica (RSNA, por su sigla en inglés) 2026, con las novedades en imágenes diagnósticas de interés oncológico presentadas en el encuentro. Sirve como guía general de lo más relevante del congreso.",
+      "destacado": false
+    },
+    "87e1febebe21": {
+      "resumen": "Revisión sistemática publicada en el Journal of Clinical Oncology (JCO) sobre la seguridad y el orden de administración (secuenciación) de la radioterapia y la hormonoterapia (terapia endocrina) en cáncer de mama en estadio temprano. Ordena la evidencia disponible para definir qué conviene indicar primero y con qué perfil de seguridad.",
+      "destacado": false,
+      "analisis": "Diseño: revisión sistemática de la literatura sobre radioterapia y terapia endocrina en cáncer de mama temprano; al resumir estudios previos en lugar de reclutar una cohorte propia, no aplican cifras de aleatorización, cegamiento ni número de centros o pacientes de un único ensayo.\nPoblación: pacientes con cáncer de mama en estadio temprano candidatas a recibir tanto radioterapia como hormonoterapia (terapia endocrina) adyuvante.\nIntervención: comparación de distintas secuencias de administración (radioterapia seguida de terapia endocrina, en simultáneo, o en orden inverso) y su impacto en la seguridad.\nResultados: no se dispone de cifras agregadas de toxicidad ni de control local por falta de acceso al texto completo.\nLimitaciones: las revisiones sistemáticas dependen de la calidad y heterogeneidad de los estudios originales incluidos, lo que puede limitar la fuerza de las conclusiones sobre la secuencia óptima.\nMensaje: ayuda a los equipos tratantes a decidir con más fundamento el orden de radioterapia y hormonoterapia en cáncer de mama temprano, buscando minimizar toxicidad sin resignar eficacia.\nNota: análisis sin acceso al abstract."
+    },
+    "40dbc05ddb42": {
+      "resumen": "Vogue presenta la colección Pre-Fall 2027 de la marca Kallmeyer, con sus propuestas para la próxima temporada."
+    },
+    "b4003c25337d": {
+      "resumen": "Vogue México recomienda regalos de belleza para sorprender esta Navidad 2026."
+    },
+    "95c7ec5573aa": {
+      "resumen": "Un repaso de las tendencias de moda, belleza y estilo de vida que se mantendrán vigentes en 2027."
+    },
+    "75a371ba823a": {
+      "resumen": "Vogue México revela un método escandinavo que ayudaría a mejorar la calidad del sueño en solo diez minutos."
+    },
+    "8eed89d6aa7e": {
+      "resumen": "Fechas, sedes y programación de la primera edición del Festival Lumière de cine clásico y restaurado en Buenos Aires."
+    },
+    "61296270ed60": {
+      "resumen": "Una mirada sobre Buenos Aires como la ciudad que reúne la diversidad de todo el país."
     }
   }
 }
