@@ -1,15 +1,9 @@
 {
-  "generated_at": "2026-12-05T10:09:43Z",
+  "generated_at": "2026-12-05T22:09:46Z",
   "summaries": {
-    "8f0f9c899127": {
-      "resumen": "Infobae informa que siete restaurantes argentinos quedaron entre los 50 mejores de América Latina en el ranking regional."
-    },
     "778457b9b2e1": {
       "resumen": "Carta de respuesta publicada en el Journal of Clinical Oncology (JCO) sobre la frecuencia de la progresión exclusiva en el cerebro en el cáncer de pulmón de células pequeñas en estadio extendido, en el marco del debate generado por un estudio reciente. Completa la discusión científica sobre un tema relevante para el seguimiento de estos pacientes.",
       "destacado": false
-    },
-    "0c9a227f7aeb": {
-      "resumen": "Infobae repasa a los protagonistas del año elegidos por la gastronomía porteña, entre bodegones, parrillas y alta cocina."
     },
     "fc329609a7a4": {
       "resumen": "Un estudio sugiere que la calcificación de las arterias mamarias detectada de forma incidental en la mamografía de rastreo podría servir como señal de alerta temprana de enfermedad coronaria no diagnosticada. Un hallazgo que conecta la radiología mamaria con la cardio-oncología y podría ayudar a identificar riesgo cardiovascular en pacientes que hoy pasa inadvertido.",
@@ -30,6 +24,11 @@
       "destacado": true,
       "analisis": "Diseño: ensayo clínico cooperativo multicéntrico del grupo ECOG-ACRIN (identificador EAI142) que incorpora un estudio de imágenes (FES-PET) como herramienta predictiva; no se dispone de datos de aleatorización, cegamiento ni número exacto de centros y pacientes sin el abstract.\nPoblación: pacientes con cáncer de mama metastásico de diagnóstico reciente, candidatas a tratamiento endocrino (hormonal) de primera línea, presumiblemente con receptores hormonales positivos.\nIntervención: realización de un estudio FES-PET (que mide la expresión de receptores de estrógeno en las lesiones tumorales) antes de iniciar la terapia endocrina de primera línea, para evaluar su valor predictivo de respuesta.\nResultados: no se cuenta con cifras de sensibilidad, especificidad ni supervivencia libre de progresión asociadas a la captación de FES-PET por falta de acceso al abstract.\nLimitaciones: la heterogeneidad de la captación tumoral de FES-PET entre distintas lesiones de un mismo paciente puede complicar la interpretación, y se trata de una herramienta todavía poco disponible fuera de centros de investigación.\nMensaje: si logra validar su valor predictivo, el FES-PET podría ayudar a seleccionar mejor a las pacientes que se beneficiarán de la hormonoterapia sola, evitando agregar quimioterapia o terapias dirigidas de forma innecesaria.\nNota: análisis sin acceso al abstract."
     },
+    "87e1febebe21": {
+      "resumen": "Revisión sistemática publicada en el Journal of Clinical Oncology (JCO) sobre la seguridad y el orden de administración (secuenciación) de la radioterapia y la hormonoterapia (terapia endocrina) en cáncer de mama en estadio temprano. Ordena la evidencia disponible para definir qué conviene indicar primero y con qué perfil de seguridad.",
+      "destacado": false,
+      "analisis": "Diseño: revisión sistemática de la literatura sobre radioterapia y terapia endocrina en cáncer de mama temprano; al resumir estudios previos en lugar de reclutar una cohorte propia, no aplican cifras de aleatorización, cegamiento ni número de centros o pacientes de un único ensayo.\nPoblación: pacientes con cáncer de mama en estadio temprano candidatas a recibir tanto radioterapia como hormonoterapia (terapia endocrina) adyuvante.\nIntervención: comparación de distintas secuencias de administración (radioterapia seguida de terapia endocrina, en simultáneo, o en orden inverso) y su impacto en la seguridad.\nResultados: no se dispone de cifras agregadas de toxicidad ni de control local por falta de acceso al texto completo.\nLimitaciones: las revisiones sistemáticas dependen de la calidad y heterogeneidad de los estudios originales incluidos, lo que puede limitar la fuerza de las conclusiones sobre la secuencia óptima.\nMensaje: ayuda a los equipos tratantes a decidir con más fundamento el orden de radioterapia y hormonoterapia en cáncer de mama temprano, buscando minimizar toxicidad sin resignar eficacia.\nNota: análisis sin acceso al abstract."
+    },
     "c241e7f7c6d7": {
       "resumen": "Vogue presenta la colección Pre-Fall 2027 de la diseñadora Jamie Haller, con sus propuestas para la próxima temporada."
     },
@@ -39,17 +38,8 @@
     "05be97fdc18e": {
       "resumen": "Vogue muestra la colección Pre-Fall 2027 de la marca Sea, de cara a la próxima temporada."
     },
-    "b218138aec3d": {
-      "resumen": "La actriz Jessica Alba combinó una campera estilo motoquero con jeans, un look recomendado para el invierno 2026."
-    },
-    "ff909334c4a2": {
-      "resumen": "Victoria Beckham lució zapatos azules y pantalones cigarette, una combinación elegante para este diciembre."
-    },
-    "b24e3a2b88fd": {
-      "resumen": "InStyle México repasa las bufandas que marcan tendencia esta temporada de invierno."
-    },
-    "408464e64872": {
-      "resumen": "El Teatro Colón presentó su temporada 2027, con una programación de alcance internacional."
+    "40dbc05ddb42": {
+      "resumen": "Vogue presenta la colección Pre-Fall 2027 de la marca Kallmeyer, con sus propuestas para la próxima temporada."
     },
     "528fcdd0c39d": {
       "resumen": "La Nación propone planes para el fin de semana largo en Buenos Aires: cine al aire libre, un festival de cocina italiana y música en vivo."
@@ -60,48 +50,61 @@
     "0ac832f1a4ff": {
       "resumen": "The Gourmet Journal presenta el ranking de los 50 mejores restaurantes de América Latina en 2026."
     },
-    "e1fe09081903": {
-      "resumen": "El Destape recomienda actividades de teatro, música y cultura en el Centro Cultural Morán para el fin de semana largo."
-    },
-    "a36636e6a180": {
-      "resumen": "Perfil del Dr. Ismaheel O. Lawal, médico citado por OncLive en su cobertura sobre terapia con radioligandos dirigida al PSMA (antígeno prostático específico de membrana) en cáncer de próstata. Sirve como referencia de la fuente de la nota relacionada.",
+    "c576a3a09cdb": {
+      "resumen": "OncLive (portal especializado en oncología) selecciona los cinco artículos más relevantes de la semana del 29 de noviembre. Funciona como un resumen curado para repasar rápido las noticias oncológicas más destacadas de esos días.",
       "destacado": false
     },
-    "35d0d4837b29": {
-      "resumen": "El Dr. Ismaheel Lawal opina en OncLive sobre adelantar el uso de la terapia con radioligandos dirigida al PSMA (antígeno prostático específico de membrana, una diana molecular de las células prostáticas) a etapas más tempranas del cáncer de próstata, hoy reservada mayormente para enfermedad avanzada.",
+    "ba44162154fc": {
+      "resumen": "Perfil biográfico del Dr. Matthew Park, PhD, especialista citado por OncLive en su cobertura de investigación oncológica. Funciona como ficha de referencia del experto mencionado en notas relacionadas del portal.",
       "destacado": false
     },
-    "f9b2012bbf9e": {
-      "resumen": "Un biomarcador histológico basado en inteligencia artificial identificó mayor riesgo de recurrencia en pacientes con cáncer de vejiga no músculo-invasivo (NMIBC, por su sigla en inglés) de alto grado que no recibieron BCG (bacilo de Calmette-Guérin, la inmunoterapia intravesical estándar). Podría ayudar a seleccionar mejor a quién vigilar más de cerca o tratar de forma más intensiva.",
+    "b64ab688f2aa": {
+      "resumen": "OncLive encuestó a especialistas para identificar los resúmenes científicos (abstracts) sobre neoplasias hematológicas (cánceres de la sangre, como leucemias y linfomas) más esperados del congreso anual de la Sociedad Americana de Hematología (ASH, por su sigla en inglés) 2026. Una guía anticipada de lo que se viene en ese campo.",
+      "destacado": false
+    },
+    "1b53ac3d8716": {
+      "resumen": "El Dr. Daniel P. Petrylak comenta en The ASCO Post los resultados del primer estudio en humanos de ARV-110 (bavdegalutamide), una molécula tipo PROTAC (degradador dirigido de proteínas) que elimina el receptor de andrógenos, en cáncer de próstata metastásico. Relevante por tratarse de un mecanismo de acción novedoso con actividad antitumoral inicial.",
       "destacado": false,
-      "analisis": "Diseño: por el título parece un estudio de validación de un biomarcador histológico basado en inteligencia artificial (modelo que analiza imágenes de histopatología); no se especifican aleatorización, cegamiento, cantidad de centros ni de pacientes sin acceso a la fuente original.\nPoblación: pacientes con cáncer de vejiga no músculo-invasivo (NMIBC) de alto grado que no habían recibido tratamiento con BCG (bacilo de Calmette-Guérin).\nIntervención: aplicación de un biomarcador de inteligencia artificial sobre muestras de histología para estratificar el riesgo de recurrencia; no hay una intervención terapéutica activa en comparación.\nResultados: no se dispone de cifras de riesgo relativo, sensibilidad ni intervalos de confianza por no contar con el artículo original.\nLimitaciones: los biomarcadores de inteligencia artificial requieren validación externa en cohortes independientes antes de uso clínico, y el título no permite conocer el tamaño muestral ni el diseño exacto.\nMensaje: si se valida, podría ayudar a identificar con más precisión a los pacientes con NMIBC de alto grado con mayor riesgo de recurrencia que se beneficiarían de vigilancia más estrecha o tratamiento intensificado.\nNota: análisis sin acceso al abstract."
+      "analisis": "Diseño: estudio de fase I, primero en humanos (first-in-human), de escalada de dosis; no se dispone de datos sobre aleatorización, cegamiento, ni número exacto de centros y pacientes sin acceso al artículo original.\nPoblación: hombres con cáncer de próstata metastásico resistente a la castración, en general pretratados con terapias hormonales previas.\nIntervención: administración de ARV-110 (bavdegalutamide), un degradador dirigido de proteínas (PROTAC) que apunta al receptor de andrógenos; sin comparador, al tratarse de un estudio de fase temprana.\nResultados: no se cuenta con cifras de tasa de respuesta, supervivencia libre de progresión ni intervalos de confianza por falta de acceso al abstract; el título solo señala actividad antitumoral.\nLimitaciones: los estudios de fase I con pocos pacientes no permiten establecer eficacia definitiva ni comparar con el estándar de tratamiento, y suelen estar orientados principalmente a evaluar seguridad y dosis.\nMensaje: aporta una señal temprana sobre un mecanismo de acción novedoso (degradación del receptor de andrógenos) que podría ampliar las opciones terapéuticas en cáncer de próstata resistente a la castración, aunque se necesitan estudios de fases posteriores para confirmar beneficio clínico.\nNota: análisis sin acceso al abstract."
     },
-    "d4ae43c81bdb": {
-      "resumen": "Cobertura del Congreso Anual de la Sociedad Radiológica de Norteamérica (RSNA, por su sigla en inglés) 2026, con las novedades en imágenes diagnósticas de interés oncológico presentadas en el encuentro. Sirve como guía general de lo más relevante del congreso.",
-      "destacado": false
+    "decc32471c00": {
+      "resumen": "Jennifer Lopez estrenó un corte con flequillo que, según Vogue México, promete un efecto rejuvenecedor para cerrar el año."
     },
-    "87e1febebe21": {
-      "resumen": "Revisión sistemática publicada en el Journal of Clinical Oncology (JCO) sobre la seguridad y el orden de administración (secuenciación) de la radioterapia y la hormonoterapia (terapia endocrina) en cáncer de mama en estadio temprano. Ordena la evidencia disponible para definir qué conviene indicar primero y con qué perfil de seguridad.",
-      "destacado": false,
-      "analisis": "Diseño: revisión sistemática de la literatura sobre radioterapia y terapia endocrina en cáncer de mama temprano; al resumir estudios previos en lugar de reclutar una cohorte propia, no aplican cifras de aleatorización, cegamiento ni número de centros o pacientes de un único ensayo.\nPoblación: pacientes con cáncer de mama en estadio temprano candidatas a recibir tanto radioterapia como hormonoterapia (terapia endocrina) adyuvante.\nIntervención: comparación de distintas secuencias de administración (radioterapia seguida de terapia endocrina, en simultáneo, o en orden inverso) y su impacto en la seguridad.\nResultados: no se dispone de cifras agregadas de toxicidad ni de control local por falta de acceso al texto completo.\nLimitaciones: las revisiones sistemáticas dependen de la calidad y heterogeneidad de los estudios originales incluidos, lo que puede limitar la fuerza de las conclusiones sobre la secuencia óptima.\nMensaje: ayuda a los equipos tratantes a decidir con más fundamento el orden de radioterapia y hormonoterapia en cáncer de mama temprano, buscando minimizar toxicidad sin resignar eficacia.\nNota: análisis sin acceso al abstract."
+    "8a99b72c5ebc": {
+      "resumen": "HOLA repasa, a partir del estilo de Kylie Jenner, con qué zapatos combinar los leggings acampanados para lograr un look elegante."
     },
-    "40dbc05ddb42": {
-      "resumen": "Vogue presenta la colección Pre-Fall 2027 de la marca Kallmeyer, con sus propuestas para la próxima temporada."
+    "cd2f8053946b": {
+      "resumen": "Vogue México selecciona los zapatos de tacón y planos más elegantes de la colección Pre-Fall 2027 de Dior."
     },
-    "b4003c25337d": {
-      "resumen": "Vogue México recomienda regalos de belleza para sorprender esta Navidad 2026."
+    "9f01d2f076d2": {
+      "resumen": "Vogue México repasa seis blusas de los años 2000 que vuelven a combinarse con faldas, jeans y pantalones esta temporada de otoño-invierno 2026."
     },
-    "95c7ec5573aa": {
-      "resumen": "Un repaso de las tendencias de moda, belleza y estilo de vida que se mantendrán vigentes en 2027."
+    "03df1634881c": {
+      "resumen": "Vogue México describe el 'nuevo utilitarismo' como la tendencia que marca la moda masculina de este invierno 2026."
     },
-    "75a371ba823a": {
-      "resumen": "Vogue México revela un método escandinavo que ayudaría a mejorar la calidad del sueño en solo diez minutos."
+    "8ae731093987": {
+      "resumen": "La Razón reúne cinco looks de famosas para inspirarse a la hora de vestir bien en diciembre."
     },
-    "8eed89d6aa7e": {
-      "resumen": "Fechas, sedes y programación de la primera edición del Festival Lumière de cine clásico y restaurado en Buenos Aires."
+    "b71ff86a28de": {
+      "resumen": "El Destape recomienda restaurantes porteños con menús especiales para Navidad y Año Nuevo."
     },
-    "61296270ed60": {
-      "resumen": "Una mirada sobre Buenos Aires como la ciudad que reúne la diversidad de todo el país."
+    "87283c1c6fe4": {
+      "resumen": "Buenos Aires Ciudad promociona la muestra inmersiva dedicada a la obra de Van Gogh."
+    },
+    "14601a6667da": {
+      "resumen": "InfoNegocios destaca que siete restaurantes de Buenos Aires integran el Top 50 gastronómico de América Latina, compartiendo el primer puesto regional con Lima."
+    },
+    "c9cd46315be0": {
+      "resumen": "Indie Hoy anuncia la llegada de la banda Midnight Generation a la Argentina."
+    },
+    "b9da22a9b822": {
+      "resumen": "Diario Popular cuenta que Francisco Leiva traslada su proyecto 'Hotel de París' a Buenos Aires."
+    },
+    "acbf5732375a": {
+      "resumen": "Canal26 adelanta el pronóstico del fin de semana largo en Buenos Aires: calor de hasta 33 grados, lluvias y un descenso de temperatura, con la mejor fecha para planes al aire libre."
+    },
+    "0c407c063cb3": {
+      "resumen": "Ópera Actual informa que el Teatro Colón presentará siete óperas en su temporada 2027."
     }
   }
 }
