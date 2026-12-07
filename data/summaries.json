@@ -1,97 +1,100 @@
 {
- "generated_at": "2026-12-06T22:09:08Z",
- "summaries": {
-  "778457b9b2e1": {
-   "resumen": "Carta de respuesta publicada en el Journal of Clinical Oncology (JCO) sobre la frecuencia de la progresión exclusiva en el cerebro en el cáncer de pulmón de células pequeñas en estadio extendido, en el marco del debate generado por un estudio reciente. Completa la discusión científica sobre un tema relevante para el seguimiento de estos pacientes.",
-   "destacado": false
-  },
-  "38fb9457e0ad": {
-   "resumen": "Artículo de revisión publicado en el Journal of Clinical Oncology (JCO) sobre las estrategias terapéuticas en expansión para el cáncer de próstata metastásico resistente a los moduladores de la vía de los andrógenos (hormonoterapia de nueva generación). Repasa el panorama de tratamiento en una población de manejo clínico complejo.",
-   "destacado": false
-  },
-  "71eca511ca00": {
-   "resumen": "Ensayo del grupo cooperativo ECOG-ACRIN (identificador EAI142) que evalúa si la tomografía por emisión de positrones con [18F]fluoroestradiol (FES-PET, un estudio por imágenes que detecta receptores de estrógeno en los tumores) puede predecir la respuesta a la hormonoterapia de primera línea en cáncer de mama metastásico recién diagnosticado. Una herramienta con potencial para personalizar el tratamiento endocrino y evitar quimioterapia innecesaria.",
-   "destacado": true,
-   "analisis": "Diseño: ensayo clínico cooperativo multicéntrico del grupo ECOG-ACRIN (identificador EAI142) que incorpora un estudio de imágenes (FES-PET) como herramienta predictiva; no se dispone de datos de aleatorización, cegamiento ni número exacto de centros y pacientes sin el abstract.\nPoblación: pacientes con cáncer de mama metastásico de diagnóstico reciente, candidatas a tratamiento endocrino (hormonal) de primera línea, presumiblemente con receptores hormonales positivos.\nIntervención: realización de un estudio FES-PET (que mide la expresión de receptores de estrógeno en las lesiones tumorales) antes de iniciar la terapia endocrina de primera línea, para evaluar su valor predictivo de respuesta.\nResultados: no se cuenta con cifras de sensibilidad, especificidad ni supervivencia libre de progresión asociadas a la captación de FES-PET por falta de acceso al abstract.\nLimitaciones: la heterogeneidad de la captación tumoral de FES-PET entre distintas lesiones de un mismo paciente puede complicar la interpretación, y se trata de una herramienta todavía poco disponible fuera de centros de investigación.\nMensaje: si logra validar su valor predictivo, el FES-PET podría ayudar a seleccionar mejor a las pacientes que se beneficiarán de la hormonoterapia sola, evitando agregar quimioterapia o terapias dirigidas de forma innecesaria.\nNota: análisis sin acceso al abstract."
-  },
-  "87e1febebe21": {
-   "resumen": "Revisión sistemática publicada en el Journal of Clinical Oncology (JCO) sobre la seguridad y el orden de administración (secuenciación) de la radioterapia y la hormonoterapia (terapia endocrina) en cáncer de mama en estadio temprano. Ordena la evidencia disponible para definir qué conviene indicar primero y con qué perfil de seguridad.",
-   "destacado": false,
-   "analisis": "Diseño: revisión sistemática de la literatura sobre radioterapia y terapia endocrina en cáncer de mama temprano; al resumir estudios previos en lugar de reclutar una cohorte propia, no aplican cifras de aleatorización, cegamiento ni número de centros o pacientes de un único ensayo.\nPoblación: pacientes con cáncer de mama en estadio temprano candidatas a recibir tanto radioterapia como hormonoterapia (terapia endocrina) adyuvante.\nIntervención: comparación de distintas secuencias de administración (radioterapia seguida de terapia endocrina, en simultáneo, o en orden inverso) y su impacto en la seguridad.\nResultados: no se dispone de cifras agregadas de toxicidad ni de control local por falta de acceso al texto completo.\nLimitaciones: las revisiones sistemáticas dependen de la calidad y heterogeneidad de los estudios originales incluidos, lo que puede limitar la fuerza de las conclusiones sobre la secuencia óptima.\nMensaje: ayuda a los equipos tratantes a decidir con más fundamento el orden de radioterapia y hormonoterapia en cáncer de mama temprano, buscando minimizar toxicidad sin resignar eficacia.\nNota: análisis sin acceso al abstract."
-  },
-  "40dbc05ddb42": {
-   "resumen": "Vogue presenta la colección Pre-Fall 2027 de la marca Kallmeyer, con sus propuestas para la próxima temporada."
-  },
-  "528fcdd0c39d": {
-   "resumen": "La Nación propone planes para el fin de semana largo en Buenos Aires: cine al aire libre, un festival de cocina italiana y música en vivo."
-  },
-  "c576a3a09cdb": {
-   "resumen": "OncLive (portal especializado en oncología) selecciona los cinco artículos más relevantes de la semana del 29 de noviembre. Funciona como un resumen curado para repasar rápido las noticias oncológicas más destacadas de esos días.",
-   "destacado": false
-  },
-  "ba44162154fc": {
-   "resumen": "Perfil biográfico del Dr. Matthew Park, PhD, especialista citado por OncLive en su cobertura de investigación oncológica. Funciona como ficha de referencia del experto mencionado en notas relacionadas del portal.",
-   "destacado": false
-  },
-  "1b53ac3d8716": {
-   "resumen": "El Dr. Daniel P. Petrylak comenta en The ASCO Post los resultados del primer estudio en humanos de ARV-110 (bavdegalutamide), una molécula tipo PROTAC (degradador dirigido de proteínas) que elimina el receptor de andrógenos, en cáncer de próstata metastásico. Relevante por tratarse de un mecanismo de acción novedoso con actividad antitumoral inicial.",
-   "destacado": false,
-   "analisis": "Diseño: estudio de fase I, primero en humanos (first-in-human), de escalada de dosis; no se dispone de datos sobre aleatorización, cegamiento, ni número exacto de centros y pacientes sin acceso al artículo original.\nPoblación: hombres con cáncer de próstata metastásico resistente a la castración, en general pretratados con terapias hormonales previas.\nIntervención: administración de ARV-110 (bavdegalutamide), un degradador dirigido de proteínas (PROTAC) que apunta al receptor de andrógenos; sin comparador, al tratarse de un estudio de fase temprana.\nResultados: no se cuenta con cifras de tasa de respuesta, supervivencia libre de progresión ni intervalos de confianza por falta de acceso al abstract; el título solo señala actividad antitumoral.\nLimitaciones: los estudios de fase I con pocos pacientes no permiten establecer eficacia definitiva ni comparar con el estándar de tratamiento, y suelen estar orientados principalmente a evaluar seguridad y dosis.\nMensaje: aporta una señal temprana sobre un mecanismo de acción novedoso (degradación del receptor de andrógenos) que podría ampliar las opciones terapéuticas en cáncer de próstata resistente a la castración, aunque se necesitan estudios de fases posteriores para confirmar beneficio clínico.\nNota: análisis sin acceso al abstract."
-  },
-  "b71ff86a28de": {
-   "resumen": "El Destape recomienda restaurantes porteños con menús especiales para Navidad y Año Nuevo."
-  },
-  "87283c1c6fe4": {
-   "resumen": "Buenos Aires Ciudad promociona la muestra inmersiva dedicada a la obra de Van Gogh."
-  },
-  "acbf5732375a": {
-   "resumen": "Canal26 adelanta el pronóstico del fin de semana largo en Buenos Aires: calor de hasta 33 grados, lluvias y un descenso de temperatura, con la mejor fecha para planes al aire libre."
-  },
-  "70ebcb81f2d6": {
-   "resumen": "El investigador principal del ensayo STAMPEDE (estudio clínico británico de plataforma adaptativa, con múltiples brazos y etapas, para cáncer de próstata), Nicholas James, repasa en The ASCO Post el análisis de costo-efectividad de los distintos esquemas evaluados en ese ensayo. Importa porque ayuda a decidir, entre las combinaciones ya probadas eficaces junto a la terapia de deprivación androgénica (bloqueo hormonal), cuáles convienen también por su relación costo-beneficio para los sistemas de salud.",
-   "destacado": false,
-   "analisis": "Diseño: análisis de costo-efectividad (subestudio económico secundario) dentro de STAMPEDE, ensayo multicéntrico de plataforma adaptativa con múltiples brazos y etapas realizado en el Reino Unido.\nPoblación: hombres con cáncer de próstata localmente avanzado o metastásico de alto riesgo que recibieron terapia de deprivación androgénica (bloqueo hormonal) de base.\nIntervención: comparación de los distintos esquemas agregados a la terapia de deprivación androgénica en las sucesivas etapas de STAMPEDE (por ejemplo docetaxel o abiraterona, entre otros), evaluando su relación costo-efectividad frente al tratamiento estándar.\nResultados: no se cuenta con cifras de razón de costo-efectividad incremental ni intervalos de confianza por falta de acceso al abstract o artículo original.\nLimitaciones: los resultados de costo-efectividad dependen fuertemente del sistema de salud y de los precios de referencia utilizados (en este caso, el Reino Unido), por lo que no siempre son trasladables a otros contextos, y al ser un análisis secundario queda sujeto a los supuestos del modelo económico.\nMensaje: ofrece un criterio adicional, más allá de la eficacia clínica, para priorizar qué combinaciones con terapia de deprivación androgénica conviene adoptar en los sistemas de salud.\nNota: análisis sin acceso al abstract."
-  },
-  "a20c8e75cb5b": {
-   "resumen": "Vogue México defiende el polémico look sin pantalones que usó Sabrina Carpenter en el desfile Pre-Fall 2027 de Dior."
-  },
-  "6c0de5a3639e": {
-   "resumen": "NewsDigitales propone tres escapadas de dos días cerca de Buenos Aires para el finde XXL de diciembre, con sus precios."
-  },
-  "b2fd7c9ffcc7": {
-   "resumen": "Radio Buenos Aires presenta Experiencia Misterio, una propuesta porteña que combina teatro, gastronomía y enigmas policiales."
-  },
-  "7e53fa8743cf": {
-   "resumen": "Primicias Rurales repasa qué hacer en Buenos Aires durante el finde largo, hasta el martes 8 de diciembre."
-  },
-  "5ba54f3021a8": {
-   "resumen": "Perfil biográfico del Dr. Kyle Concannon, especialista citado por OncLive en su cobertura de investigación oncológica. Funciona como ficha de referencia del experto mencionado en notas relacionadas del portal.",
-   "destacado": false
-  },
-  "d4ae43c81bdb": {
-   "resumen": "The ASCO Post cubre el congreso anual de la Sociedad Radiológica de Norteamérica (RSNA, por su sigla en inglés) 2026, que reúne novedades en diagnóstico por imágenes con aplicación directa en oncología. Sirve como puerta de entrada a los avances en radiología y medicina nuclear relevantes para el diagnóstico y seguimiento de pacientes oncológicos.",
-   "destacado": false
-  },
-  "da37a352196d": {
-   "resumen": "TN muestra cómo el pelo extralargo y lacio se impuso como tendencia, con los looks de Débora Nishimoto y Lola Latorre como referencia."
-  },
-  "bc162f2a7b77": {
-   "resumen": "La experta en imagen Piluka de Echegaray toma el estilo de Ana Botella, de 73 años, para mostrar que la edad no es motivo para resignar color, tendencias ni sensualidad."
-  },
-  "d31954de5a54": {
-   "resumen": "Cosmopolitan señala el regreso del polo a rayas como tendencia del invierno 2026, confirmado por el nuevo modelo que lanzó Uniqlo."
-  },
-  "db1ff9c0943f": {
-   "resumen": "Vogue México repasa las predicciones del horóscopo para este domingo 6 de diciembre."
-  },
-  "ff32d7187c17": {
-   "resumen": "Por los 42 años de la princesa Sofía de Suecia, HOLA repasa cómo sus vestidos de gala renovaron el protocolo real con un toque de tendencias."
-  },
-  "d0da7fed129d": {
-   "resumen": "InfoNegocios destaca que siete restaurantes porteños integran el Top 50 gastronómico de América Latina, con Buenos Aires compartiendo el primer puesto regional con Lima."
-  },
-  "b9da22a9b822": {
-   "resumen": "Diario Popular presenta la llegada de Francisco Leiva y su propuesta Hotel de París a Buenos Aires."
+  "generated_at": "2026-12-07T10:09:59Z",
+  "summaries": {
+    "778457b9b2e1": {
+      "resumen": "Carta de respuesta publicada en el Journal of Clinical Oncology (JCO) sobre la frecuencia de la progresión exclusiva en el cerebro en el cáncer de pulmón de células pequeñas en estadio extendido, en el marco del debate generado por un estudio reciente. Completa la discusión científica sobre un tema relevante para el seguimiento de estos pacientes.",
+      "destacado": false
+    },
+    "38fb9457e0ad": {
+      "resumen": "Artículo de revisión publicado en el Journal of Clinical Oncology (JCO) sobre las estrategias terapéuticas en expansión para el cáncer de próstata metastásico resistente a los moduladores de la vía de los andrógenos (hormonoterapia de nueva generación). Repasa el panorama de tratamiento en una población de manejo clínico complejo.",
+      "destacado": false
+    },
+    "71eca511ca00": {
+      "resumen": "Ensayo del grupo cooperativo ECOG-ACRIN (identificador EAI142) que evalúa si la tomografía por emisión de positrones con [18F]fluoroestradiol (FES-PET, un estudio por imágenes que detecta receptores de estrógeno en los tumores) puede predecir la respuesta a la hormonoterapia de primera línea en cáncer de mama metastásico recién diagnosticado. Una herramienta con potencial para personalizar el tratamiento endocrino y evitar quimioterapia innecesaria.",
+      "destacado": true,
+      "analisis": "Diseño: ensayo clínico cooperativo multicéntrico del grupo ECOG-ACRIN (identificador EAI142) que incorpora un estudio de imágenes (FES-PET) como herramienta predictiva; no se dispone de datos de aleatorización, cegamiento ni número exacto de centros y pacientes sin el abstract.\nPoblación: pacientes con cáncer de mama metastásico de diagnóstico reciente, candidatas a tratamiento endocrino (hormonal) de primera línea, presumiblemente con receptores hormonales positivos.\nIntervención: realización de un estudio FES-PET (que mide la expresión de receptores de estrógeno en las lesiones tumorales) antes de iniciar la terapia endocrina de primera línea, para evaluar su valor predictivo de respuesta.\nResultados: no se cuenta con cifras de sensibilidad, especificidad ni supervivencia libre de progresión asociadas a la captación de FES-PET por falta de acceso al abstract.\nLimitaciones: la heterogeneidad de la captación tumoral de FES-PET entre distintas lesiones de un mismo paciente puede complicar la interpretación, y se trata de una herramienta todavía poco disponible fuera de centros de investigación.\nMensaje: si logra validar su valor predictivo, el FES-PET podría ayudar a seleccionar mejor a las pacientes que se beneficiarán de la hormonoterapia sola, evitando agregar quimioterapia o terapias dirigidas de forma innecesaria.\nNota: análisis sin acceso al abstract."
+    },
+    "87e1febebe21": {
+      "resumen": "Revisión sistemática publicada en el Journal of Clinical Oncology (JCO) sobre la seguridad y el orden de administración (secuenciación) de la radioterapia y la hormonoterapia (terapia endocrina) en cáncer de mama en estadio temprano. Ordena la evidencia disponible para definir qué conviene indicar primero y con qué perfil de seguridad.",
+      "destacado": false,
+      "analisis": "Diseño: revisión sistemática de la literatura sobre radioterapia y terapia endocrina en cáncer de mama temprano; al resumir estudios previos en lugar de reclutar una cohorte propia, no aplican cifras de aleatorización, cegamiento ni número de centros o pacientes de un único ensayo.\nPoblación: pacientes con cáncer de mama en estadio temprano candidatas a recibir tanto radioterapia como hormonoterapia (terapia endocrina) adyuvante.\nIntervención: comparación de distintas secuencias de administración (radioterapia seguida de terapia endocrina, en simultáneo, o en orden inverso) y su impacto en la seguridad.\nResultados: no se dispone de cifras agregadas de toxicidad ni de control local por falta de acceso al texto completo.\nLimitaciones: las revisiones sistemáticas dependen de la calidad y heterogeneidad de los estudios originales incluidos, lo que puede limitar la fuerza de las conclusiones sobre la secuencia óptima.\nMensaje: ayuda a los equipos tratantes a decidir con más fundamento el orden de radioterapia y hormonoterapia en cáncer de mama temprano, buscando minimizar toxicidad sin resignar eficacia.\nNota: análisis sin acceso al abstract."
+    },
+    "528fcdd0c39d": {
+      "resumen": "La Nación propone planes para el fin de semana largo en Buenos Aires: cine al aire libre, un festival de cocina italiana y música en vivo."
+    },
+    "c576a3a09cdb": {
+      "resumen": "OncLive (portal especializado en oncología) selecciona los cinco artículos más relevantes de la semana del 29 de noviembre. Funciona como un resumen curado para repasar rápido las noticias oncológicas más destacadas de esos días.",
+      "destacado": false
+    },
+    "1b53ac3d8716": {
+      "resumen": "El Dr. Daniel P. Petrylak comenta en The ASCO Post los resultados del primer estudio en humanos de ARV-110 (bavdegalutamide), una molécula tipo PROTAC (degradador dirigido de proteínas) que elimina el receptor de andrógenos, en cáncer de próstata metastásico. Relevante por tratarse de un mecanismo de acción novedoso con actividad antitumoral inicial.",
+      "destacado": false,
+      "analisis": "Diseño: estudio de fase I, primero en humanos (first-in-human), de escalada de dosis; no se dispone de datos sobre aleatorización, cegamiento, ni número exacto de centros y pacientes sin acceso al artículo original.\nPoblación: hombres con cáncer de próstata metastásico resistente a la castración, en general pretratados con terapias hormonales previas.\nIntervención: administración de ARV-110 (bavdegalutamide), un degradador dirigido de proteínas (PROTAC) que apunta al receptor de andrógenos; sin comparador, al tratarse de un estudio de fase temprana.\nResultados: no se cuenta con cifras de tasa de respuesta, supervivencia libre de progresión ni intervalos de confianza por falta de acceso al abstract; el título solo señala actividad antitumoral.\nLimitaciones: los estudios de fase I con pocos pacientes no permiten establecer eficacia definitiva ni comparar con el estándar de tratamiento, y suelen estar orientados principalmente a evaluar seguridad y dosis.\nMensaje: aporta una señal temprana sobre un mecanismo de acción novedoso (degradación del receptor de andrógenos) que podría ampliar las opciones terapéuticas en cáncer de próstata resistente a la castración, aunque se necesitan estudios de fases posteriores para confirmar beneficio clínico.\nNota: análisis sin acceso al abstract."
+    },
+    "b71ff86a28de": {
+      "resumen": "El Destape recomienda restaurantes porteños con menús especiales para Navidad y Año Nuevo."
+    },
+    "acbf5732375a": {
+      "resumen": "Canal26 adelanta el pronóstico del fin de semana largo en Buenos Aires: calor de hasta 33 grados, lluvias y un descenso de temperatura, con la mejor fecha para planes al aire libre."
+    },
+    "70ebcb81f2d6": {
+      "resumen": "El investigador principal del ensayo STAMPEDE (estudio clínico británico de plataforma adaptativa, con múltiples brazos y etapas, para cáncer de próstata), Nicholas James, repasa en The ASCO Post el análisis de costo-efectividad de los distintos esquemas evaluados en ese ensayo. Importa porque ayuda a decidir, entre las combinaciones ya probadas eficaces junto a la terapia de deprivación androgénica (bloqueo hormonal), cuáles convienen también por su relación costo-beneficio para los sistemas de salud.",
+      "destacado": false,
+      "analisis": "Diseño: análisis de costo-efectividad (subestudio económico secundario) dentro de STAMPEDE, ensayo multicéntrico de plataforma adaptativa con múltiples brazos y etapas realizado en el Reino Unido.\nPoblación: hombres con cáncer de próstata localmente avanzado o metastásico de alto riesgo que recibieron terapia de deprivación androgénica (bloqueo hormonal) de base.\nIntervención: comparación de los distintos esquemas agregados a la terapia de deprivación androgénica en las sucesivas etapas de STAMPEDE (por ejemplo docetaxel o abiraterona, entre otros), evaluando su relación costo-efectividad frente al tratamiento estándar.\nResultados: no se cuenta con cifras de razón de costo-efectividad incremental ni intervalos de confianza por falta de acceso al abstract o artículo original.\nLimitaciones: los resultados de costo-efectividad dependen fuertemente del sistema de salud y de los precios de referencia utilizados (en este caso, el Reino Unido), por lo que no siempre son trasladables a otros contextos, y al ser un análisis secundario queda sujeto a los supuestos del modelo económico.\nMensaje: ofrece un criterio adicional, más allá de la eficacia clínica, para priorizar qué combinaciones con terapia de deprivación androgénica conviene adoptar en los sistemas de salud.\nNota: análisis sin acceso al abstract."
+    },
+    "b2fd7c9ffcc7": {
+      "resumen": "Radio Buenos Aires presenta Experiencia Misterio, una propuesta porteña que combina teatro, gastronomía y enigmas policiales."
+    },
+    "7e53fa8743cf": {
+      "resumen": "Primicias Rurales repasa qué hacer en Buenos Aires durante el finde largo, hasta el martes 8 de diciembre."
+    },
+    "5ba54f3021a8": {
+      "resumen": "Perfil biográfico del Dr. Kyle Concannon, especialista citado por OncLive en su cobertura de investigación oncológica. Funciona como ficha de referencia del experto mencionado en notas relacionadas del portal.",
+      "destacado": false
+    },
+    "d4ae43c81bdb": {
+      "resumen": "The ASCO Post cubre el congreso anual de la Sociedad Radiológica de Norteamérica (RSNA, por su sigla en inglés) 2026, que reúne novedades en diagnóstico por imágenes con aplicación directa en oncología. Sirve como puerta de entrada a los avances en radiología y medicina nuclear relevantes para el diagnóstico y seguimiento de pacientes oncológicos.",
+      "destacado": false
+    },
+    "b9da22a9b822": {
+      "resumen": "Diario Popular presenta la llegada de Francisco Leiva y su propuesta Hotel de París a Buenos Aires."
+    },
+    "b64ab688f2aa": {
+      "resumen": "OncLive encuestó a especialistas para identificar los resúmenes científicos (abstracts) sobre neoplasias hematológicas más esperados del congreso anual de la Sociedad Americana de Hematología (ASH, por su sigla en inglés) 2026. Funciona como guía rápida de qué estudios en leucemias, linfomas y mieloma van a marcar la agenda científica del encuentro.",
+      "destacado": false
+    },
+    "10b7196bb0b4": {
+      "resumen": "Un repaso por los 16 estrenos y regresos de series más esperados para 2027, con las plataformas donde se podrán ver."
+    },
+    "b3067716acdb": {
+      "resumen": "El mobiliario de plástico para patios cede terreno ante una estética retro de los años 70 que promete espacios exteriores más elegantes y naturales en 2027."
+    },
+    "c968f61314b4": {
+      "resumen": "Una guía sobre las tote bags, las bolsas grandes y versátiles que se consolidaron como uno de los accesorios más elegidos de la temporada."
+    },
+    "5a3a18ad097f": {
+      "resumen": "Qué es la curiosa tendencia que eligen los jóvenes de la generación Z para disfrutar de la experiencia de comprar sin gastar dinero real."
+    },
+    "bbfe3781ba29": {
+      "resumen": "Aqua Splash fue elegido el color del año y se inspira en los tonos del verano: todo lo que hay que saber sobre la tendencia."
+    },
+    "ba3a15285d2a": {
+      "resumen": "La cantante italiana Laura Pausini combinó pantalones rectos con zapatos bicolor de Chanel en una salida por Roma."
+    },
+    "53afb83b86db": {
+      "resumen": "La modelo y empresaria Hailey Bieber lució una colita de caballo estilo clean look, el peinado prolijo que se impone para las fiestas de fin de año."
+    },
+    "ba19b7a3f224": {
+      "resumen": "Quién es Violeta Kreimer, la productora argentina detrás del cortometraje de ficción que se quedó con el premio Oscar en su categoría."
+    },
+    "41e05712402a": {
+      "resumen": "El Teatro Colón sube la Sinfonía N.º 2 de Gustav Mahler, conocida como 'Resurrección', en una velada que invita a pensar el vínculo entre la vida y la música."
+    },
+    "8fa750c08d3a": {
+      "resumen": "Una guía con las actividades gratuitas y pagas para aprovechar el fin de semana largo en la Ciudad de Buenos Aires."
+    },
+    "08db9616d68d": {
+      "resumen": "Siete restaurantes porteños entraron al Top 50 de Latinoamérica, un ranking que Buenos Aires comparte en la cima junto con Lima."
+    }
   }
- }
 }
