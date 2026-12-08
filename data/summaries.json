@@ -1,33 +1,6 @@
 {
-  "generated_at": "2026-12-08T10:10:26Z",
+  "generated_at": "2026-12-08T22:10:36Z",
   "summaries": {
-    "8d602d784695": {
-      "resumen": "Nota de The ASCO Post sobre un estudio que asocia la exposición a material particulado fino (PM2.5, partículas de hasta 2,5 micrones que penetran profundo en el pulmón) proveniente de incendios forestales con un mayor riesgo de cáncer de mama. Importa porque suma evidencia sobre un factor ambiental cada vez más relevante por el aumento de los incendios forestales.",
-      "destacado": false,
-      "analisis": "Diseño: estudio observacional (probablemente de cohorte o caso-control) que vincula la exposición ambiental a material particulado fino (PM2.5) de incendios forestales con la incidencia de cáncer de mama; sin acceso al artículo no se puede precisar el tamaño muestral, el seguimiento ni el ajuste por factores de confusión.\nPoblación: mujeres expuestas a humo de incendios forestales, presumiblemente en regiones con eventos de este tipo documentados.\nIntervención: no aplica un tratamiento; se compara el nivel de exposición a PM2.5 de origen forestal entre personas con y sin cáncer de mama.\nResultados: no se cuenta con cifras de riesgo relativo, razón de momios ni intervalos de confianza por falta de acceso al artículo original.\nLimitaciones: los estudios observacionales sobre exposición ambiental son vulnerables a factores de confusión no medidos (tabaquismo, exposición ocupacional, nivel socioeconómico) y a la dificultad de cuantificar con precisión la exposición acumulada.\nMensaje: alerta sobre un posible factor de riesgo ambiental emergente para cáncer de mama, en un contexto de incendios forestales cada vez más frecuentes, aunque se necesita más evidencia antes de traducirlo en recomendaciones clínicas concretas.\nNota: análisis sin acceso al abstract."
-    },
-    "7dec7865b12a": {
-      "resumen": "La Dra. Graff comenta en OncLive el valor de los foros para médicos en formación (fellows) en la etapa temprana de su carrera como oncólogos de mama. Aporta una mirada sobre espacios de educación médica continua en esta subespecialidad.",
-      "destacado": false
-    },
-    "c0dbf4d514f4": {
-      "resumen": "La Dra. Kurian analiza en OncLive cómo preparar a los médicos en formación (fellows) para un panorama del cáncer de mama en constante cambio y para la práctica en centros comunitarios. Ofrece una perspectiva sobre la brecha entre los centros académicos y la práctica real.",
-      "destacado": false
-    },
-    "ba0bd6b6fa7d": {
-      "resumen": "The ASCO Post explora de forma general cómo la inteligencia artificial podría transformar la atención del cáncer en distintas especialidades, desde el diagnóstico hasta el tratamiento. Da un panorama hacia dónde va la tecnología en oncología, sin centrarse en un estudio puntual.",
-      "destacado": false
-    },
-    "30b3422a57a7": {
-      "resumen": "The ASCO Post difunde un análisis sobre cómo la accesibilidad a oncólogos (medida por ejemplo en distancia o densidad de especialistas por región) se relaciona con las tasas de mortalidad por cáncer en Estados Unidos. Relevante porque pone en primer plano las inequidades geográficas en el acceso a la atención oncológica.",
-      "destacado": false,
-      "analisis": "Diseño: probablemente un análisis ecológico o de registro poblacional que cruza datos de distribución geográfica de oncólogos con tasas de mortalidad por cáncer en Estados Unidos; sin el artículo no se puede precisar la fuente de datos, el período analizado ni el método estadístico.\nPoblación: población general de Estados Unidos estratificada por región o condado, según la disponibilidad local de oncólogos.\nIntervención: no hay intervención; se compara la accesibilidad a oncólogos (densidad de especialistas, distancia a centros de tratamiento) entre distintas áreas geográficas.\nResultados: no se dispone de cifras de asociación (razones de tasas, intervalos de confianza) por falta de acceso al artículo original.\nLimitaciones: los estudios ecológicos no permiten establecer causalidad individual y pueden estar afectados por factores de confusión como nivel socioeconómico, acceso a diagnóstico temprano y tipo de cobertura de salud.\nMensaje: refuerza la idea de que las barreras de acceso geográfico a la atención oncológica especializada podrían contribuir a peores resultados en cáncer, un dato relevante para políticas de distribución de recursos sanitarios.\nNota: análisis sin acceso al abstract."
-    },
-    "092728218cf2": {
-      "resumen": "OncLive repasa cómo la selección de pacientes y el involucramiento de los cirujanos condicionan el uso de cemiplimab (un anticuerpo que bloquea PD-1, una proteína de los linfocitos T que frena la respuesta inmune) en el período perioperatorio del carcinoma espinocelular cutáneo (CSCC) de alto riesgo. Interesa porque muestra las barreras prácticas para incorporar la inmunoterapia perioperatoria en un tumor de piel agresivo.",
-      "destacado": false,
-      "analisis": "Diseño: artículo de análisis de patrones de práctica clínica (probablemente basado en encuestas o entrevistas a especialistas) sobre el uso perioperatorio de cemiplimab en carcinoma espinocelular cutáneo de alto riesgo; sin el texto completo no se puede precisar la metodología exacta ni el número de centros o profesionales consultados.\nPoblación: pacientes con carcinoma espinocelular cutáneo (CSCC) de alto riesgo candidatos a tratamiento perioperatorio (neoadyuvante o adyuvante) con inmunoterapia.\nIntervención: uso de cemiplimab, un inhibidor de PD-1 (proteína de los linfocitos T que regula la respuesta inmune), en el contexto perioperatorio, frente al abordaje quirúrgico exclusivo.\nResultados: no se cuenta con cifras de tasas de uso, respuesta patológica ni supervivencia por falta de acceso al artículo original.\nLimitaciones: los análisis de patrones de práctica reflejan percepciones y decisiones reales pero no son ensayos clínicos, por lo que no permiten establecer eficacia ni seguridad de manera definitiva.\nMensaje: destaca que la adopción de la inmunoterapia perioperatoria en la práctica real depende tanto de criterios clínicos de selección de pacientes como de la confianza de los equipos quirúrgicos, un aspecto clave para trasladar la evidencia de ensayos a la práctica cotidiana.\nNota: análisis sin acceso al abstract."
-    },
     "956ff08e0e7f": {
       "resumen": "Estudio prospectivo publicado en el Journal of Clinical Oncology (JCO) que evalúa un programa de rastreo de cáncer de pulmón guiado por inteligencia artificial en personas asiáticas de alto riesgo que nunca fumaron. Importa porque el cáncer de pulmón en no fumadores asiáticos es una población creciente que no está bien cubierta por los criterios clásicos de rastreo, pensados para fumadores.",
       "destacado": true,
@@ -47,17 +20,6 @@
       "destacado": false,
       "analisis": "Diseño: revisión sistemática de la literatura sobre radioterapia y terapia endocrina en cáncer de mama temprano; al resumir estudios previos en lugar de reclutar una cohorte propia, no aplican cifras de aleatorización, cegamiento ni número de centros o pacientes de un único ensayo.\nPoblación: pacientes con cáncer de mama en estadio temprano candidatas a recibir tanto radioterapia como hormonoterapia (terapia endocrina) adyuvante.\nIntervención: comparación de distintas secuencias de administración (radioterapia seguida de terapia endocrina, en simultáneo, o en orden inverso) y su impacto en la seguridad.\nResultados: no se dispone de cifras agregadas de toxicidad ni de control local por falta de acceso al texto completo.\nLimitaciones: las revisiones sistemáticas dependen de la calidad y heterogeneidad de los estudios originales incluidos, lo que puede limitar la fuerza de las conclusiones sobre la secuencia óptima.\nMensaje: ayuda a los equipos tratantes a decidir con más fundamento el orden de radioterapia y hormonoterapia en cáncer de mama temprano, buscando minimizar toxicidad sin resignar eficacia.\nNota: análisis sin acceso al abstract."
     },
-    "a844f66b9d49": {
-      "resumen": "Carta de respuesta publicada en The New England Journal of Medicine (NEJM) en el marco del intercambio de correspondencia sobre daraxonrasib, un inhibidor de la proteína RAS, en cáncer de pulmón de células no pequeñas (CPCNP) con mutación en ese gen. Cierra la discusión planteada por otros lectores sobre los datos del estudio original.",
-      "destacado": false
-    },
-    "85ea5993e7c3": {
-      "resumen": "Carta publicada en The New England Journal of Medicine (NEJM) que comenta datos sobre daraxonrasib, un inhibidor de la proteína RAS, en el tratamiento del cáncer de pulmón de células no pequeñas (CPCNP) con mutación en ese gen. Aporta una mirada crítica complementaria al estudio original sobre esta droga.",
-      "destacado": false
-    },
-    "528fcdd0c39d": {
-      "resumen": "La Nación propone planes para el fin de semana largo en Buenos Aires: cine al aire libre, un festival de cocina italiana y música en vivo."
-    },
     "b71ff86a28de": {
       "resumen": "El Destape recomienda restaurantes porteños con menús especiales para Navidad y Año Nuevo."
     },
@@ -70,35 +32,8 @@
     "8fa750c08d3a": {
       "resumen": "Una guía con las actividades gratuitas y pagas para aprovechar el fin de semana largo en la Ciudad de Buenos Aires."
     },
-    "ab2330fbb691": {
-      "resumen": "Indie Hoy anuncia la llegada a la Argentina de The Avalanches, el dúo australiano de música electrónica."
-    },
-    "12f6a2f6ee1f": {
-      "resumen": "Vogue presenta la colección Pre-Fall 2027 de Khaite, la marca neoyorquina de la diseñadora Catherine Holstein."
-    },
-    "4de69cf0ddcc": {
-      "resumen": "Vogue repasa la colección Pre-Fall 2027 del diseñador Jonathan Simkhai."
-    },
-    "3f973f22b8ad": {
-      "resumen": "Vogue muestra la nueva colección Pre-Fall 2027 de la casa italiana Fendi."
-    },
     "ef5f87240285": {
       "resumen": "Canal26 cuenta qué colores reemplazan al clásico rojo y dorado en los árboles de Navidad de la temporada 2026."
-    },
-    "8f871903d7fd": {
-      "resumen": "TN señala qué color de los años 90 reemplaza al blanco en las paredes de los patios para 2027, por su elegancia y durabilidad."
-    },
-    "6e62d197462e": {
-      "resumen": "Juanita Tinelli, hija de Marcelo Tinelli, ya luce las zapatillas que marcarán tendencia en el invierno de 2027, según Caras."
-    },
-    "aafe632eadf3": {
-      "resumen": "Vogue México destaca los zapatos de tacón de fiesta de Zara y Mango inspirados en la diseñadora Carolina Herrera para las fiestas de fin de 2026."
-    },
-    "4f33cb5254c2": {
-      "resumen": "Vogue México propone siete colores de esmalte elegantes para probar antes de que termine 2026."
-    },
-    "f95b2358a0c3": {
-      "resumen": "El Mundo explica cómo combinar las zapatillas de estilo gorpcore, de aspecto outdoor y técnico, la tendencia del otoño-invierno 2026."
     },
     "5edcad9a5566": {
       "resumen": "Mundoclasico repasa la puesta de La Valquiria, de Richard Wagner, en Buenos Aires."
@@ -109,8 +44,63 @@
     "14601a6667da": {
       "resumen": "InfoNegocios destaca que Buenos Aires comparte el primer puesto gastronómico de Latinoamérica con Lima, con siete restaurantes porteños entre los 50 mejores de la región."
     },
-    "62c00b632a12": {
-      "resumen": "Página|12 presenta Hôtel Buenos Aires, una propuesta cultural para disfrutar en la ciudad."
+    "722d5b7775d3": {
+      "resumen": "Estudio que evalúa la factibilidad y la precisión de un programa de rastreo (screening) de cáncer de riñón asistido por inteligencia artificial. Importa porque el cáncer renal suele diagnosticarse en estadios avanzados al no contar con un método de detección temprana sistemático, y la inteligencia artificial podría ayudar a identificarlo antes.",
+      "destacado": false,
+      "analisis": "Diseño: estudio que evalúa la factibilidad y la exactitud de un programa de rastreo (screening) asistido por inteligencia artificial para cáncer de riñón; sin acceso al artículo completo no se puede precisar si fue prospectivo o retrospectivo, ni el número de centros o pacientes.\nPoblación: personas sometidas a estudios de imágenes (presumiblemente tomografías o ecografías) en las que se buscó aplicar el algoritmo de inteligencia artificial para detectar lesiones renales sospechosas.\nIntervención: uso de un sistema de inteligencia artificial para apoyar la detección o caracterización de lesiones renales, comparado presumiblemente contra la lectura convencional del radiólogo.\nResultados: no se dispone de cifras de sensibilidad, especificidad ni de tasa de detección por falta de acceso al abstract.\nLimitaciones: los estudios de factibilidad suelen tener tamaños de muestra acotados y no evalúan por sí solos el impacto en mortalidad o sobrediagnóstico, que requieren seguimiento a largo plazo.\nMensaje: si se confirma la precisión del sistema en estudios más grandes, podría sentar las bases para un futuro programa de rastreo sistemático de cáncer de riñón, hoy inexistente en la práctica habitual.\nNota: análisis sin acceso al abstract."
+    },
+    "f2f63d9e01da": {
+      "resumen": "Artículo de revisión de The ASCO Post sobre las estrategias de tratamiento en evolución para el mieloma múltiple, tanto en pacientes recién diagnosticados como en aquellos con enfermedad recaída o refractaria (que volvió a aparecer o no respondió a tratamientos previos). Sirve para actualizarse sobre hacia dónde avanza el manejo de este cáncer de la médula ósea.",
+      "destacado": false
+    },
+    "d3b332b9a420": {
+      "resumen": "Resultados preliminares de un estudio en fase temprana que combina ASKB589 (un anticuerpo dirigido contra Claudina 18.2, una proteína presente en ciertos tumores digestivos) con quimioterapia y bloqueo de PD-1 (una vía de \"freno\" del sistema inmune que los tumores aprovechan para evadirlo) en cáncer gástrico y de la unión gastroesofágica (GEJ). Relevante porque suma una opción más al arsenal contra Claudina 18.2 en tumores digestivos.",
+      "destacado": false,
+      "analisis": "Diseño: estudio en fase temprana (presumiblemente fase I/II) que evalúa la combinación de ASKB589 con quimioterapia y bloqueo de PD-1; sin acceso al artículo completo no se puede precisar la aleatorización, el cegamiento ni el número exacto de centros y pacientes.\nPoblación: pacientes con cáncer gástrico o de la unión gastroesofágica (GEJ), presumiblemente con tumores que expresan Claudina 18.2 (una proteína de las uniones celulares blanco de esta terapia).\nIntervención: combinación de ASKB589 (anticuerpo anti-Claudina 18.2) más quimioterapia y un inhibidor de PD-1 (bloqueo de un punto de control inmunológico), sin comparador especificado en el título.\nResultados: no se dispone de cifras de tasa de respuesta, supervivencia libre de progresión ni de toxicidad por falta de acceso al abstract; el título solo señala \"actividad temprana\".\nLimitaciones: los estudios en fase temprana incluyen pocos pacientes y no están diseñados para demostrar beneficio en supervivencia, por lo que sus resultados son preliminares y requieren confirmación en ensayos de mayor escala.\nMensaje: de confirmarse la actividad temprana, esta combinación podría sumar una alternativa más al panorama cada vez más complejo de terapias anti-Claudina 18.2 en cáncer digestivo, aunque todavía en etapa exploratoria.\nNota: análisis sin acceso al abstract."
+    },
+    "458ab32b1e63": {
+      "resumen": "Artículo de OncLive que repasa las fortalezas y las limitaciones (caveats) de la biopsia líquida —un análisis de sangre que detecta fragmentos de ADN tumoral circulante— según el tipo de tumor. Útil para entender en qué contextos esta herramienta ya es confiable y en cuáles todavía hay que interpretarla con cautela.",
+      "destacado": false
+    },
+    "ca3c68878dbb": {
+      "resumen": "Análisis sobre las estrategias de modificación de dosis (ajustes por efectos adversos) de la combinación de relacorilant (un inhibidor del receptor de glucocorticoides) con nab-paclitaxel (una forma de quimioterapia unida a albúmina), probablemente del estudio ROSELLA en cáncer de ovario resistente al platino. Importa porque el manejo práctico de las dosis puede definir si los pacientes logran mantenerse en tratamiento.",
+      "destacado": false,
+      "analisis": "Diseño: análisis o subestudio centrado en las estrategias de modificación de dosis dentro de un ensayo clínico que combina relacorilant y nab-paclitaxel; sin acceso al artículo completo no se puede precisar si corresponde a un ensayo fase II o III, su aleatorización ni el número de centros y pacientes.\nPoblación: pacientes oncológicos (presumiblemente con cáncer de ovario resistente al platino, indicación más asociada a esta combinación) tratados con el esquema relacorilant más nab-paclitaxel.\nIntervención: relacorilant (inhibidor selectivo del receptor de glucocorticoides) combinado con nab-paclitaxel, con foco en las pautas de reducción o suspensión temporal de dosis ante toxicidad.\nResultados: no se dispone de cifras de tasa de reducción de dosis, supervivencia libre de progresión ni de eventos adversos por falta de acceso al abstract.\nLimitaciones: los análisis de manejo de dosis suelen ser secundarios al resultado principal del ensayo y pueden no tener el poder estadístico para sacar conclusiones definitivas por sí solos.\nMensaje: una estrategia de modificación de dosis bien definida podría ayudar a que más pacientes toleren y continúen este esquema combinado, optimizando el beneficio clínico sin resignar eficacia.\nNota: análisis sin acceso al abstract."
+    },
+    "362c8a40becf": {
+      "resumen": "Cobertura de resultados de un ensayo clínico en los que la expresión del biomarcador MET (una proteína asociada a la progresión de ciertos tumores) estuvo por debajo del umbral definido por el protocolo. Relevante porque entender qué pasa cuando el biomarcador no alcanza el corte esperado ayuda a definir a quién sí conviene tratar con terapias dirigidas a MET.",
+      "destacado": false,
+      "analisis": "Diseño: análisis o subestudio de biomarcadores dentro de un ensayo clínico que evaluó los resultados en pacientes cuya expresión de MET quedó por debajo del umbral definido en el protocolo; sin acceso al artículo completo no se puede precisar el tipo de ensayo, su aleatorización ni el número de centros y pacientes.\nPoblación: pacientes oncológicos incluidos en el ensayo cuya expresión o amplificación de MET (una proteína ligada a la progresión tumoral) resultó inferior al umbral biomarcador prefijado para la indicación de la terapia dirigida.\nIntervención: tratamiento dirigido a MET (no especificado en el título) evaluado específicamente en el subgrupo con expresión por debajo del umbral, probablemente comparado contra el subgrupo que sí superó el corte.\nResultados: no se dispone de cifras de respuesta ni de supervivencia en este subgrupo por falta de acceso al abstract.\nLimitaciones: los análisis por subgrupos de biomarcadores suelen tener menor tamaño de muestra y mayor riesgo de hallazgos por azar que el análisis principal del ensayo.\nMensaje: ayuda a precisar los puntos de corte de MET que realmente predicen beneficio clínico, para evitar tratar —o no tratar— a pacientes según un umbral que podría no ser el óptimo.\nNota: análisis sin acceso al abstract."
+    },
+    "3f265cc2262c": {
+      "resumen": "Vogue repasa la colección primavera 2027 ready-to-wear del diseñador vietnamita Cong Tri, presentada durante la temporada de desfiles."
+    },
+    "ec22a33a032d": {
+      "resumen": "Vogue presenta la colección pre-otoño 2027 de Carolina Herrera, de cara a la próxima temporada."
+    },
+    "4320c485905a": {
+      "resumen": "Sunday Rose, hija de Nicole Kidman, se destacó con una blusa de lazo y falda plisada en un desfile de Dior realizado en Dublín."
+    },
+    "8b91550d21ab": {
+      "resumen": "Vogue México propone combinar pantalones con zapatos de colores inesperados como truco de estilo para la temporada otoño-invierno 2026."
+    },
+    "9d185a1f8754": {
+      "resumen": "Harper's Bazaar destaca a las medias de colores como el accesorio que se impone este invierno para renovar los looks de fiestas."
+    },
+    "a8563c0c3381": {
+      "resumen": "Vogue México presenta a UNICO Hotel Collection como una propuesta para viajar con estilo."
+    },
+    "7fb426a58901": {
+      "resumen": "Harper's Bazaar selecciona seis prendas nuevas de Zara que anticipan las tendencias que se van a imponer en diciembre."
+    },
+    "2866c52d6d20": {
+      "resumen": "La parrilla de Miami que suele visitar Lionel Messi anunció la apertura de cuatro locales en Buenos Aires y ya está buscando personal."
+    },
+    "8f92cc9b1df7": {
+      "resumen": "Elena Roger se presenta en el Teatro Coliseo de Buenos Aires."
+    },
+    "af3292947f3a": {
+      "resumen": "La cantante LP anuncia una presentación en Argentina."
     }
   }
 }
