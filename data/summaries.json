@@ -1,48 +1,58 @@
 {
-  "generated_at": "2026-12-07T22:09:13Z",
+  "generated_at": "2026-12-08T10:10:26Z",
   "summaries": {
-    "778457b9b2e1": {
-      "resumen": "Carta de respuesta publicada en el Journal of Clinical Oncology (JCO) sobre la frecuencia de la progresión exclusiva en el cerebro en el cáncer de pulmón de células pequeñas en estadio extendido, en el marco del debate generado por un estudio reciente. Completa la discusión científica sobre un tema relevante para el seguimiento de estos pacientes.",
+    "8d602d784695": {
+      "resumen": "Nota de The ASCO Post sobre un estudio que asocia la exposición a material particulado fino (PM2.5, partículas de hasta 2,5 micrones que penetran profundo en el pulmón) proveniente de incendios forestales con un mayor riesgo de cáncer de mama. Importa porque suma evidencia sobre un factor ambiental cada vez más relevante por el aumento de los incendios forestales.",
+      "destacado": false,
+      "analisis": "Diseño: estudio observacional (probablemente de cohorte o caso-control) que vincula la exposición ambiental a material particulado fino (PM2.5) de incendios forestales con la incidencia de cáncer de mama; sin acceso al artículo no se puede precisar el tamaño muestral, el seguimiento ni el ajuste por factores de confusión.\nPoblación: mujeres expuestas a humo de incendios forestales, presumiblemente en regiones con eventos de este tipo documentados.\nIntervención: no aplica un tratamiento; se compara el nivel de exposición a PM2.5 de origen forestal entre personas con y sin cáncer de mama.\nResultados: no se cuenta con cifras de riesgo relativo, razón de momios ni intervalos de confianza por falta de acceso al artículo original.\nLimitaciones: los estudios observacionales sobre exposición ambiental son vulnerables a factores de confusión no medidos (tabaquismo, exposición ocupacional, nivel socioeconómico) y a la dificultad de cuantificar con precisión la exposición acumulada.\nMensaje: alerta sobre un posible factor de riesgo ambiental emergente para cáncer de mama, en un contexto de incendios forestales cada vez más frecuentes, aunque se necesita más evidencia antes de traducirlo en recomendaciones clínicas concretas.\nNota: análisis sin acceso al abstract."
+    },
+    "7dec7865b12a": {
+      "resumen": "La Dra. Graff comenta en OncLive el valor de los foros para médicos en formación (fellows) en la etapa temprana de su carrera como oncólogos de mama. Aporta una mirada sobre espacios de educación médica continua en esta subespecialidad.",
       "destacado": false
     },
-    "38fb9457e0ad": {
-      "resumen": "Artículo de revisión publicado en el Journal of Clinical Oncology (JCO) sobre las estrategias terapéuticas en expansión para el cáncer de próstata metastásico resistente a los moduladores de la vía de los andrógenos (hormonoterapia de nueva generación). Repasa el panorama de tratamiento en una población de manejo clínico complejo.",
+    "c0dbf4d514f4": {
+      "resumen": "La Dra. Kurian analiza en OncLive cómo preparar a los médicos en formación (fellows) para un panorama del cáncer de mama en constante cambio y para la práctica en centros comunitarios. Ofrece una perspectiva sobre la brecha entre los centros académicos y la práctica real.",
       "destacado": false
     },
-    "71eca511ca00": {
-      "resumen": "Ensayo del grupo cooperativo ECOG-ACRIN (identificador EAI142) que evalúa si la tomografía por emisión de positrones con [18F]fluoroestradiol (FES-PET, un estudio por imágenes que detecta receptores de estrógeno en los tumores) puede predecir la respuesta a la hormonoterapia de primera línea en cáncer de mama metastásico recién diagnosticado. Una herramienta con potencial para personalizar el tratamiento endocrino y evitar quimioterapia innecesaria.",
+    "ba0bd6b6fa7d": {
+      "resumen": "The ASCO Post explora de forma general cómo la inteligencia artificial podría transformar la atención del cáncer en distintas especialidades, desde el diagnóstico hasta el tratamiento. Da un panorama hacia dónde va la tecnología en oncología, sin centrarse en un estudio puntual.",
+      "destacado": false
+    },
+    "30b3422a57a7": {
+      "resumen": "The ASCO Post difunde un análisis sobre cómo la accesibilidad a oncólogos (medida por ejemplo en distancia o densidad de especialistas por región) se relaciona con las tasas de mortalidad por cáncer en Estados Unidos. Relevante porque pone en primer plano las inequidades geográficas en el acceso a la atención oncológica.",
+      "destacado": false,
+      "analisis": "Diseño: probablemente un análisis ecológico o de registro poblacional que cruza datos de distribución geográfica de oncólogos con tasas de mortalidad por cáncer en Estados Unidos; sin el artículo no se puede precisar la fuente de datos, el período analizado ni el método estadístico.\nPoblación: población general de Estados Unidos estratificada por región o condado, según la disponibilidad local de oncólogos.\nIntervención: no hay intervención; se compara la accesibilidad a oncólogos (densidad de especialistas, distancia a centros de tratamiento) entre distintas áreas geográficas.\nResultados: no se dispone de cifras de asociación (razones de tasas, intervalos de confianza) por falta de acceso al artículo original.\nLimitaciones: los estudios ecológicos no permiten establecer causalidad individual y pueden estar afectados por factores de confusión como nivel socioeconómico, acceso a diagnóstico temprano y tipo de cobertura de salud.\nMensaje: refuerza la idea de que las barreras de acceso geográfico a la atención oncológica especializada podrían contribuir a peores resultados en cáncer, un dato relevante para políticas de distribución de recursos sanitarios.\nNota: análisis sin acceso al abstract."
+    },
+    "092728218cf2": {
+      "resumen": "OncLive repasa cómo la selección de pacientes y el involucramiento de los cirujanos condicionan el uso de cemiplimab (un anticuerpo que bloquea PD-1, una proteína de los linfocitos T que frena la respuesta inmune) en el período perioperatorio del carcinoma espinocelular cutáneo (CSCC) de alto riesgo. Interesa porque muestra las barreras prácticas para incorporar la inmunoterapia perioperatoria en un tumor de piel agresivo.",
+      "destacado": false,
+      "analisis": "Diseño: artículo de análisis de patrones de práctica clínica (probablemente basado en encuestas o entrevistas a especialistas) sobre el uso perioperatorio de cemiplimab en carcinoma espinocelular cutáneo de alto riesgo; sin el texto completo no se puede precisar la metodología exacta ni el número de centros o profesionales consultados.\nPoblación: pacientes con carcinoma espinocelular cutáneo (CSCC) de alto riesgo candidatos a tratamiento perioperatorio (neoadyuvante o adyuvante) con inmunoterapia.\nIntervención: uso de cemiplimab, un inhibidor de PD-1 (proteína de los linfocitos T que regula la respuesta inmune), en el contexto perioperatorio, frente al abordaje quirúrgico exclusivo.\nResultados: no se cuenta con cifras de tasas de uso, respuesta patológica ni supervivencia por falta de acceso al artículo original.\nLimitaciones: los análisis de patrones de práctica reflejan percepciones y decisiones reales pero no son ensayos clínicos, por lo que no permiten establecer eficacia ni seguridad de manera definitiva.\nMensaje: destaca que la adopción de la inmunoterapia perioperatoria en la práctica real depende tanto de criterios clínicos de selección de pacientes como de la confianza de los equipos quirúrgicos, un aspecto clave para trasladar la evidencia de ensayos a la práctica cotidiana.\nNota: análisis sin acceso al abstract."
+    },
+    "956ff08e0e7f": {
+      "resumen": "Estudio prospectivo publicado en el Journal of Clinical Oncology (JCO) que evalúa un programa de rastreo de cáncer de pulmón guiado por inteligencia artificial en personas asiáticas de alto riesgo que nunca fumaron. Importa porque el cáncer de pulmón en no fumadores asiáticos es una población creciente que no está bien cubierta por los criterios clásicos de rastreo, pensados para fumadores.",
       "destacado": true,
-      "analisis": "Diseño: ensayo clínico cooperativo multicéntrico del grupo ECOG-ACRIN (identificador EAI142) que incorpora un estudio de imágenes (FES-PET) como herramienta predictiva; no se dispone de datos de aleatorización, cegamiento ni número exacto de centros y pacientes sin el abstract.\nPoblación: pacientes con cáncer de mama metastásico de diagnóstico reciente, candidatas a tratamiento endocrino (hormonal) de primera línea, presumiblemente con receptores hormonales positivos.\nIntervención: realización de un estudio FES-PET (que mide la expresión de receptores de estrógeno en las lesiones tumorales) antes de iniciar la terapia endocrina de primera línea, para evaluar su valor predictivo de respuesta.\nResultados: no se cuenta con cifras de sensibilidad, especificidad ni supervivencia libre de progresión asociadas a la captación de FES-PET por falta de acceso al abstract.\nLimitaciones: la heterogeneidad de la captación tumoral de FES-PET entre distintas lesiones de un mismo paciente puede complicar la interpretación, y se trata de una herramienta todavía poco disponible fuera de centros de investigación.\nMensaje: si logra validar su valor predictivo, el FES-PET podría ayudar a seleccionar mejor a las pacientes que se beneficiarán de la hormonoterapia sola, evitando agregar quimioterapia o terapias dirigidas de forma innecesaria.\nNota: análisis sin acceso al abstract."
+      "analisis": "Diseño: estudio prospectivo (LC-SHIELD) que evalúa un programa de rastreo de cáncer de pulmón asistido por inteligencia artificial; sin acceso al artículo completo no se puede precisar si hubo aleatorización, cegamiento, ni el número exacto de centros y participantes.\nPoblación: personas de ascendencia asiática, nunca fumadoras, clasificadas como de alto riesgo de cáncer de pulmón según algún criterio distinto del tabaquismo (por ejemplo antecedentes familiares o exposición ambiental).\nIntervención: implementación de un protocolo de rastreo de cáncer de pulmón con apoyo de inteligencia artificial, presumiblemente aplicada a la lectura de tomografías de baja dosis.\nResultados: no se dispone de cifras de tasa de detección, sensibilidad ni especificidad por falta de acceso al abstract.\nLimitaciones: los estudios de rastreo requieren seguimiento prolongado para demostrar impacto en mortalidad, y el uso de inteligencia artificial introduce preguntas sobre generalización a otras poblaciones y centros.\nMensaje: podría ampliar los criterios de rastreo de cáncer de pulmón a una población no fumadora históricamente excluida de los programas clásicos, con potencial impacto en la detección temprana en este subgrupo.\nNota: análisis sin acceso al abstract."
+    },
+    "a88213053047": {
+      "resumen": "Artículo del Journal of Clinical Oncology (JCO) que revisa el panorama cada vez más complejo de las terapias dirigidas contra Claudina 18.2 (una proteína de las uniones celulares sobreexpresada en ciertos tumores digestivos, como el cáncer gástrico). Sirve como guía para ordenar las múltiples moléculas en desarrollo contra este blanco terapéutico.",
+      "destacado": false
+    },
+    "61babb3973d7": {
+      "resumen": "Artículo del Journal of Clinical Oncology (JCO) que presenta NeoRisk, una herramienta para estimar el riesgo de recidiva en pacientes tratados con inmunoterapia neoadyuvante (previa a la cirugía). Relevante porque podría ayudar a estratificar el seguimiento y las decisiones de tratamiento adyuvante según el riesgo individual.",
+      "destacado": false,
+      "analisis": "Diseño: estudio de desarrollo o validación de una herramienta predictiva (NeoRisk) para estimar el riesgo de recidiva tras inmunoterapia neoadyuvante; sin el artículo completo no se puede precisar si se trata de una cohorte retrospectiva o prospectiva, ni el número de pacientes incluidos.\nPoblación: pacientes oncológicos tratados con inmunoterapia neoadyuvante (previa a la cirugía), presumiblemente en un tumor sólido donde este abordaje ya está validado (como el melanoma).\nIntervención: aplicación de la herramienta NeoRisk, que integra variables clínicas y/o patológicas para estimar el riesgo individual de recaída luego del tratamiento neoadyuvante y la cirugía.\nResultados: no se cuenta con cifras de capacidad discriminativa (como el estadístico C) ni de validación externa por falta de acceso al abstract.\nLimitaciones: las herramientas de predicción de riesgo requieren validación en cohortes independientes antes de su uso generalizado, y pueden perder precisión fuera de la población en la que se desarrollaron.\nMensaje: de validarse, NeoRisk podría ayudar a identificar a los pacientes con mayor riesgo de recaída luego de la inmunoterapia neoadyuvante, permitiendo personalizar el seguimiento o el tratamiento adyuvante posterior.\nNota: análisis sin acceso al abstract."
     },
     "87e1febebe21": {
       "resumen": "Revisión sistemática publicada en el Journal of Clinical Oncology (JCO) sobre la seguridad y el orden de administración (secuenciación) de la radioterapia y la hormonoterapia (terapia endocrina) en cáncer de mama en estadio temprano. Ordena la evidencia disponible para definir qué conviene indicar primero y con qué perfil de seguridad.",
       "destacado": false,
       "analisis": "Diseño: revisión sistemática de la literatura sobre radioterapia y terapia endocrina en cáncer de mama temprano; al resumir estudios previos en lugar de reclutar una cohorte propia, no aplican cifras de aleatorización, cegamiento ni número de centros o pacientes de un único ensayo.\nPoblación: pacientes con cáncer de mama en estadio temprano candidatas a recibir tanto radioterapia como hormonoterapia (terapia endocrina) adyuvante.\nIntervención: comparación de distintas secuencias de administración (radioterapia seguida de terapia endocrina, en simultáneo, o en orden inverso) y su impacto en la seguridad.\nResultados: no se dispone de cifras agregadas de toxicidad ni de control local por falta de acceso al texto completo.\nLimitaciones: las revisiones sistemáticas dependen de la calidad y heterogeneidad de los estudios originales incluidos, lo que puede limitar la fuerza de las conclusiones sobre la secuencia óptima.\nMensaje: ayuda a los equipos tratantes a decidir con más fundamento el orden de radioterapia y hormonoterapia en cáncer de mama temprano, buscando minimizar toxicidad sin resignar eficacia.\nNota: análisis sin acceso al abstract."
     },
-    "1b53ac3d8716": {
-      "resumen": "El Dr. Daniel P. Petrylak comenta en The ASCO Post los resultados del primer estudio en humanos de ARV-110 (bavdegalutamide), una molécula tipo PROTAC (degradador dirigido de proteínas) que elimina el receptor de andrógenos, en cáncer de próstata metastásico. Relevante por tratarse de un mecanismo de acción novedoso con actividad antitumoral inicial.",
-      "destacado": false,
-      "analisis": "Diseño: estudio de fase I, primero en humanos (first-in-human), de escalada de dosis; no se dispone de datos sobre aleatorización, cegamiento, ni número exacto de centros y pacientes sin acceso al artículo original.\nPoblación: hombres con cáncer de próstata metastásico resistente a la castración, en general pretratados con terapias hormonales previas.\nIntervención: administración de ARV-110 (bavdegalutamide), un degradador dirigido de proteínas (PROTAC) que apunta al receptor de andrógenos; sin comparador, al tratarse de un estudio de fase temprana.\nResultados: no se cuenta con cifras de tasa de respuesta, supervivencia libre de progresión ni intervalos de confianza por falta de acceso al abstract; el título solo señala actividad antitumoral.\nLimitaciones: los estudios de fase I con pocos pacientes no permiten establecer eficacia definitiva ni comparar con el estándar de tratamiento, y suelen estar orientados principalmente a evaluar seguridad y dosis.\nMensaje: aporta una señal temprana sobre un mecanismo de acción novedoso (degradación del receptor de andrógenos) que podría ampliar las opciones terapéuticas en cáncer de próstata resistente a la castración, aunque se necesitan estudios de fases posteriores para confirmar beneficio clínico.\nNota: análisis sin acceso al abstract."
-    },
-    "70ebcb81f2d6": {
-      "resumen": "El investigador principal del ensayo STAMPEDE (estudio clínico británico de plataforma adaptativa, con múltiples brazos y etapas, para cáncer de próstata), Nicholas James, repasa en The ASCO Post el análisis de costo-efectividad de los distintos esquemas evaluados en ese ensayo. Importa porque ayuda a decidir, entre las combinaciones ya probadas eficaces junto a la terapia de deprivación androgénica (bloqueo hormonal), cuáles convienen también por su relación costo-beneficio para los sistemas de salud.",
-      "destacado": false,
-      "analisis": "Diseño: análisis de costo-efectividad (subestudio económico secundario) dentro de STAMPEDE, ensayo multicéntrico de plataforma adaptativa con múltiples brazos y etapas realizado en el Reino Unido.\nPoblación: hombres con cáncer de próstata localmente avanzado o metastásico de alto riesgo que recibieron terapia de deprivación androgénica (bloqueo hormonal) de base.\nIntervención: comparación de los distintos esquemas agregados a la terapia de deprivación androgénica en las sucesivas etapas de STAMPEDE (por ejemplo docetaxel o abiraterona, entre otros), evaluando su relación costo-efectividad frente al tratamiento estándar.\nResultados: no se cuenta con cifras de razón de costo-efectividad incremental ni intervalos de confianza por falta de acceso al abstract o artículo original.\nLimitaciones: los resultados de costo-efectividad dependen fuertemente del sistema de salud y de los precios de referencia utilizados (en este caso, el Reino Unido), por lo que no siempre son trasladables a otros contextos, y al ser un análisis secundario queda sujeto a los supuestos del modelo económico.\nMensaje: ofrece un criterio adicional, más allá de la eficacia clínica, para priorizar qué combinaciones con terapia de deprivación androgénica conviene adoptar en los sistemas de salud.\nNota: análisis sin acceso al abstract."
-    },
-    "5ba54f3021a8": {
-      "resumen": "Perfil biográfico del Dr. Kyle Concannon, especialista citado por OncLive en su cobertura de investigación oncológica. Funciona como ficha de referencia del experto mencionado en notas relacionadas del portal.",
+    "a844f66b9d49": {
+      "resumen": "Carta de respuesta publicada en The New England Journal of Medicine (NEJM) en el marco del intercambio de correspondencia sobre daraxonrasib, un inhibidor de la proteína RAS, en cáncer de pulmón de células no pequeñas (CPCNP) con mutación en ese gen. Cierra la discusión planteada por otros lectores sobre los datos del estudio original.",
       "destacado": false
     },
-    "d4ae43c81bdb": {
-      "resumen": "The ASCO Post cubre el congreso anual de la Sociedad Radiológica de Norteamérica (RSNA, por su sigla en inglés) 2026, que reúne novedades en diagnóstico por imágenes con aplicación directa en oncología. Sirve como puerta de entrada a los avances en radiología y medicina nuclear relevantes para el diagnóstico y seguimiento de pacientes oncológicos.",
-      "destacado": false
-    },
-    "21c75ba5134a": {
-      "resumen": "Resumen mensual de OncLive sobre noticias y novedades de expertos en cáncer de mama correspondiente a noviembre de 2026. Funciona como repaso rápido de lo más relevante publicado en el mes sobre esta enfermedad.",
-      "destacado": false
-    },
-    "ea66e7d0c982": {
-      "resumen": "Un especialista analiza en OncLive, desde su experiencia clínica, cómo elegir el tratamiento de primera línea para el cáncer de pulmón de células no pequeñas (CPCNP) con mutaciones activadoras en el dominio tirosina quinasa (TKD) del gen HER2, una alteración molecular poco frecuente. Aporta una mirada práctica sobre un escenario terapéutico todavía en discusión.",
+    "85ea5993e7c3": {
+      "resumen": "Carta publicada en The New England Journal of Medicine (NEJM) que comenta datos sobre daraxonrasib, un inhibidor de la proteína RAS, en el tratamiento del cáncer de pulmón de células no pequeñas (CPCNP) con mutación en ese gen. Aporta una mirada crítica complementaria al estudio original sobre esta droga.",
       "destacado": false
     },
     "528fcdd0c39d": {
@@ -54,20 +64,11 @@
     "acbf5732375a": {
       "resumen": "Canal26 adelanta el pronóstico del fin de semana largo en Buenos Aires: calor de hasta 33 grados, lluvias y un descenso de temperatura, con la mejor fecha para planes al aire libre."
     },
-    "b2fd7c9ffcc7": {
-      "resumen": "Radio Buenos Aires presenta Experiencia Misterio, una propuesta porteña que combina teatro, gastronomía y enigmas policiales."
-    },
     "7e53fa8743cf": {
       "resumen": "Primicias Rurales repasa qué hacer en Buenos Aires durante el finde largo, hasta el martes 8 de diciembre."
     },
-    "41e05712402a": {
-      "resumen": "El Teatro Colón sube la Sinfonía N.º 2 de Gustav Mahler, conocida como 'Resurrección', en una velada que invita a pensar el vínculo entre la vida y la música."
-    },
     "8fa750c08d3a": {
       "resumen": "Una guía con las actividades gratuitas y pagas para aprovechar el fin de semana largo en la Ciudad de Buenos Aires."
-    },
-    "08db9616d68d": {
-      "resumen": "Siete restaurantes porteños entraron al Top 50 de Latinoamérica, un ranking que Buenos Aires comparte en la cima junto con Lima."
     },
     "ab2330fbb691": {
       "resumen": "Indie Hoy anuncia la llegada a la Argentina de The Avalanches, el dúo australiano de música electrónica."
@@ -81,23 +82,35 @@
     "3f973f22b8ad": {
       "resumen": "Vogue muestra la nueva colección Pre-Fall 2027 de la casa italiana Fendi."
     },
-    "9a04689703b6": {
-      "resumen": "La actriz Dakota Johnson le entregó un premio a la cantante Rosalía luciendo un abrigo con estampa de leopardo que se robó la atención de la noche."
+    "ef5f87240285": {
+      "resumen": "Canal26 cuenta qué colores reemplazan al clásico rojo y dorado en los árboles de Navidad de la temporada 2026."
     },
-    "b96ba40caec2": {
-      "resumen": "Un repaso por los diseñadores y looks más destacados de la Volvo Fashion Week México 2026, entre ellos Carla Fernández y Minena."
+    "8f871903d7fd": {
+      "resumen": "TN señala qué color de los años 90 reemplaza al blanco en las paredes de los patios para 2027, por su elegancia y durabilidad."
     },
-    "f0e65d8daf44": {
-      "resumen": "La lista completa de nominados a los Globos de Oro 2027, los premios que reconocen lo mejor del cine y la televisión del año."
+    "6e62d197462e": {
+      "resumen": "Juanita Tinelli, hija de Marcelo Tinelli, ya luce las zapatillas que marcarán tendencia en el invierno de 2027, según Caras."
     },
-    "fd5d1d55da92": {
-      "resumen": "Pantone eligió Aqua Splash, un tono azul verdoso, como el color del año 2027 que marcará las tendencias en moda y diseño."
+    "aafe632eadf3": {
+      "resumen": "Vogue México destaca los zapatos de tacón de fiesta de Zara y Mango inspirados en la diseñadora Carolina Herrera para las fiestas de fin de 2026."
     },
-    "33296bcaf820": {
-      "resumen": "Telva repasa cómo eligen el vestido para la Navidad las expertas en moda y en qué tiendas conseguirlo."
+    "4f33cb5254c2": {
+      "resumen": "Vogue México propone siete colores de esmalte elegantes para probar antes de que termine 2026."
     },
-    "eef53ce9012b": {
-      "resumen": "Harper's Bazaar explica por qué carteras icónicas de hace dos décadas, como el Baguette de Fendi o el City de Balenciaga, siguen tan deseadas hoy."
+    "f95b2358a0c3": {
+      "resumen": "El Mundo explica cómo combinar las zapatillas de estilo gorpcore, de aspecto outdoor y técnico, la tendencia del otoño-invierno 2026."
+    },
+    "5edcad9a5566": {
+      "resumen": "Mundoclasico repasa la puesta de La Valquiria, de Richard Wagner, en Buenos Aires."
+    },
+    "420620bea85e": {
+      "resumen": "Medios AZ confirma que Luis Miguel regresa a la Argentina en 2027 con shows en el estadio de Vélez."
+    },
+    "14601a6667da": {
+      "resumen": "InfoNegocios destaca que Buenos Aires comparte el primer puesto gastronómico de Latinoamérica con Lima, con siete restaurantes porteños entre los 50 mejores de la región."
+    },
+    "62c00b632a12": {
+      "resumen": "Página|12 presenta Hôtel Buenos Aires, una propuesta cultural para disfrutar en la ciudad."
     }
   }
 }
