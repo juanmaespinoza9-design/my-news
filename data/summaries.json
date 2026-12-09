@@ -1,32 +1,6 @@
 {
-  "generated_at": "2026-12-09T10:10:32Z",
+  "generated_at": "2026-12-09T22:11:15Z",
   "summaries": {
-    "40777ac0fe8e": {
-      "resumen": "Entrevista de OncLive a la Dra. Potluri en el marco de un foro de becarios (fellows) de oncología, donde comparte lecciones prácticas de desarrollo profesional. No es un estudio de investigación sino contenido de formación para oncólogos en formación.",
-      "destacado": false
-    },
-    "b9b3da0a0494": {
-      "resumen": "Entrevista de OncLive al Dr. McCann sobre la importancia de la tutoría (mentorship), el auspicio profesional (sponsorship) y la construcción de carrera durante la residencia (fellowship) en oncología. Es contenido de desarrollo profesional, sin datos de investigación clínica.",
-      "destacado": false
-    },
-    "5b9501503c6e": {
-      "resumen": "Cobertura de OncLive sobre neldaleucel, una terapia celular en investigación que mostró respuestas duraderas en pacientes con linfoma no Hodgkin fuertemente pretratados (que ya recibieron múltiples líneas previas de tratamiento). Interesa porque sumaría una opción más para pacientes con pocas alternativas terapéuticas.",
-      "destacado": false,
-      "analisis": "Diseño: ensayo clínico en fase temprana con la terapia celular neldaleucel; sin acceso al artículo completo no se puede precisar la fase exacta, la aleatorización, el cegamiento ni el número de centros y pacientes.\nPoblación: pacientes con linfoma no Hodgkin heavily pretreated, es decir que ya recibieron múltiples líneas previas de tratamiento.\nIntervención: neldaleucel, una terapia celular en investigación, sin comparador especificado en el título.\nResultados: no se dispone de cifras de tasa de respuesta, duración de la respuesta ni de supervivencia por falta de acceso al abstract; el título solo señala \"respuestas duraderas\".\nLimitaciones: se trata de cobertura periodística de un estudio en fase temprana, con muestras habitualmente pequeñas y sin comparador, por lo que los resultados son preliminares.\nMensaje: de confirmarse con datos completos, neldaleucel podría sumar una alternativa terapéutica para el linfoma no Hodgkin refractario a múltiples líneas previas.\nNota: análisis sin acceso al abstract."
-    },
-    "771f95883a23": {
-      "resumen": "Artículo de The ASCO Post sobre el agotamiento profesional (burnout) y los problemas de salud mental entre oncólogos, con propuestas de abordaje. Relevante porque visibiliza un problema extendido en la profesión y promueve estrategias de prevención y apoyo.",
-      "destacado": false
-    },
-    "15d28c52dff2": {
-      "resumen": "Columna de opinión de The ASCO Post que defiende seguir apostando a los biosimilares (versiones altamente similares a medicamentos biológicos de referencia, pero más económicas) a pesar de las dificultades de adopción. Importa porque los biosimilares son clave para ampliar el acceso a terapias oncológicas costosas.",
-      "destacado": false
-    },
-    "d3b332b9a420": {
-      "resumen": "Resultados preliminares de un estudio en fase temprana que combina ASKB589 (un anticuerpo dirigido contra Claudina 18.2, una proteína presente en ciertos tumores digestivos) con quimioterapia y bloqueo de PD-1 (una vía de \"freno\" del sistema inmune que los tumores aprovechan para evadirlo) en cáncer gástrico y de la unión gastroesofágica (GEJ). Relevante porque suma una opción más al arsenal contra Claudina 18.2 en tumores digestivos.",
-      "destacado": false,
-      "analisis": "Diseño: estudio en fase temprana (presumiblemente fase I/II) que evalúa la combinación de ASKB589 con quimioterapia y bloqueo de PD-1; sin acceso al artículo completo no se puede precisar la aleatorización, el cegamiento ni el número exacto de centros y pacientes.\nPoblación: pacientes con cáncer gástrico o de la unión gastroesofágica (GEJ), presumiblemente con tumores que expresan Claudina 18.2 (una proteína de las uniones celulares blanco de esta terapia).\nIntervención: combinación de ASKB589 (anticuerpo anti-Claudina 18.2) más quimioterapia y un inhibidor de PD-1 (bloqueo de un punto de control inmunológico), sin comparador especificado en el título.\nResultados: no se dispone de cifras de tasa de respuesta, supervivencia libre de progresión ni de toxicidad por falta de acceso al abstract; el título solo señala \"actividad temprana\".\nLimitaciones: los estudios en fase temprana incluyen pocos pacientes y no están diseñados para demostrar beneficio en supervivencia, por lo que sus resultados son preliminares y requieren confirmación en ensayos de mayor escala.\nMensaje: de confirmarse la actividad temprana, esta combinación podría sumar una alternativa más al panorama cada vez más complejo de terapias anti-Claudina 18.2 en cáncer digestivo, aunque todavía en etapa exploratoria.\nNota: análisis sin acceso al abstract."
-    },
     "75f56e2722fb": {
       "resumen": "Carta de respuesta publicada en el Journal of Clinical Oncology (JCO) dentro de un intercambio metodológico sobre la validación de controles externos (grupos de comparación no aleatorizados, por ejemplo de bases de datos históricas) en investigación oncológica. Útil para quienes siguen el debate técnico sobre diseño de estudios sin brazo control tradicional.",
       "destacado": false
@@ -40,83 +14,106 @@
       "destacado": false,
       "analisis": "Diseño: análisis conjunto (pooled analysis) de cohortes de grupos colaborativos norteamericanos y europeos de sarcomas de partes blandas; al combinar datos de distintos protocolos previos no aplica aleatorización ni cegamiento propios, y sin acceso al abstract no se puede precisar el número exacto de centros y pacientes.\nPoblación: pacientes (predominantemente pediátricos y adolescentes) con rabdomiosarcoma localizado incluidos en ensayos previos de los grupos cooperativos participantes.\nIntervención: no es una intervención terapéutica sino la propuesta de un sistema común de estratificación de riesgo que integra variables clínicas y patológicas de los distintos protocolos.\nResultados: no se dispone de cifras de concordancia entre sistemas de estratificación ni de supervivencia por grupo de riesgo por falta de acceso al abstract.\nLimitaciones: combinar cohortes de ensayos con criterios de inclusión y esquemas de tratamiento distintos entre consorcios puede introducir heterogeneidad que dificulte la comparación directa.\nMensaje: una estratificación de riesgo común facilitaría comparar resultados entre grupos cooperativos y diseñar ensayos internacionales conjuntos para el rabdomiosarcoma localizado.\nNota: análisis sin acceso al abstract."
     },
-    "e100e155f567": {
-      "resumen": "Ensayo clínico aleatorizado (BANQUISE) publicado en JAMA Oncology que evalúa la crioterapia con guantes y medias congelados para prevenir la toxicidad ungueal (daño en las uñas) inducida por docetaxel, una quimioterapia usada en cáncer de mama temprano. Relevante porque aborda un efecto adverso frecuente y molesto que afecta la calidad de vida, con una intervención simple y de bajo costo.",
+    "03923471caf6": {
+      "resumen": "Cobertura de OncLive sobre un estudio presentado en el Simposio de San Antonio sobre Cáncer de Mama (SABCS) 2026 que compara dos esquemas neoadyuvantes (antes de la cirugía) en cáncer de mama HER2-positivo: TCHP (docetaxel, carboplatino, trastuzumab y pertuzumab) versus T-DXd (trastuzumab deruxtecán, un anticuerpo conjugado a quimioterapia). El esquema con TCHP logró mayor tasa de respuesta patológica completa (pCR, desaparición total del tumor en la cirugía) que T-DXd. Importa porque compara directamente la quimioterapia clásica con una terapia dirigida más nueva antes de la cirugía.",
+      "destacado": false,
+      "analisis": "Diseño: estudio neoadyuvante presentado en SABCS 2026 que compara dos esquemas de tratamiento antes de la cirugía; sin acceso al abstract no se puede precisar si fue aleatorizado, el cegamiento, ni el número de centros y pacientes.\nPoblación: pacientes con cáncer de mama HER2-positivo en estadio temprano candidatas a tratamiento neoadyuvante.\nIntervención: TCHP (docetaxel, carboplatino, trastuzumab y pertuzumab) comparado contra T-DXd (trastuzumab deruxtecán, anticuerpo conjugado a quimioterapia dirigido contra HER2).\nResultados: el título indica mayor tasa de respuesta patológica completa (pCR) con TCHP frente a T-DXd, pero no se dispone de las cifras exactas ni del valor de significación estadística por falta de acceso al abstract.\nLimitaciones: sin el artículo completo no puede evaluarse el tamaño muestral, la duración del seguimiento ni los eventos adversos de cada esquema.\nMensaje: de confirmarse con los datos completos, el esquema clásico con TCHP seguiría superando a T-DXd en inducir respuesta patológica completa en el escenario neoadyuvante de cáncer de mama HER2-positivo.\nNota: análisis sin acceso al abstract."
+    },
+    "5a20c7e792c4": {
+      "resumen": "Artículo de The ASCO Post sobre una estrategia neoadyuvante en cáncer de mama triple negativo que ajusta el tratamiento según los linfocitos infiltrantes de tumor (TIL, células inmunes presentes dentro del tumor) y la respuesta temprana a la quimioinmunoterapia. Interesa porque plantea personalizar la intensidad del tratamiento antes de la cirugía según biomarcadores inmunológicos.",
+      "destacado": false,
+      "analisis": "Diseño: estudio neoadyuvante que adapta el tratamiento según los linfocitos infiltrantes de tumor (TIL) y la respuesta temprana; sin acceso al abstract no se puede precisar el diseño exacto (aleatorización, cegamiento, número de centros y pacientes).\nPoblación: pacientes con cáncer de mama triple negativo candidatas a tratamiento neoadyuvante.\nIntervención: quimioinmunoterapia con ajuste de esquema según el nivel de TIL y la respuesta observada durante el tratamiento, sin comparador claro especificado en el título.\nResultados: no se dispone de cifras de tasa de respuesta patológica completa ni de supervivencia por falta de acceso al abstract.\nLimitaciones: las estrategias adaptadas a la respuesta suelen evaluarse en estudios de fase temprana con pocos pacientes, lo que limita la solidez de las conclusiones hasta su validación en ensayos más grandes.\nMensaje: de confirmarse, adaptar el tratamiento neoadyuvante según biomarcadores inmunológicos como los TIL podría permitir personalizar la intensidad de la quimioinmunoterapia en cáncer de mama triple negativo.\nNota: análisis sin acceso al abstract."
+    },
+    "2b827002486e": {
+      "resumen": "Cobertura de OncLive sobre un estudio en cáncer de mama triple negativo con enfermedad residual tras la quimioterapia neoadyuvante, que evaluó agregar pembrolizumab (un inhibidor del punto de control inmunológico PD-1) en la etapa adyuvante (después de la cirugía). El agregado no mejoró significativamente la supervivencia libre de enfermedad invasiva (IDFS). Relevante porque es un resultado negativo que ayuda a definir el rol real de la inmunoterapia adyuvante en este escenario de alto riesgo.",
+      "destacado": false,
+      "analisis": "Diseño: estudio, presumiblemente un ensayo clínico, en la etapa adyuvante de cáncer de mama triple negativo; sin acceso al abstract no se puede precisar la aleatorización, el cegamiento ni el número de centros y pacientes.\nPoblación: pacientes con cáncer de mama triple negativo que presentaron enfermedad residual después de la quimioterapia neoadyuvante, un grupo de alto riesgo de recaída.\nIntervención: agregado de pembrolizumab (inhibidor de PD-1) en la etapa adyuvante, comparado presumiblemente contra el cuidado estándar sin inmunoterapia adicional.\nResultados: el título señala que pembrolizumab no mejoró significativamente la supervivencia libre de enfermedad invasiva (IDFS), aunque no se dispone de las cifras exactas (razón de riesgo, intervalos de confianza, valor de p) por falta de acceso al abstract.\nLimitaciones: sin el artículo completo no puede evaluarse el poder estadístico del estudio para detectar diferencias, ni el seguimiento ni la toxicidad del esquema.\nMensaje: en pacientes con enfermedad residual tras neoadyuvancia, este resultado no respalda agregar pembrolizumab en la etapa adyuvante, lo que podría llevar a reconsiderar su uso sistemático en este subgrupo.\nNota: análisis sin acceso al abstract."
+    },
+    "5adb37c51f26": {
+      "resumen": "Cobertura de OncLive sobre un ensayo que evaluó sacituzumab tirumotecán (un anticuerpo conjugado a quimioterapia dirigido contra la proteína Trop-2) como tratamiento de primera línea en cáncer de mama triple negativo avanzado, con mejoría en la supervivencia libre de progresión (PFS). Comparte los mismos datos que publica el New England Journal of Medicine (ver ítem relacionado) y es relevante porque podría cambiar el estándar de primera línea en esta enfermedad agresiva.",
+      "destacado": false,
+      "analisis": "Diseño: ensayo clínico, presumiblemente de fase III dado que se reporta en paralelo en el New England Journal of Medicine, en primera línea de cáncer de mama triple negativo avanzado; sin acceso al abstract no se puede precisar la aleatorización, el cegamiento ni el número de centros y pacientes.\nPoblación: pacientes con cáncer de mama triple negativo avanzado o metastásico sin tratamiento sistémico previo para la enfermedad avanzada.\nIntervención: sacituzumab tirumotecán (anticuerpo conjugado a quimioterapia dirigido contra la proteína Trop-2) en primera línea, comparado presumiblemente contra la quimioterapia estándar.\nResultados: el título indica mejoría en la supervivencia libre de progresión (PFS), pero no se dispone de las cifras exactas (medianas, razón de riesgo, intervalo de confianza, valor de p) por falta de acceso al abstract.\nLimitaciones: sin el artículo completo no puede evaluarse la magnitud real del beneficio, el impacto en supervivencia global ni el perfil de toxicidad del fármaco.\nMensaje: de confirmarse la mejoría en PFS con los datos completos, sacituzumab tirumotecán podría consolidarse como una opción de primera línea en cáncer de mama triple negativo avanzado.\nNota: análisis sin acceso al abstract."
+    },
+    "68eb31daa762": {
+      "resumen": "The ASCO Post reporta los hallazgos del ensayo fase III PDIGREE sobre ipilimumab más nivolumab (dos inhibidores de puntos de control inmunológico) como tratamiento de primera línea en carcinoma de células renales (RCC) metastásico. Relevante porque es un ensayo grande y aleatorizado que ayuda a definir estrategias de tratamiento adaptadas a la respuesta en este tumor.",
+      "destacado": false,
+      "analisis": "Diseño: ensayo clínico de fase III (PDIGREE), presumiblemente aleatorizado y multicéntrico; sin acceso al abstract no se puede precisar el cegamiento ni el número exacto de centros y pacientes.\nPoblación: pacientes con carcinoma de células renales (RCC) metastásico sin tratamiento sistémico previo.\nIntervención: combinación de ipilimumab (anti-CTLA-4) más nivolumab (anti-PD-1) en primera línea, con una estrategia adaptada a la respuesta descripta en el diseño del estudio; comparador no especificado con precisión en el título.\nResultados: no se dispone de cifras de supervivencia global, supervivencia libre de progresión ni de tasa de respuesta por falta de acceso al abstract.\nLimitaciones: sin el artículo completo no puede evaluarse el poder estadístico, la duración del seguimiento ni la toxicidad inmunomediada de la combinación.\nMensaje: los resultados del PDIGREE podrían orientar el uso de estrategias de inmunoterapia adaptadas a la respuesta en primera línea del carcinoma de células renales metastásico.\nNota: análisis sin acceso al abstract."
+    },
+    "b7dac0b8d167": {
+      "resumen": "The ASCO Post analiza, desde el Simposio de San Antonio sobre Cáncer de Mama (SABCS) 2026, si se puede omitir la quimioterapia basada en antraciclinas (una familia de fármacos con toxicidad cardíaca conocida) dentro de la quimioinmunoterapia en algunas pacientes con cáncer de mama triple negativo. Importa porque explora cómo reducir la toxicidad del tratamiento sin perder eficacia en subgrupos seleccionados.",
+      "destacado": false,
+      "analisis": "Diseño: discusión basada en datos presentados en el Simposio de San Antonio sobre Cáncer de Mama (SABCS) 2026, posiblemente un análisis de subgrupos o secundario de uno o más ensayos de quimioinmunoterapia; sin acceso al abstract no se puede precisar el diseño exacto ni el número de pacientes.\nPoblación: pacientes con cáncer de mama triple negativo, en particular los subgrupos en los que se evalúa si se puede evitar la exposición a antraciclinas.\nIntervención: omisión de la quimioterapia basada en antraciclinas dentro del esquema de quimioinmunoterapia, comparado contra el esquema estándar que las incluye.\nResultados: no se dispone de cifras de eficacia (respuesta patológica completa, supervivencia) ni de seguridad cardíaca por falta de acceso al abstract.\nLimitaciones: las conclusiones sobre omitir antraciclinas suelen basarse en análisis de subgrupos, con riesgo de sesgo de selección y poder estadístico limitado para confirmar no inferioridad.\nMensaje: si se confirma que ciertos subgrupos pueden evitar las antraciclinas sin perder eficacia, podría reducirse la toxicidad cardíaca del tratamiento en cáncer de mama triple negativo seleccionado.\nNota: análisis sin acceso al abstract."
+    },
+    "45e8ed79feed": {
+      "resumen": "Ensayo fase II multicéntrico publicado en el Journal of Clinical Oncology (JCO) que evalúa trastuzumab deruxtecán (T-DXd, un anticuerpo conjugado a quimioterapia dirigido contra HER2) en pacientes con cáncer de mama metastásico HER2-bajo y metástasis cerebrales activas. Relevante porque las metástasis cerebrales activas suelen excluirse de los ensayos y hay pocas opciones específicas para este escenario.",
+      "destacado": false,
+      "analisis": "Diseño: ensayo clínico de fase II, multicéntrico, según indica el propio título; no se pudo acceder al abstract completo en PubMed por una restricción de red en esta corrida, por lo que no se puede precisar la aleatorización, el cegamiento ni el número exacto de pacientes.\nPoblación: pacientes con cáncer de mama metastásico HER2-bajo (expresión baja de HER2) y metástasis cerebrales activas, un grupo habitualmente excluido de otros ensayos.\nIntervención: trastuzumab deruxtecán (T-DXd), sin comparador especificado en el título (lo más probable es un diseño de un solo brazo, habitual en este tipo de estudio).\nResultados: no se dispone de cifras de respuesta intracraneal, supervivencia libre de progresión ni de supervivencia global por falta de acceso al abstract.\nLimitaciones: los ensayos de fase II en metástasis cerebrales activas suelen incluir pocos pacientes y no tienen poder estadístico para comparar contra otros tratamientos.\nMensaje: de confirmarse actividad intracraneal, T-DXd podría sumar una opción específica para pacientes con cáncer de mama HER2-bajo y metástasis cerebrales activas, un escenario con necesidad clínica no resuelta.\nNota: análisis sin acceso al abstract."
+    },
+    "45195c0c4026": {
+      "resumen": "Ensayo publicado en el New England Journal of Medicine que evalúa sacituzumab tirumotecán (un anticuerpo conjugado a quimioterapia dirigido contra la proteína Trop-2) en cáncer de mama triple negativo avanzado sin tratamiento previo. Es la publicación completa del estudio que también reporta OncLive, con mejoría en la supervivencia libre de progresión (PFS); se destaca esta semana porque podría cambiar el estándar de primera línea en esta enfermedad agresiva.",
       "destacado": true,
-      "analisis": "Diseño: ensayo clínico aleatorizado (BANQUISE); sin acceso al abstract completo no se puede precisar el cegamiento, el número exacto de centros ni el tamaño de la muestra.\nPoblación: pacientes con cáncer de mama en estadio temprano que recibieron quimioterapia con docetaxel.\nIntervención: crioterapia con guantes y medias congelados aplicados durante la infusión de docetaxel, comparada presumiblemente contra la ausencia de esta medida o el cuidado estándar.\nResultados: no se dispone de cifras de incidencia de toxicidad ungueal ni de significación estadística por falta de acceso al abstract.\nLimitaciones: la crioterapia con guantes y medias congelados puede ser incómoda y difícil de sostener durante toda la infusión, lo que podría afectar la adherencia y la generalización de los resultados.\nMensaje: si confirma una reducción de la toxicidad ungueal, podría incorporarse como medida preventiva simple y de bajo costo durante la quimioterapia con docetaxel en cáncer de mama temprano.\nNota: análisis sin acceso al abstract."
+      "analisis": "Diseño: ensayo clínico, presumiblemente de fase III dado que se publica en el New England Journal of Medicine como estudio pivotal; no se pudo acceder al abstract completo en PubMed por una restricción de red en esta corrida, por lo que no se puede precisar la aleatorización, el cegamiento ni el número exacto de centros y pacientes.\nPoblación: pacientes con cáncer de mama triple negativo avanzado o metastásico sin tratamiento sistémico previo para la enfermedad avanzada (\"untreated\").\nIntervención: sacituzumab tirumotecán (anticuerpo conjugado a quimioterapia dirigido contra Trop-2), comparado presumiblemente contra la quimioterapia estándar de primera línea.\nResultados: no se dispone de las cifras de supervivencia libre de progresión, supervivencia global ni de significación estadística por falta de acceso al abstract; la cobertura periodística asociada (OncLive) señala mejoría en la supervivencia libre de progresión.\nLimitaciones: sin el artículo completo no puede evaluarse el perfil de toxicidad, el impacto en supervivencia global ni la magnitud exacta del beneficio.\nMensaje: de confirmarse el beneficio en supervivencia libre de progresión con los datos completos, sacituzumab tirumotecán podría consolidarse como una nueva opción de primera línea en cáncer de mama triple negativo avanzado.\nNota: análisis sin acceso al abstract."
     },
-    "7aea0e84fa97": {
-      "resumen": "Ensayo clínico aleatorizado (PREVENT-2) publicado en JAMA Oncology que compara la biopsia de próstata transperineal frente a la transrectal (dos vías de acceso para tomar muestras de tejido prostático). Importa porque la vía transperineal se asocia a menor riesgo de infección, un dato clave para elegir la técnica de biopsia en la práctica diaria.",
-      "destacado": false,
-      "analisis": "Diseño: ensayo clínico aleatorizado (PREVENT-2); sin acceso al abstract completo no se puede precisar el cegamiento, el número de centros ni el tamaño de la muestra.\nPoblación: hombres con indicación de biopsia de próstata, por ejemplo por sospecha de cáncer de próstata según el PSA (antígeno prostático específico) o hallazgos en imágenes.\nIntervención: biopsia de próstata por vía transperineal comparada contra la vía transrectal convencional.\nResultados: no se dispone de cifras de tasa de infección, detección de cáncer ni de complicaciones por falta de acceso al abstract.\nLimitaciones: la comparación entre técnicas de biopsia puede depender de la experiencia del operador con cada abordaje, lo que podría influir en los resultados.\nMensaje: de confirmarse un perfil de seguridad superior de la vía transperineal, podría consolidarse como la técnica preferida para la biopsia de próstata, reduciendo el riesgo de infección asociado al abordaje transrectal.\nNota: análisis sin acceso al abstract."
-    },
-    "4980d80c59f2": {
-      "resumen": "Estudio publicado en JAMA Oncology que analiza la relación entre la longitud de los telómeros (extremos protectores de los cromosomas), el estado de metilación del gen MGMT (un marcador que predice la respuesta a la quimioterapia con temozolomida) y el pronóstico en pacientes con glioblastoma, el tumor cerebral primario más agresivo. Relevante porque podría afinar la estimación de pronóstico más allá de los marcadores ya conocidos.",
-      "destacado": false,
-      "analisis": "Diseño: estudio de cohorte, probablemente retrospectivo, que analiza biomarcadores tumorales y su asociación con el pronóstico; sin acceso al abstract no se puede precisar el número de centros ni de pacientes.\nPoblación: pacientes con diagnóstico de glioblastoma, el tumor cerebral primario más agresivo.\nIntervención: no hay intervención terapéutica; es un estudio observacional que mide la longitud de los telómeros y el estado de metilación del gen MGMT como biomarcadores pronósticos.\nResultados: no se dispone de cifras de supervivencia global según los subgrupos de biomarcadores por falta de acceso al abstract.\nLimitaciones: los estudios observacionales de biomarcadores son susceptibles a factores de confusión y requieren validación prospectiva antes de aplicarse en la práctica clínica.\nMensaje: combinar la longitud de los telómeros con el estado de metilación de MGMT podría refinar la estratificación pronóstica de los pacientes con glioblastoma, aunque se necesita más evidencia para su uso clínico.\nNota: análisis sin acceso al abstract."
-    },
-    "c8c41a85c61b": {
-      "resumen": "Vogue presenta la colección pre-otoño 2027 de la diseñadora Norma Kamali."
-    },
-    "3ac61f5db18c": {
-      "resumen": "Vogue repasa la colección de moda masculina primavera 2027 de la marca japonesa N.Hoolywood, presentada bajo el concepto \"Test Product Exchange Service\"."
-    },
-    "0c5751811a21": {
-      "resumen": "Vogue presenta la colección pre-otoño 2027 de la diseñadora Tanya Taylor."
-    },
-    "d496a2848247": {
-      "resumen": "Vogue repasa la colección pre-otoño 2027 de la marca R13."
-    },
-    "5220c2327cc8": {
-      "resumen": "Caras muestra el vestido de Antonela Roccuzzo en el color que, según la revista, se impondrá como tendencia en el invierno 2027."
-    },
-    "e557eba2cf8f": {
-      "resumen": "Vogue México propone cómo combinar pantalones cargo con botines o zapatos de tacón para lograr un look elegante en diciembre."
-    },
-    "5c69d1182a51": {
-      "resumen": "Vogue México destaca el look de Inde Navarrette, de la serie Obsesión, con falda midi azul y botas largas, como propuesta elegante para diciembre."
-    },
-    "2c22b55fce74": {
-      "resumen": "Vogue México recomienda un perfume artesanal mexicano con aroma a maracuyá para probar antes de que termine el año."
-    },
-    "bdf14e7f6b15": {
-      "resumen": "Caras repasa el look de la reina Máxima de los Países Bajos, con baby blue y falda, como ejemplo de las tendencias para el verano 2027."
-    },
-    "9d303164d2a8": {
-      "resumen": "El Nacional ofrece consejos de moda para los festivales de música, buscando looks que combinen estilo y comodidad."
-    },
-    "3dd170b4b582": {
-      "resumen": "Teleshow cuenta el exabrupto de Grego Rossello en MasterChef que generó el enojo de la jurado Wanda Nara."
-    },
-    "b1ec2895ab2b": {
-      "resumen": "La Orquesta Estudiantil de Buenos Aires cierra su temporada con un concierto que conmemora cuatro aniversarios musicales."
-    },
-    "f86e9df56ec0": {
-      "resumen": "El Destape repasa los rumores sobre una posible gira de Coldplay en 2027 y la chance de que incluya shows en Buenos Aires."
-    },
-    "e4be8f6015e1": {
-      "resumen": "Luis Miguel confirmó tres shows en la Argentina para 2027, según informó iProfesional."
-    },
-    "7e2a01712ed3": {
-      "resumen": "La banda Conociendo Rusia cierra el año con un recital en el Teatro Flores, según informa Crónica."
+    "a844f66b9d49": {
+      "resumen": "Carta de respuesta publicada en el New England Journal of Medicine dentro de un intercambio sobre daraxonrasib, un inhibidor de RAS en investigación para el cáncer de pulmón de células no pequeñas (NSCLC) con mutación en RAS. No es un estudio nuevo sino parte de un debate técnico sobre resultados ya publicados.",
+      "destacado": false
     },
     "2866c52d6d20": {
       "resumen": "La parrilla de Miami que suele visitar Lionel Messi anunció la apertura de cuatro locales en Buenos Aires y ya está buscando personal."
     },
-    "14601a6667da": {
-      "resumen": "InfoNegocios destaca que Buenos Aires comparte el primer puesto gastronómico de Latinoamérica con Lima, con siete restaurantes porteños entre los 50 mejores de la región."
-    },
     "8fa750c08d3a": {
       "resumen": "Una guía con las actividades gratuitas y pagas para aprovechar el fin de semana largo en la Ciudad de Buenos Aires."
     },
-    "b71ff86a28de": {
-      "resumen": "El Destape recomienda restaurantes porteños con menús especiales para Navidad y Año Nuevo."
+    "7570bbcb88aa": {
+      "resumen": "Vogue presenta la colección pre-otoño 2027 de la marca 6397."
     },
-    "7e53fa8743cf": {
-      "resumen": "Primicias Rurales repasa qué hacer en Buenos Aires durante el finde largo, hasta el martes 8 de diciembre."
+    "6609b126f9cb": {
+      "resumen": "Vogue repasa la colección resort 2027 de la marca Simon Miller."
     },
-    "acbf5732375a": {
-      "resumen": "Canal26 adelanta el pronóstico del fin de semana largo en Buenos Aires: calor de hasta 33 grados, lluvias y un descenso de temperatura, con la mejor fecha para planes al aire libre."
+    "0b2848f2dc12": {
+      "resumen": "Vogue presenta la colección de moda masculina pre-otoño 2027 de la marca Nahmias."
+    },
+    "c096e6ac0eac": {
+      "resumen": "Vogue México propone siete blusas elegantes de Zara para combinar con jeans baggy (anchos) y lucir elegante en diciembre."
+    },
+    "1b6c93f18323": {
+      "resumen": "Pinterest presentó su informe Pinterest Predicts 2027 con 21 tendencias de consumo que las marcas podrían usar para definir sus estrategias del año próximo."
+    },
+    "005672a6dfea": {
+      "resumen": "Vogue México presenta la edición navideña de maquillaje de KIKO Milano, organizada en tres propuestas para las fiestas."
+    },
+    "9c19228b8d08": {
+      "resumen": "ELLE destaca tres pantalones de pana de Zara que se agotan por su efecto favorecedor y son tendencia este invierno."
+    },
+    "afb14b351741": {
+      "resumen": "Vogue México repasa la manicura elegante que eligió Dua Lipa para su visita a México, una propuesta para lucir en diciembre."
+    },
+    "76b4f5a15fe3": {
+      "resumen": "ELLE muestra a la presentadora española Nuria Roca con una chaqueta estampada de una firma española, una prenda que se perfila como tendencia de 2027."
+    },
+    "21d35b29d1eb": {
+      "resumen": "Un repaso de once aperturas gastronómicas recientes en Buenos Aires para tener en cuenta."
+    },
+    "06cbb9f9a8e1": {
+      "resumen": "La Legislatura porteña declaró a la Orquesta Filarmónica de Buenos Aires Patrimonio Cultural de la Ciudad."
+    },
+    "3518f700ad68": {
+      "resumen": "Una guía de actividades para el fin de semana en la provincia de Buenos Aires, entre propuestas gastronómicas, tradiciones gauchas y carreras nocturnas."
+    },
+    "1183803b4ebc": {
+      "resumen": "Un comensal compartió el ticket de un almuerzo para cinco personas en el local insignia de una cadena gastronómica premium de la Zona Norte del Gran Buenos Aires."
+    },
+    "aa61beac1a9b": {
+      "resumen": "Una agenda de planes para el fin de semana en la provincia de Buenos Aires, que incluye la Fiesta Nacional del Durazno y paseos en globos aerostáticos en la Costa Atlántica."
+    },
+    "d9c70dd0ecf4": {
+      "resumen": "La banda Los Caballeros de la Quema se presenta en el Teatro Vorterix de Buenos Aires."
+    },
+    "5d8e99df637d": {
+      "resumen": "La banda sueca de rock Europe, conocida por el tema \"The Final Countdown\", se presenta en Argentina."
+    },
+    "7974ba4cc39d": {
+      "resumen": "Una agenda de actividades culturales de la comunidad LGBTIQ (lesbianas, gays, bisexuales, trans, intersex y queer) para este fin de semana en Buenos Aires."
     }
   }
 }
