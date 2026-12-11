@@ -1,41 +1,48 @@
 {
-  "generated_at": "2026-12-10T22:10:59Z",
+  "generated_at": "2026-12-11T10:10:53Z",
   "summaries": {
-    "03923471caf6": {
-      "resumen": "Cobertura de OncLive sobre un estudio presentado en el Simposio de San Antonio sobre Cáncer de Mama (SABCS) 2026 que compara dos esquemas neoadyuvantes (antes de la cirugía) en cáncer de mama HER2-positivo: TCHP (docetaxel, carboplatino, trastuzumab y pertuzumab) versus T-DXd (trastuzumab deruxtecán, un anticuerpo conjugado a quimioterapia). El esquema con TCHP logró mayor tasa de respuesta patológica completa (pCR, desaparición total del tumor en la cirugía) que T-DXd. Importa porque compara directamente la quimioterapia clásica con una terapia dirigida más nueva antes de la cirugía.",
+    "bfa67b6e8eb6": {
+      "resumen": "Nota de revisión de The ASCO Post sobre el estado actual de las terapias dirigidas contra la mutación KRAS G12C (una alteración genética frecuente en el cáncer de pulmón) de cara a 2026. Repasa qué lugar ocupan hoy los inhibidores de KRAS G12C en el tratamiento y hacia dónde va este campo, aunque no reporta un estudio nuevo.",
+      "destacado": false
+    },
+    "eac863720dbd": {
+      "resumen": "Perfil o entrevista en video de OncLive al Dr. Theodoros Foukakis, oncólogo especialista en cáncer de mama. No es un estudio sino contenido de entrevista; el título no permite precisar el tema específico abordado.",
+      "destacado": false
+    },
+    "a948c3eee6d7": {
+      "resumen": "Perfil o entrevista en video de OncLive al Dr. Stephen Luen, oncólogo especialista en cáncer de mama (según sus credenciales, miembro del Royal Australasian College of Physicians, FRACP). No es un estudio sino contenido de entrevista; el título no permite precisar el tema específico abordado.",
+      "destacado": false
+    },
+    "c2ba1f7a4e2e": {
+      "resumen": "Columna recurrente de noticias breves de The ASCO Post con varias novedades cortas de oncología. No es un estudio único sino un resumen de noticias variadas del día.",
+      "destacado": false
+    },
+    "acf9dcc5281d": {
+      "resumen": "Cobertura de OncLive sobre un análisis que vincula la eliminación temprana del ADN tumoral circulante (ctDNA, fragmentos de ADN tumoral detectables en sangre) bajo tratamiento con camizestrant (un degradador selectivo del receptor de estrógeno, SERD) con una demora en el deterioro de la calidad de vida, en cáncer de mama avanzado con receptores hormonales positivos (HR+) y HER2-negativo con mutación en el gen ESR1. Relevante porque sugiere que la respuesta molecular precoz podría anticipar beneficios clínicos percibidos por la paciente.",
       "destacado": false,
-      "analisis": "Diseño: estudio neoadyuvante presentado en SABCS 2026 que compara dos esquemas de tratamiento antes de la cirugía; sin acceso al abstract no se puede precisar si fue aleatorizado, el cegamiento, ni el número de centros y pacientes.\nPoblación: pacientes con cáncer de mama HER2-positivo en estadio temprano candidatas a tratamiento neoadyuvante.\nIntervención: TCHP (docetaxel, carboplatino, trastuzumab y pertuzumab) comparado contra T-DXd (trastuzumab deruxtecán, anticuerpo conjugado a quimioterapia dirigido contra HER2).\nResultados: el título indica mayor tasa de respuesta patológica completa (pCR) con TCHP frente a T-DXd, pero no se dispone de las cifras exactas ni del valor de significación estadística por falta de acceso al abstract.\nLimitaciones: sin el artículo completo no puede evaluarse el tamaño muestral, la duración del seguimiento ni los eventos adversos de cada esquema.\nMensaje: de confirmarse con los datos completos, el esquema clásico con TCHP seguiría superando a T-DXd en inducir respuesta patológica completa en el escenario neoadyuvante de cáncer de mama HER2-positivo.\nNota: análisis sin acceso al abstract."
+      "analisis": "Diseño: análisis presumiblemente correspondiente a un subestudio o análisis secundario de un ensayo con camizestrant en cáncer de mama avanzado; sin acceso al abstract no se puede precisar si fue aleatorizado, el cegamiento, ni el número de centros y pacientes.\nPoblación: pacientes con cáncer de mama avanzado con receptores hormonales positivos (HR+) y HER2-negativo, con mutación en el gen ESR1 detectada por ctDNA.\nIntervención: tratamiento con camizestrant (degradador selectivo del receptor de estrógeno oral, SERD), evaluando la cinética de eliminación del ctDNA como biomarcador temprano.\nResultados: el título indica que la eliminación temprana del ctDNA se asoció con una demora en el deterioro de la calidad de vida, pero no se dispone de cifras (tiempos, razones de riesgo, intervalos de confianza) por falta de acceso al abstract.\nLimitaciones: sin el artículo completo no puede evaluarse el tamaño muestral, la metodología de medición del ctDNA ni la robustez estadística de la asociación.\nMensaje: de confirmarse, la eliminación temprana del ctDNA podría usarse como señal pronóstica precoz de beneficio clínico con camizestrant en este subgrupo de cáncer de mama avanzado.\nNota: análisis sin acceso al abstract."
     },
-    "5a20c7e792c4": {
-      "resumen": "Artículo de The ASCO Post sobre una estrategia neoadyuvante en cáncer de mama triple negativo que ajusta el tratamiento según los linfocitos infiltrantes de tumor (TIL, células inmunes presentes dentro del tumor) y la respuesta temprana a la quimioinmunoterapia. Interesa porque plantea personalizar la intensidad del tratamiento antes de la cirugía según biomarcadores inmunológicos.",
+    "230edf41db6b": {
+      "resumen": "Artículo de The ASCO Post sobre una terapia individualizada basada en ARN mensajero (ARNm) con neoantígenos (proteínas específicas del tumor de cada paciente) en melanoma, que mostró beneficio en la supervivencia libre de recurrencia y libre de metástasis a distancia. Se trata de una vacuna terapéutica personalizada, uno de los desarrollos más novedosos en oncología de precisión, por lo que se destaca esta semana.",
+      "destacado": true,
+      "analisis": "Diseño: ensayo clínico, presumiblemente de fase II o III, que evalúa una terapia individualizada basada en ARNm con neoantígenos en el contexto adyuvante de melanoma; sin acceso al abstract no se puede precisar la aleatorización, el cegamiento ni el número de centros y pacientes.\nPoblación: pacientes con melanoma de alto riesgo tratados con intención curativa (probablemente tras resección quirúrgica), candidatos a terapia adyuvante.\nIntervención: vacuna terapéutica individualizada de ARNm dirigida contra neoantígenos específicos del tumor de cada paciente, combinada habitualmente con un inhibidor de punto de control inmunológico (como pembrolizumab), comparada presumiblemente contra inmunoterapia sola.\nResultados: el título indica beneficio en la supervivencia libre de recurrencia y en la supervivencia libre de metástasis a distancia, pero no se dispone de las cifras exactas (razones de riesgo, intervalos de confianza, valor de p) por falta de acceso al abstract.\nLimitaciones: sin el artículo completo no puede evaluarse el tamaño muestral, la duración del seguimiento, el perfil de toxicidad ni la factibilidad de fabricar la vacuna de forma individualizada a gran escala.\nMensaje: de confirmarse con los datos completos, esta terapia individualizada de ARNm con neoantígenos reforzaría el rol de las vacunas oncológicas personalizadas como complemento de la inmunoterapia adyuvante en melanoma de alto riesgo.\nNota: análisis sin acceso al abstract."
+    },
+    "7046b7587757": {
+      "resumen": "Respuesta de los autores del ensayo POLARGO (que evaluó un esquema con polatuzumab vedotina en linfoma) a una carta que cuestiona cómo se estimó el efecto del tratamiento más allá del análisis por intención de tratar. Es un intercambio metodológico entre autores en el Journal of Clinical Oncology (JCO), no un estudio nuevo.",
+      "destacado": false
+    },
+    "97c928c8aa80": {
+      "resumen": "Carta al editor publicada en el Journal of Clinical Oncology (JCO) que cuestiona la metodología estadística usada para estimar el efecto del tratamiento en el ensayo POLARGO (con polatuzumab vedotina en linfoma difuso de células B grandes) más allá del análisis por intención de tratar. Es un comentario metodológico, no reporta datos clínicos nuevos.",
+      "destacado": false
+    },
+    "245f14194910": {
+      "resumen": "Artículo del Journal of Clinical Oncology (JCO) sobre nueva evidencia en navegación financiera (programas de acompañamiento que ayudan a los pacientes a afrontar los costos del tratamiento), una estrategia para reducir la llamada \"toxicidad financiera\" tras un diagnóstico de cáncer. Relevante porque aborda un problema creciente que afecta la adherencia y la calidad de vida de los pacientes oncológicos.",
       "destacado": false,
-      "analisis": "Diseño: estudio neoadyuvante que adapta el tratamiento según los linfocitos infiltrantes de tumor (TIL) y la respuesta temprana; sin acceso al abstract no se puede precisar el diseño exacto (aleatorización, cegamiento, número de centros y pacientes).\nPoblación: pacientes con cáncer de mama triple negativo candidatas a tratamiento neoadyuvante.\nIntervención: quimioinmunoterapia con ajuste de esquema según el nivel de TIL y la respuesta observada durante el tratamiento, sin comparador claro especificado en el título.\nResultados: no se dispone de cifras de tasa de respuesta patológica completa ni de supervivencia por falta de acceso al abstract.\nLimitaciones: las estrategias adaptadas a la respuesta suelen evaluarse en estudios de fase temprana con pocos pacientes, lo que limita la solidez de las conclusiones hasta su validación en ensayos más grandes.\nMensaje: de confirmarse, adaptar el tratamiento neoadyuvante según biomarcadores inmunológicos como los TIL podría permitir personalizar la intensidad de la quimioinmunoterapia en cáncer de mama triple negativo.\nNota: análisis sin acceso al abstract."
+      "analisis": "Diseño: el título sugiere que se reporta nueva evidencia sobre una intervención de navegación financiera; sin acceso al abstract no se puede precisar si se trata de un ensayo clínico, un estudio de cohorte o un artículo de perspectiva que discute evidencia de otros estudios, ni el número de centros y pacientes.\nPoblación: pacientes con diagnóstico reciente de cáncer en riesgo de sufrir toxicidad financiera (dificultades económicas derivadas del costo del tratamiento).\nIntervención: programas de navegación financiera (acompañamiento para orientar a los pacientes en coberturas, costos y asistencia económica), sin un comparador específico detallado en el título.\nResultados: no se dispone de cifras de impacto en los costos, la adherencia al tratamiento o la calidad de vida por falta de acceso al abstract.\nLimitaciones: sin el artículo completo no puede evaluarse el diseño exacto del estudio, el tamaño muestral ni la generalización de los resultados a distintos sistemas de salud.\nMensaje: de confirmarse el beneficio, los programas de navegación financiera podrían integrarse como parte del cuidado estándar para reducir el impacto económico del cáncer en los pacientes.\nNota: análisis sin acceso al abstract."
     },
-    "5adb37c51f26": {
-      "resumen": "Cobertura de OncLive sobre un ensayo que evaluó sacituzumab tirumotecán (un anticuerpo conjugado a quimioterapia dirigido contra la proteína Trop-2) como tratamiento de primera línea en cáncer de mama triple negativo avanzado, con mejoría en la supervivencia libre de progresión (PFS). Comparte los mismos datos que publica el New England Journal of Medicine (ver ítem relacionado) y es relevante porque podría cambiar el estándar de primera línea en esta enfermedad agresiva.",
-      "destacado": false,
-      "analisis": "Diseño: ensayo clínico, presumiblemente de fase III dado que se reporta en paralelo en el New England Journal of Medicine, en primera línea de cáncer de mama triple negativo avanzado; sin acceso al abstract no se puede precisar la aleatorización, el cegamiento ni el número de centros y pacientes.\nPoblación: pacientes con cáncer de mama triple negativo avanzado o metastásico sin tratamiento sistémico previo para la enfermedad avanzada.\nIntervención: sacituzumab tirumotecán (anticuerpo conjugado a quimioterapia dirigido contra la proteína Trop-2) en primera línea, comparado presumiblemente contra la quimioterapia estándar.\nResultados: el título indica mejoría en la supervivencia libre de progresión (PFS), pero no se dispone de las cifras exactas (medianas, razón de riesgo, intervalo de confianza, valor de p) por falta de acceso al abstract.\nLimitaciones: sin el artículo completo no puede evaluarse la magnitud real del beneficio, el impacto en supervivencia global ni el perfil de toxicidad del fármaco.\nMensaje: de confirmarse la mejoría en PFS con los datos completos, sacituzumab tirumotecán podría consolidarse como una opción de primera línea en cáncer de mama triple negativo avanzado.\nNota: análisis sin acceso al abstract."
-    },
-    "8fa750c08d3a": {
-      "resumen": "Una guía con las actividades gratuitas y pagas para aprovechar el fin de semana largo en la Ciudad de Buenos Aires."
-    },
-    "7570bbcb88aa": {
-      "resumen": "Vogue presenta la colección pre-otoño 2027 de la marca 6397."
-    },
-    "6609b126f9cb": {
-      "resumen": "Vogue repasa la colección resort 2027 de la marca Simon Miller."
-    },
-    "0b2848f2dc12": {
-      "resumen": "Vogue presenta la colección de moda masculina pre-otoño 2027 de la marca Nahmias."
-    },
-    "3518f700ad68": {
-      "resumen": "Una guía de actividades para el fin de semana en la provincia de Buenos Aires, entre propuestas gastronómicas, tradiciones gauchas y carreras nocturnas."
-    },
-    "aa61beac1a9b": {
-      "resumen": "Una agenda de planes para el fin de semana en la provincia de Buenos Aires, que incluye la Fiesta Nacional del Durazno y paseos en globos aerostáticos en la Costa Atlántica."
-    },
-    "7974ba4cc39d": {
-      "resumen": "Una agenda de actividades culturales de la comunidad LGBTIQ (lesbianas, gays, bisexuales, trans, intersex y queer) para este fin de semana en Buenos Aires."
+    "b45072a9737c": {
+      "resumen": "Artículo de perspectiva del Journal of Clinical Oncology (JCO) que discute si el carcinoma neuroendocrino extrapulmonar avanzado (un tumor agresivo que puede originarse fuera del pulmón) debería tratarse con esquemas similares a los del cáncer de pulmón de células pequeñas o según el órgano de origen. Es un debate conceptual sobre cómo encarar el tratamiento, sin datos propios de un estudio.",
+      "destacado": false
     },
     "5eb675ffb29c": {
       "resumen": "Ensayo publicado en el New England Journal of Medicine (NEJM) que evalúa el uso perioperatorio (antes y después de la cirugía) de enfortumab vedotina, un anticuerpo conjugado a quimioterapia dirigido contra la proteína Nectina-4, en cáncer de vejiga músculo-invasivo. Importa porque busca mejorar los resultados de la cirugía radical sumando una terapia dirigida en el período peri-quirúrgico.",
@@ -43,73 +50,62 @@
       "analisis": "Diseño: ensayo clínico, probablemente aleatorizado de fase III dado que se publica en NEJM como estudio pivotal; sin acceso al abstract no se puede precisar el cegamiento ni el número de centros y pacientes.\nPoblación: pacientes con cáncer de vejiga músculo-invasivo candidatos a cirugía radical (cistectomía).\nIntervención: enfortumab vedotina (anticuerpo conjugado a quimioterapia dirigido contra Nectina-4) administrado en el período perioperatorio (neoadyuvante y/o adyuvante), comparado presumiblemente contra quimioterapia estándar o cirugía sola.\nResultados: no se dispone de cifras de supervivencia libre de eventos, supervivencia global ni de significación estadística por falta de acceso al abstract.\nLimitaciones: sin el artículo completo no puede evaluarse el tamaño muestral, la duración del seguimiento ni el perfil de toxicidad del esquema.\nMensaje: de confirmarse el beneficio con los datos completos, enfortumab vedotina perioperatoria podría sumarse como nueva estrategia para mejorar los resultados de la cirugía radical en cáncer de vejiga músculo-invasivo.\nNota: análisis sin acceso al abstract."
     },
     "23756f6355dc": {
-      "resumen": "Editorial/perspectiva publicada en el New England Journal of Medicine (NEJM) que discute el rol emergente de los degradadores selectivos del receptor de estrógeno (SERD, por sus siglas en inglés) en el cáncer de mama temprano con receptores de estrógeno positivos (ER-positivo). Acompaña la publicación de nuevos ensayos sobre estos fármacos y plantea si representan un cambio de era en la terapia endocrina adyuvante.",
+      "resumen": "Editorial o perspectiva publicada en el New England Journal of Medicine (NEJM) que discute el rol emergente de los degradadores selectivos del receptor de estrógeno (SERD, por sus siglas en inglés) en el cáncer de mama temprano con receptores de estrógeno positivos (ER-positivo). Acompaña la publicación de nuevos ensayos sobre estos fármacos y plantea si representan un cambio de era en la terapia endocrina adyuvante.",
       "destacado": false
     },
-    "b8420b1f7ef2": {
-      "resumen": "Ensayo publicado en el New England Journal of Medicine (NEJM) que evalúa giredestrant, un degradador selectivo del receptor de estrógeno (SERD) oral, en el tratamiento del cáncer de mama temprano con receptores de estrógeno positivos y HER2-negativo. Es uno de los estudios que motivó el editorial sobre un posible nuevo estándar en terapia endocrina adyuvante; se destaca esta semana por su potencial impacto en una población muy numerosa de pacientes.",
-      "destacado": true,
-      "analisis": "Diseño: ensayo clínico, probablemente aleatorizado de fase III dado que se publica en NEJM como estudio pivotal en el contexto adyuvante; sin acceso al abstract no se puede precisar el cegamiento ni el número exacto de centros y pacientes.\nPoblación: pacientes con cáncer de mama temprano con receptores de estrógeno positivos (ER-positivo) y HER2-negativo, candidatas a terapia endocrina adyuvante.\nIntervención: giredestrant (degradador selectivo del receptor de estrógeno oral, SERD) comparado presumiblemente contra la terapia endocrina estándar (por ejemplo, tamoxifeno o un inhibidor de aromatasa).\nResultados: no se dispone de cifras de supervivencia libre de enfermedad invasiva ni de significación estadística por falta de acceso al abstract.\nLimitaciones: sin el artículo completo no puede evaluarse la duración del seguimiento, el tamaño muestral exacto ni el perfil de toxicidad a largo plazo del fármaco oral.\nMensaje: de confirmarse el beneficio con los datos completos, giredestrant podría consolidarse como una nueva opción de terapia endocrina adyuvante oral en cáncer de mama temprano ER-positivo, HER2-negativo, un escenario que concentra a la mayoría de las pacientes con cáncer de mama.\nNota: análisis sin acceso al abstract."
+    "7974ba4cc39d": {
+      "resumen": "Una agenda de actividades culturales de la comunidad LGBTIQ (lesbianas, gays, bisexuales, trans, intersex y queer) para este fin de semana en Buenos Aires."
     },
-    "4de7ba630e6d": {
-      "resumen": "Entrevista en video de OncLive al Dr. Lajos Pusztai, quien comenta los datos sobre el agregado de pembrolizumab (inhibidor del punto de control inmunológico PD-1) en la etapa adyuvante para pacientes con cáncer de mama triple negativo con enfermedad residual tras la quimioterapia neoadyuvante. Es un comentario de experto, no un estudio nuevo; sirve para contextualizar el hallazgo del ítem relacionado de The ASCO Post.",
-      "destacado": false
+    "941571d7eec1": {
+      "resumen": "Vogue presenta la colección pre-otoño 2027 del diseñador Adam Lippes."
     },
-    "908db077969e": {
-      "resumen": "Artículo de The ASCO Post sobre un estudio en cáncer de mama triple negativo con enfermedad residual tras la quimioterapia neoadyuvante, que evaluó agregar pembrolizumab (inhibidor de PD-1) en la etapa adyuvante. Relevante porque ayuda a definir si vale la pena sumar inmunoterapia adicional después de la cirugía en este grupo de alto riesgo de recaída.",
-      "destacado": false,
-      "analisis": "Diseño: estudio, presumiblemente un ensayo clínico aleatorizado, en la etapa adyuvante de cáncer de mama triple negativo; sin acceso al abstract no se puede precisar el cegamiento ni el número de centros y pacientes.\nPoblación: pacientes con cáncer de mama triple negativo que presentaron enfermedad residual después de la quimioterapia neoadyuvante, un grupo de alto riesgo de recaída.\nIntervención: agregado de pembrolizumab (inhibidor de PD-1) en la etapa adyuvante, comparado presumiblemente contra el cuidado estándar sin inmunoterapia adicional.\nResultados: no se dispone de cifras de supervivencia libre de enfermedad invasiva ni de significación estadística por falta de acceso al abstract.\nLimitaciones: sin el artículo completo no puede evaluarse el poder estadístico del estudio, el seguimiento ni la toxicidad inmunomediada del esquema.\nMensaje: este estudio ayuda a precisar el rol de pembrolizumab adyuvante en pacientes con enfermedad residual tras neoadyuvancia en cáncer de mama triple negativo, un escenario de alto riesgo donde se busca reducir la recaída.\nNota: análisis sin acceso al abstract."
+    "7ec3a50adf60": {
+      "resumen": "Vogue presenta la colección pre-otoño 2027 de la marca Markarian."
     },
-    "ff68119ad845": {
-      "resumen": "Cobertura de The ASCO Post sobre un estudio presentado en el Simposio de San Antonio sobre Cáncer de Mama (SABCS) 2026 que muestra que sacituzumab tirumotecán (anticuerpo conjugado a quimioterapia dirigido contra la proteína Trop-2) superó a la quimioterapia estándar como tratamiento de primera línea en cáncer de mama triple negativo avanzado. Comparte los mismos datos que otros ítems de esta sección; se agrega por su cobertura adicional desde el congreso.",
-      "destacado": false,
-      "analisis": "Diseño: ensayo clínico, presumiblemente de fase III aleatorizado, presentado en el Simposio de San Antonio sobre Cáncer de Mama (SABCS) 2026; sin acceso al abstract no se puede precisar el cegamiento ni el número exacto de centros y pacientes.\nPoblación: pacientes con cáncer de mama triple negativo avanzado o metastásico sin tratamiento sistémico previo para la enfermedad avanzada.\nIntervención: sacituzumab tirumotecán (anticuerpo conjugado a quimioterapia dirigido contra Trop-2) en primera línea, comparado contra la quimioterapia estándar.\nResultados: el título indica que sacituzumab tirumotecán superó a la quimioterapia en el criterio de valoración evaluado, pero no se dispone de las cifras exactas (medianas de supervivencia libre de progresión, razón de riesgo, intervalo de confianza, valor de p) por falta de acceso al abstract.\nLimitaciones: sin el artículo completo no puede evaluarse la magnitud real del beneficio, el impacto en supervivencia global ni el perfil de toxicidad del fármaco.\nMensaje: de confirmarse con los datos completos, sacituzumab tirumotecán se consolidaría como una nueva opción de primera línea en cáncer de mama triple negativo avanzado, en línea con lo reportado en los demás ítems de esta sección.\nNota: análisis sin acceso al abstract."
+    "bfcda615717b": {
+      "resumen": "El País analiza si las ventas de máscara de pestañas reflejan el estado de ánimo social, retomando la idea de que el consumo de belleza se mueve al ritmo de los ciclos económicos y sociales."
     },
-    "9d7fbffdbb22": {
-      "resumen": "Ensayo clínico aleatorizado de fase III (SunRISe-2) publicado en el Journal of Clinical Oncology (JCO) que compara un sistema de liberación intravesical de gemcitabina (gem-iDRS) más cetrelimab (inhibidor de PD-1) frente a la terapia trimodal estándar (resección transuretral más radioterapia y quimioterapia con intención de preservar la vejiga) en cáncer de vejiga músculo-invasivo. Relevante porque compara dos estrategias de preservación vesical en un ensayo aleatorizado grande.",
-      "destacado": false,
-      "analisis": "Diseño: ensayo clínico aleatorizado de fase III (SunRISe-2), según indica el propio título; sin acceso al abstract no se puede precisar el cegamiento ni el número exacto de centros y pacientes.\nPoblación: pacientes con cáncer de vejiga músculo-invasivo candidatos a una estrategia de preservación vesical (sin cistectomía).\nIntervención: sistema de liberación intravesical de gemcitabina (gem-iDRS) más cetrelimab (inhibidor de PD-1) comparado contra la terapia trimodal estándar (resección transuretral, radioterapia y quimioterapia radiosensibilizante).\nResultados: no se dispone de cifras de supervivencia libre de progresión, control vesical ni de significación estadística por falta de acceso al abstract.\nLimitaciones: sin el artículo completo no puede evaluarse el poder estadístico, la duración del seguimiento ni la toxicidad comparada entre ambas estrategias.\nMensaje: de confirmarse la no inferioridad o superioridad con los datos completos, el esquema con gem-iDRS más cetrelimab podría ofrecer una alternativa de preservación vesical a la terapia trimodal estándar en cáncer de vejiga músculo-invasivo.\nNota: análisis sin acceso al abstract."
+    "bbd4f7a20528": {
+      "resumen": "TN repasa el regreso de las mesas de plástico de jardín propias de los años 90, una tendencia que vuelve para 2027 por resultar más elegante y práctica que otras opciones."
     },
-    "ecacad595855": {
-      "resumen": "Fe de erratas publicada en el Journal of Clinical Oncology (JCO) sobre la guía viva de la Sociedad Americana de Oncología Clínica (ASCO) para el tratamiento sistémico de la recurrencia del cáncer de ovario, versión 2026.1.0. Es una corrección administrativa, no un estudio nuevo; útil solo para quienes siguen esa guía en detalle.",
-      "destacado": false
+    "20c358587af7": {
+      "resumen": "Vogue México entrevista al cantante venezolano Alleh por el lanzamiento de su nuevo álbum, en el que reflexiona sobre haber cumplido el sueño de convertirse en la persona que quiso ser de chico."
     },
-    "18624784c05b": {
-      "resumen": "Artículo de perspectiva publicado en el Journal of Clinical Oncology (JCO) que propone pensar al cáncer de próstata como una enfermedad continua, en lugar de dividirla en categorías separadas, para ordenar las líneas de tratamiento y el desarrollo de nuevos fármacos. Es una propuesta conceptual, sin resultados propios; interesa a quienes siguen el debate sobre cómo clasificar y secuenciar las terapias en cáncer de próstata.",
-      "destacado": false
+    "2755c6e145ca": {
+      "resumen": "Vogue México presenta una membresía de experiencias a medida en uno de los destinos comerciales más exclusivos de Ciudad de México."
     },
-    "e3f3bb762493": {
-      "resumen": "Vogue presenta la colección pre-otoño 2027 de la marca Staud."
+    "7ef8a4b64fdd": {
+      "resumen": "CineMedios repasa el \"cyber grime\", una estética que combina futurismo y grunge entre las tendencias de moda para 2027."
     },
-    "cb6d91a1486a": {
-      "resumen": "Telva repasa seis claves de la colección pre-otoño de Carolina Herrera para vestir bien en Navidad."
+    "ba15de887a8e": {
+      "resumen": "Una asesora de moda de Rafaela comparte en Radio Rafaela sus recomendaciones de tendencias para vestir en Navidad y Año Nuevo sin perder el estilo personal."
     },
-    "08c057be22c0": {
-      "resumen": "La Razón selecciona seis prendas para sumar el color del año 2027, ya disponibles en tiendas."
+    "f39201492ea2": {
+      "resumen": "Perfil informa sobre la detención de seis jefes de la Policía Bonaerense acusados de quedarse con el dinero de los adicionales policiales pagados en recitales."
     },
-    "cd182a87748d": {
-      "resumen": "El Espectador anticipa tendencias de moda y estilo de vida para 2027, entre ellas referencias a los frijoles y las aves."
+    "3dd92e0e2060": {
+      "resumen": "El payaso infantil Plim Plim presenta un espectáculo especial por Navidad en el Teatro Broadway, según informa MinutoUno."
     },
-    "2a086a43ce09": {
-      "resumen": "Vogue México recomienda cortes de cabello inspirados en celebridades para probar antes de que termine 2026."
+    "9ef9fb937249": {
+      "resumen": "Código Baires propone una agenda de eventos para hacer en la provincia de Buenos Aires entre el 11 y el 13 de diciembre."
     },
-    "decc32471c00": {
-      "resumen": "Vogue México muestra el nuevo corte de cabello con flequillo de Jennifer Lopez, una opción para rejuvenecer el look de fin de año."
+    "3dea714acc6c": {
+      "resumen": "La Nación informa sobre la detención de cuatro comisarios de la Policía Bonaerense acusados de quedarse con el dinero de las horas extras pagadas en recitales."
     },
-    "11dfbfddbadf": {
-      "resumen": "Vogue México presenta el corte bob con efecto cascada, una tendencia que afina el rostro para el fin de año."
+    "1c014150f76e": {
+      "resumen": "Perfil recomienda diez librerías para descubrir en la Noche de las Librerías de Buenos Aires."
     },
-    "499b984cd74d": {
-      "resumen": "La Legislatura porteña declaró a la Orquesta Filarmónica de Buenos Aires Patrimonio Cultural de la Ciudad."
+    "a7053edc2a57": {
+      "resumen": "Infobae informa que la inflación en la Ciudad de Buenos Aires fue del 1,6% en noviembre y acumuló un 31,5% en los últimos doce meses."
     },
-    "27a2e18b4727": {
-      "resumen": "Andrés Fernández Cabral recibió el Premio Teatro XXI, en reconocimiento a su trayectoria y a todo el teatro de Santa Cruz."
+    "f786f69e39a6": {
+      "resumen": "MinutoUno anticipa que el pronóstico extendido trae las peores previsiones climáticas para la Navidad."
     },
-    "5382b14b33b8": {
-      "resumen": "Buenos Aires distinguió la trayectoria de Andrés Fernández Cabral, referente del teatro santacruceño, tras recibir el Premio Teatro XXI."
+    "3a276bd20c9f": {
+      "resumen": "El Destape recomienda dónde cenar el 24 y el 31 de diciembre en Buenos Aires, con opciones para Navidad y Año Nuevo."
     },
-    "3adec15f6a4c": {
-      "resumen": "Informe Norte repasa la agenda cultural del fin de semana en Vicente López, con una presentación de Rochi Igarzábal, la Expo Carapachay, cine y otras propuestas."
+    "14601a6667da": {
+      "resumen": "InfoNegocios destaca que Buenos Aires comparte el primer puesto gastronómico de Latinoamérica con Lima, con siete restaurantes porteños entre los 50 mejores de la región."
     }
   }
 }
