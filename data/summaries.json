@@ -1,8 +1,34 @@
 {
-  "generated_at": "2026-12-14T10:09:51Z",
+  "generated_at": "2026-12-14T22:09:31Z",
   "summaries": {
+    "c797c3725924": {
+      "resumen": "Nota de OncLive, en formato de entrevista con especialistas, que repasa si la medicina epigenética —fármacos que actúan sobre las marcas químicas que regulan la expresión de los genes sin alterar la secuencia del ADN— puede ayudar a vencer la resistencia a los tratamientos en el cáncer de próstata avanzado. Vale la pena mirarla porque la resistencia a la terapia hormonal y a los fármacos dirigidos sigue siendo el principal desafío en esta enfermedad.",
+      "destacado": false
+    },
+    "600fe6bca711": {
+      "resumen": "Cobertura de OncLive de un panel de especialistas que discute los distintos abordajes terapéuticos según el escenario clínico de cada paciente luego de progresar a la inmunoterapia con inhibidores de puntos de control (checkpoint inhibitors). Interesa porque la secuencia de tratamientos después de esa progresión es una de las decisiones más complejas en la práctica oncológica.",
+      "destacado": false
+    },
+    "9ad8722b319d": {
+      "resumen": "Resumen de OncLive con las conclusiones y perspectivas a futuro de la terapia celular (como las células CAR-T, linfocitos T modificados genéticamente) en el tratamiento del melanoma, surgidas de un panel de especialistas. Es una puesta al día conceptual, no el reporte de un estudio nuevo.",
+      "destacado": false
+    },
+    "2025eccd34af": {
+      "resumen": "Análisis final del ensayo AURIGA, publicado en el Journal of Clinical Oncology (JCO), que evalúa agregar daratumumab (un anticuerpo monoclonal dirigido contra la proteína CD38) a la lenalidomida de mantenimiento después del trasplante autólogo de células madre en pacientes con mieloma múltiple de diagnóstico reciente. Importa porque define si conviene intensificar el mantenimiento post-trasplante con un segundo fármaco.",
+      "destacado": true,
+      "analisis": "Diseño: ensayo clínico aleatorizado (AURIGA), presentado como \"análisis final\"; sin acceso al abstract no se puede precisar el cegamiento, el número de centros ni el tamaño muestral exacto.\nPoblación: pacientes con mieloma múltiple de diagnóstico reciente (de novo) que ya recibieron trasplante autólogo de células madre hematopoyéticas.\nIntervención: daratumumab (anticuerpo monoclonal anti-CD38) sumado a lenalidomida de mantenimiento post-trasplante, frente a lenalidomida en monoterapia como mantenimiento (comparador implícito por el \"plus\" del título).\nResultados: no se dispone de cifras de supervivencia libre de progresión, tasas de enfermedad mínima residual negativa ni intervalos de confianza por falta de acceso al abstract.\nLimitaciones: sin el artículo completo no puede evaluarse el beneficio neto frente a la toxicidad y el costo de sumar un segundo fármaco al mantenimiento, ni el tiempo de seguimiento de este análisis final.\nMensaje: de confirmarse el beneficio, el mantenimiento combinado con daratumumab y lenalidomida podría consolidarse como una opción post-trasplante en mieloma múltiple, aunque todavía no reemplaza automáticamente al estándar de lenalidomida sola.\nNota: análisis sin acceso al abstract."
+    },
+    "609be1ee358c": {
+      "resumen": "Estudio del Journal of Clinical Oncology (JCO) sobre un modelo de predicción de recaída en leucemia mieloide aguda (LMA) basado en información genómica personalizada de cada paciente. Interesa porque anticipar la recaída con marcadores moleculares podría permitir intervenir antes de que la enfermedad sea clínicamente evidente.",
+      "destacado": false,
+      "analisis": "Diseño: estudio original publicado en el Journal of Clinical Oncology (JCO), probablemente de cohorte, que desarrolla o valida un modelo de predicción de recaída basado en secuenciación genómica personalizada; sin acceso al abstract no se puede precisar el número de centros ni de pacientes.\nPoblación: pacientes con leucemia mieloide aguda (LMA), presumiblemente en remisión tras el tratamiento de inducción, en seguimiento para detectar recaída.\nIntervención: no es una intervención terapéutica sino el uso de un modelo predictivo basado en el perfil genómico individual de cada paciente para anticipar el riesgo de recaída.\nResultados: no se dispone de cifras de sensibilidad, especificidad ni de asociación (razones de riesgo, intervalos de confianza) por falta de acceso al abstract.\nLimitaciones: sin el artículo completo no puede evaluarse el tamaño muestral, la validación externa del modelo ni su aplicabilidad práctica inmediata.\nMensaje: de validarse, un modelo de predicción genómica personalizada podría permitir una vigilancia más precisa y una intervención más temprana en pacientes con leucemia mieloide aguda en riesgo de recaída.\nNota: análisis sin acceso al abstract."
+    },
+    "2d93f5028854": {
+      "resumen": "El ASCO Post cubre la 17ª edición del Quantitative Imaging Workshop, un encuentro centrado en el desarrollo y la validación de biomarcadores de imágenes cuantitativas en oncología. Es cobertura institucional de un evento, no un estudio con resultados propios.",
+      "destacado": false
+    },
     "bf0819e63dc2": {
-      "resumen": "Cobertura del Congreso de San Antonio sobre Cáncer de Mama (SABCS) 2026 que debate si puede omitirse la disección axilar (ALND, por sus siglas en inglés: Axillary Lymph Node Dissection) en pacientes con micrometástasis ganglionares detectadas después de la quimioterapia neoadyuvante. Vale la pena mirarlo porque toca una tendencia de años: achicar la cirugía axilar sin perder seguridad oncológica.",
+      "resumen": "Cobertura del Congreso de San Antonio sobre Cáncer de Mama (SABCS) 2026 que debate si puede omitirse la disección axilar (ALND, por sus siglas en inglés: Axillary Lymph Node Dissection) en pacientes con micrometástasis detectadas después de la quimioterapia neoadyuvante. Vale la pena mirarlo porque toca una tendencia de años: achicar la cirugía axilar sin perder seguridad oncológica.",
       "destacado": false,
       "analisis": "Diseño: cobertura de una sesión del Congreso de San Antonio sobre Cáncer de Mama (SABCS) 2026 que discute si puede omitirse la disección axilar (ALND, por sus siglas en inglés: Axillary Lymph Node Dissection); por el formato de congreso probablemente se basa en un estudio o análisis de cohorte ya presentado, pero sin el artículo completo no se puede precisar el diseño exacto, el cegamiento ni el número de centros o de pacientes.\nPoblación: pacientes con cáncer de mama que presentan micrometástasis residuales en los ganglios axilares, detectadas después de haber recibido quimioterapia neoadyuvante.\nIntervención: comparación conceptual entre omitir la disección axilar (ALND) y realizarla, en este subgrupo con respuesta ganglionar parcial (micrometástasis residuales) tras la neoadyuvancia.\nResultados: no se dispone de cifras de recurrencia axilar, supervivencia libre de enfermedad ni intervalos de confianza sin acceso al abstract o a la presentación completa.\nLimitaciones: el debate en congresos suele apoyarse en series con seguimiento todavía corto o en extrapolaciones de ensayos previos (como el ensayo ACOSOG Z0011) a un escenario post-neoadyuvante que no es directamente equiparable; no puede confirmarse sin el trabajo original.\nMensaje: la tendencia a reducir la cirugía axilar sigue avanzando, pero omitir la disección axilar (ALND) en pacientes con micrometástasis residuales tras neoadyuvancia todavía es un tema en discusión, no un estándar establecido.\nNota: análisis sin acceso al abstract."
     },
@@ -20,22 +46,47 @@
       "destacado": false,
       "analisis": "Diseño: estudio, probablemente de cohorte prospectiva u observacional, que evalúa el valor pronóstico de las células tumorales circulantes (CTC) en pacientes con diagnóstico reciente; sin acceso al abstract no se puede precisar el cegamiento ni el número de centros y pacientes.\nPoblación: pacientes con diagnóstico reciente (de novo) de amiloidosis de cadenas livianas (AL), una enfermedad por depósito de cadenas livianas de inmunoglobulina mal plegadas.\nIntervención: no se trata de una intervención terapéutica sino de la medición de células tumorales circulantes (CTC) en sangre periférica como biomarcador pronóstico al momento del diagnóstico.\nResultados: el título indica que las CTC tendrían valor pronóstico, pero no se dispone de las cifras de asociación (razones de riesgo, intervalos de confianza, valor de p) por falta de acceso al abstract.\nLimitaciones: sin el artículo completo no puede evaluarse el tamaño muestral, el tiempo de seguimiento ni si el valor pronóstico se mantiene independiente de otros biomarcadores ya validados (como los marcadores cardíacos NT-proBNP y troponina).\nMensaje: de confirmarse, las CTC podrían sumarse como una herramienta adicional y mínimamente invasiva para estratificar el riesgo de los pacientes con amiloidosis AL al diagnóstico.\nNota: análisis sin acceso al abstract."
     },
-    "7046b7587757": {
-      "resumen": "Respuesta de los autores del ensayo POLARGO (que evaluó un esquema con polatuzumab vedotina en linfoma) a una carta que cuestiona cómo se estimó el efecto del tratamiento más allá del análisis por intención de tratar. Es un intercambio metodológico entre autores en el Journal of Clinical Oncology (JCO), no un estudio nuevo.",
-      "destacado": false
+    "dd93475d1cdb": {
+      "resumen": "Vogue repasa la colección Pre-Fall 2027 de Salvatore Ferragamo, el adelanto de la casa italiana antes de la próxima temporada."
     },
-    "5c6a5512690d": {
-      "resumen": "Un pueblo a poco más de una hora de Buenos Aires conserva su estación de trenes de 1908 y propone buena cocina criolla para una escapada de un día."
+    "ddd79cda25e2": {
+      "resumen": "Vogue presenta la colección Pre-Fall 2027 de la diseñadora estadounidense Lela Rose."
     },
-    "f692a58b6428": {
-      "resumen": "Ocho planes seleccionados por la revista LINDA para hacer en Buenos Aires este fin de semana."
+    "00fbe203ce98": {
+      "resumen": "Vogue muestra la colección Pre-Fall 2027 de la firma de diseño Monse."
     },
-    "8cbb6e204cd6": {
-      "resumen": "La Plata tiene una agenda cultural cargada de propuestas para este fin de semana."
+    "f43eb09d0c99": {
+      "resumen": "Vogue adelanta la colección Pre-Fall 2027 de la diseñadora Nili Lotan."
     },
-    "2d93f5028854": {
-      "resumen": "El ASCO Post cubre la 17ª edición del Quantitative Imaging Workshop, un encuentro centrado en el desarrollo y la validación de biomarcadores de imágenes cuantitativas en oncología. Es cobertura institucional de un evento, no un estudio con resultados propios.",
-      "destacado": false
+    "fb3f2b1bd9fc": {
+      "resumen": "La tienda Nova Moda actualiza su vidriera con las tendencias de la temporada."
+    },
+    "e02d390db0b0": {
+      "resumen": "Tamara Falcó y su suegra, Carolina Molas, coincidieron con abrigos a juego en el mercadillo solidario organizado por Íñigo Onieva."
+    },
+    "2db5d9b1e78c": {
+      "resumen": "La marca Kérastase instaló un espacio dedicado al cuidado del cabello en el Mercado de las Flores de Navidad organizado por Vogue España."
+    },
+    "f95b24f28f89": {
+      "resumen": "Una foto de archivo de Rocío Jurado en Madrid en 1975 combina las dos tendencias del invierno: abrigo de piel y cuello alto."
+    },
+    "16db03253417": {
+      "resumen": "La actriz Zendaya lució un look de cuero color chocolate, una alternativa al negro clásico que marca tendencia esta temporada."
+    },
+    "939fc43c1de3": {
+      "resumen": "El horóscopo del lunes 14 de diciembre de 2026, signo por signo."
+    },
+    "f83ea225579a": {
+      "resumen": "La cantante estadounidense Chelsea Wolfe se presenta en Argentina."
+    },
+    "3cb1062a4a98": {
+      "resumen": "La Guía MICHELIN repasa a los chefs que están redefiniendo la gastronomía porteña."
+    },
+    "3a668c49c8ab": {
+      "resumen": "La presentadora y cantante brasileña Xuxa se presenta en Argentina."
+    },
+    "9a86582aa8a6": {
+      "resumen": "Un repaso de los grandes musicales, las figuras convocantes y los éxitos del teatro off que llegan a la calle Corrientes."
     },
     "868eeaae20b5": {
       "resumen": "Tres propuestas de planes para hacer en Buenos Aires entre el 18 y el 20 de diciembre, antes de Navidad."
@@ -43,61 +94,17 @@
     "9769634103d7": {
       "resumen": "Murió Miguel Fontes, conocido como \"el Rey de los Enanos\", una figura histórica de la noche porteña."
     },
+    "8cbb6e204cd6": {
+      "resumen": "La Plata tiene una agenda cultural cargada de propuestas para este fin de semana."
+    },
+    "f692a58b6428": {
+      "resumen": "Ocho planes seleccionados por la revista LINDA para hacer en Buenos Aires este fin de semana."
+    },
+    "5c6a5512690d": {
+      "resumen": "Un pueblo a poco más de una hora de Buenos Aires conserva su estación de trenes de 1908 y propone buena cocina criolla para una escapada de un día."
+    },
     "d15daa19883b": {
       "resumen": "Más de 50 planes para el fin de semana en Buenos Aires, entre recitales, teatro, cine, muestras y propuestas gratuitas."
-    },
-    "76078f9c3790": {
-      "resumen": "Entrevista de OncLive a la Dra. Tam sobre las respuestas duraderas obtenidas con la combinación de sonrotoclax (un inhibidor de BCL2) y zanubrutinib (un inhibidor de BTK) en pacientes con leucemia linfocítica crónica o linfoma linfocítico de células pequeñas (LLC/LLCP). Interesa porque los esquemas combinados sin quimioterapia siguen ganando terreno en esta enfermedad.",
-      "destacado": false,
-      "analisis": "Diseño: entrevista/cobertura de congreso sobre un ensayo clínico (probablemente de fase temprana) que evalúa la combinación sonrotoclax + zanubrutinib; al ser una nota de comentario no se detalla aleatorización, cegamiento ni número de centros o pacientes.\nPoblación: pacientes con leucemia linfocítica crónica o linfoma linfocítico de células pequeñas (LLC/LLCP).\nIntervención: combinación de sonrotoclax (inhibidor de BCL2) más zanubrutinib (inhibidor de BTK), sin comparador mencionado en el título.\nResultados: el título solo señala \"respuestas duraderas\", sin tasas de respuesta, supervivencia libre de progresión ni intervalos de confianza disponibles.\nLimitaciones: al ser una entrevista de comentario y no el artículo original, no puede evaluarse el tamaño muestral, el seguimiento ni el perfil de seguridad.\nMensaje: la combinación suma evidencia a favor de los esquemas sin quimioterapia en LLC/LLCP, pero su impacto definitivo recién podrá evaluarse con los datos completos del ensayo.\nNota: análisis sin acceso al abstract."
-    },
-    "60bd0a990e04": {
-      "resumen": "Entrevista de OncLive al Dr. Gruenbaum sobre cómo distintos esquemas de administración de venetoclax (un inhibidor de BCL2) impactan de forma diferente en subgrupos de leucemia mieloide aguda (LMA). Relevante porque ajustar dosis y duración del fármaco podría optimizar eficacia y tolerancia según el subtipo.",
-      "destacado": false,
-      "analisis": "Diseño: entrevista/comentario sobre estudios sin diseño precisado (probablemente análisis comparativo o de cohortes) de distintos esquemas de dosificación de venetoclax; no se detallan aleatorización, cegamiento ni número de centros o pacientes.\nPoblación: pacientes con leucemia mieloide aguda (LMA), con distintos subgrupos según la biología de la enfermedad.\nIntervención: comparación de diferentes esquemas (dosis y duración) de venetoclax, sin comparador único especificado.\nResultados: no se dispone de cifras de respuesta, supervivencia global o libre de progresión en el título.\nLimitaciones: al ser una entrevista de comentario, no puede evaluarse el diseño exacto, el tamaño muestral ni el seguimiento de los estudios que se discuten.\nMensaje: ajustar el esquema de venetoclax según el subtipo de LMA podría mejorar el equilibrio entre eficacia y toxicidad, aunque la evidencia específica debe confirmarse con los estudios originales.\nNota: análisis sin acceso al abstract."
-    },
-    "f42650d1192a": {
-      "resumen": "El ensayo HOVON150 muestra que agregar ivosidenib (un inhibidor de IDH1) a la quimioterapia intensiva mejora los resultados en pacientes con leucemia mieloide aguda (LMA) de diagnóstico reciente con mutación en el gen IDH1. Es un estudio clave porque podría consolidar la terapia dirigida combinada con quimioterapia convencional en primera línea.",
-      "destacado": true,
-      "analisis": "Diseño: ensayo clínico HOVON150, de un grupo cooperativo europeo de referencia en leucemias, que compara agregar una intervención dirigida a la quimioterapia intensiva estándar; el título no precisa aleatorización, cegamiento ni el número exacto de centros o pacientes.\nPoblación: pacientes con leucemia mieloide aguda (LMA) de diagnóstico reciente (de novo) con mutación en el gen IDH1.\nIntervención: ivosidenib (inhibidor oral de IDH1) sumado a la quimioterapia intensiva de inducción, frente a quimioterapia intensiva sola (comparador implícito por el diseño \"adding to\").\nResultados: el título indica que los datos \"respaldan\" agregar ivosidenib, lo que sugiere beneficio clínico, pero sin cifras de remisión completa, supervivencia libre de eventos ni intervalos de confianza disponibles en el título.\nLimitaciones: sin el abstract no puede evaluarse la magnitud real del beneficio, la toxicidad asociada a la combinación ni el tiempo de seguimiento.\nMensaje: de confirmarse, sumar ivosidenib a la quimioterapia intensiva podría transformarse en el nuevo estándar de primera línea para la LMA con mutación en IDH1, pero se necesita el artículo completo para dimensionar el beneficio.\nNota: análisis sin acceso al abstract."
-    },
-    "609be1ee358c": {
-      "resumen": "Estudio del Journal of Clinical Oncology (JCO) sobre un modelo de predicción de recaída en leucemia mieloide aguda (LMA) basado en información genómica personalizada de cada paciente. Interesa porque anticipar la recaída con marcadores moleculares podría permitir intervenir antes de que la enfermedad sea clínicamente evidente.",
-      "destacado": false,
-      "analisis": "Diseño: estudio original publicado en el Journal of Clinical Oncology (JCO), probablemente de cohorte, que desarrolla o valida un modelo de predicción de recaída basado en secuenciación genómica personalizada; sin acceso al abstract no se puede precisar el número de centros ni de pacientes.\nPoblación: pacientes con leucemia mieloide aguda (LMA), presumiblemente en remisión tras el tratamiento de inducción, en seguimiento para detectar recaída.\nIntervención: no es una intervención terapéutica sino el uso de un modelo predictivo basado en el perfil genómico individual de cada paciente para anticipar el riesgo de recaída.\nResultados: no se dispone de cifras de sensibilidad, especificidad ni de asociación (razones de riesgo, intervalos de confianza) por falta de acceso al abstract.\nLimitaciones: sin el artículo completo no puede evaluarse el tamaño muestral, la validación externa del modelo ni su aplicabilidad práctica inmediata.\nMensaje: de validarse, un modelo de predicción genómica personalizada podría permitir una vigilancia más precisa y una intervención más temprana en pacientes con leucemia mieloide aguda en riesgo de recaída.\nNota: análisis sin acceso al abstract."
-    },
-    "8e9aa5799bfa": {
-      "resumen": "Tres propuestas de peinado con flequillo inspiradas en Taylor Swift para renovar el look de cara al fin de año."
-    },
-    "f9a0ea586fc4": {
-      "resumen": "Las zapatillas Converse siguen vigentes y se combinan con los jeans cigarette de estética noventosa este diciembre."
-    },
-    "c8e871b83a0f": {
-      "resumen": "Una selección de joyas llamativas para regalar en esta Navidad."
-    },
-    "bea502ded522": {
-      "resumen": "Massimo Dutti adelanta sus bailarinas de tacón rojas, que se perfilan como tendencia para 2027."
-    },
-    "cf5fdf42d44e": {
-      "resumen": "Un vestido de fiesta de Zara, ya lucido por Inés García, se destaca como la opción elegante y de tendencia para esta Navidad."
-    },
-    "afd4f6e006b4": {
-      "resumen": "Los botones tipo joya, de Chanel a Zara, vuelven a imponerse como tendencia en chaquetas y vestidos de la temporada."
-    },
-    "afc4a57cfade": {
-      "resumen": "Romina Uhrig lanzó su marca de budines, cuyos precios generaron polémica."
-    },
-    "3a668c49c8ab": {
-      "resumen": "La presentadora y cantante brasileña Xuxa se presenta en Argentina."
-    },
-    "d9c70dd0ecf4": {
-      "resumen": "La banda de rock Los Caballeros de la Quema se presenta en el Teatro Vorterix."
-    },
-    "9a86582aa8a6": {
-      "resumen": "Un repaso de los grandes musicales, las figuras convocantes y los éxitos del teatro off que llegan a la calle Corrientes."
-    },
-    "9f6d82245786": {
-      "resumen": "Una guía de planes para hacer en Buenos Aires este fin de semana."
     }
   }
 }
