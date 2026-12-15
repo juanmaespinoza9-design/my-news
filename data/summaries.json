@@ -1,18 +1,6 @@
 {
-  "generated_at": "2026-12-15T10:07:00Z",
+  "generated_at": "2026-12-15T22:10:11Z",
   "summaries": {
-    "c797c3725924": {
-      "resumen": "Nota de OncLive, en formato de entrevista con especialistas, que repasa si la medicina epigenética —fármacos que actúan sobre las marcas químicas que regulan la expresión de los genes sin alterar la secuencia del ADN— puede ayudar a vencer la resistencia a los tratamientos en el cáncer de próstata avanzado. Vale la pena mirarla porque la resistencia a la terapia hormonal y a los fármacos dirigidos sigue siendo el principal desafío en esta enfermedad.",
-      "destacado": false
-    },
-    "600fe6bca711": {
-      "resumen": "Cobertura de OncLive de un panel de especialistas que discute los distintos abordajes terapéuticos según el escenario clínico de cada paciente luego de progresar a la inmunoterapia con inhibidores de puntos de control (checkpoint inhibitors). Interesa porque la secuencia de tratamientos después de esa progresión es una de las decisiones más complejas en la práctica oncológica.",
-      "destacado": false
-    },
-    "9ad8722b319d": {
-      "resumen": "Resumen de OncLive con las conclusiones y perspectivas a futuro de la terapia celular (como las células CAR-T, linfocitos T modificados genéticamente) en el tratamiento del melanoma, surgidas de un panel de especialistas. Es una puesta al día conceptual, no el reporte de un estudio nuevo.",
-      "destacado": false
-    },
     "2025eccd34af": {
       "resumen": "Análisis final del ensayo AURIGA, publicado en el Journal of Clinical Oncology (JCO), que evalúa agregar daratumumab (un anticuerpo monoclonal dirigido contra la proteína CD38) a la lenalidomida de mantenimiento después del trasplante autólogo de células madre en pacientes con mieloma múltiple de diagnóstico reciente. Importa porque define si conviene intensificar el mantenimiento post-trasplante con un segundo fármaco.",
       "destacado": true,
@@ -22,19 +10,6 @@
       "resumen": "Estudio del Journal of Clinical Oncology (JCO) sobre un modelo de predicción de recaída en leucemia mieloide aguda (LMA) basado en información genómica personalizada de cada paciente. Interesa porque anticipar la recaída con marcadores moleculares podría permitir intervenir antes de que la enfermedad sea clínicamente evidente.",
       "destacado": false,
       "analisis": "Diseño: estudio original publicado en el Journal of Clinical Oncology (JCO), probablemente de cohorte, que desarrolla o valida un modelo de predicción de recaída basado en secuenciación genómica personalizada; sin acceso al abstract no se puede precisar el número de centros ni de pacientes.\nPoblación: pacientes con leucemia mieloide aguda (LMA), presumiblemente en remisión tras el tratamiento de inducción, en seguimiento para detectar recaída.\nIntervención: no es una intervención terapéutica sino el uso de un modelo predictivo basado en el perfil genómico individual de cada paciente para anticipar el riesgo de recaída.\nResultados: no se dispone de cifras de sensibilidad, especificidad ni de asociación (razones de riesgo, intervalos de confianza) por falta de acceso al abstract.\nLimitaciones: sin el artículo completo no puede evaluarse el tamaño muestral, la validación externa del modelo ni su aplicabilidad práctica inmediata.\nMensaje: de validarse, un modelo de predicción genómica personalizada podría permitir una vigilancia más precisa y una intervención más temprana en pacientes con leucemia mieloide aguda en riesgo de recaída.\nNota: análisis sin acceso al abstract."
-    },
-    "2d93f5028854": {
-      "resumen": "El ASCO Post cubre la 17ª edición del Quantitative Imaging Workshop, un encuentro centrado en el desarrollo y la validación de biomarcadores de imágenes cuantitativas en oncología. Es cobertura institucional de un evento, no un estudio con resultados propios.",
-      "destacado": false
-    },
-    "bf0819e63dc2": {
-      "resumen": "Cobertura del Congreso de San Antonio sobre Cáncer de Mama (SABCS) 2026 que debate si puede omitirse la disección axilar (ALND, por sus siglas en inglés: Axillary Lymph Node Dissection) en pacientes con micrometástasis detectadas después de la quimioterapia neoadyuvante. Vale la pena mirarlo porque toca una tendencia de años: achicar la cirugía axilar sin perder seguridad oncológica.",
-      "destacado": false,
-      "analisis": "Diseño: cobertura de una sesión del Congreso de San Antonio sobre Cáncer de Mama (SABCS) 2026 que discute si puede omitirse la disección axilar (ALND, por sus siglas en inglés: Axillary Lymph Node Dissection); por el formato de congreso probablemente se basa en un estudio o análisis de cohorte ya presentado, pero sin el artículo completo no se puede precisar el diseño exacto, el cegamiento ni el número de centros o de pacientes.\nPoblación: pacientes con cáncer de mama que presentan micrometástasis residuales en los ganglios axilares, detectadas después de haber recibido quimioterapia neoadyuvante.\nIntervención: comparación conceptual entre omitir la disección axilar (ALND) y realizarla, en este subgrupo con respuesta ganglionar parcial (micrometástasis residuales) tras la neoadyuvancia.\nResultados: no se dispone de cifras de recurrencia axilar, supervivencia libre de enfermedad ni intervalos de confianza sin acceso al abstract o a la presentación completa.\nLimitaciones: el debate en congresos suele apoyarse en series con seguimiento todavía corto o en extrapolaciones de ensayos previos (como el ensayo ACOSOG Z0011) a un escenario post-neoadyuvante que no es directamente equiparable; no puede confirmarse sin el trabajo original.\nMensaje: la tendencia a reducir la cirugía axilar sigue avanzando, pero omitir la disección axilar (ALND) en pacientes con micrometástasis residuales tras neoadyuvancia todavía es un tema en discusión, no un estándar establecido.\nNota: análisis sin acceso al abstract."
-    },
-    "30f8fcab690a": {
-      "resumen": "El ASCO Post cubre investigación preclínica presentada en SABCS 2026 sobre una vacuna diseñada para superar la resistencia a los inhibidores de PARP en cáncer de mama con mutación en los genes BRCA1 o BRCA2. Al ser investigación preclínica (en modelos de laboratorio, no en pacientes), es un desarrollo a futuro, no un tratamiento disponible.",
-      "destacado": false
     },
     "283f236b9560": {
       "resumen": "Estudio publicado en el Journal of Clinical Oncology (JCO) sobre neutralidad financiera, es decir, estrategias para que participar de un ensayo clínico oncológico no implique un costo económico neto para el paciente. Relevante porque la carga financiera es una barrera real para que los pacientes accedan y permanezcan en ensayos clínicos.",
@@ -52,47 +27,11 @@
     "ddd79cda25e2": {
       "resumen": "Vogue presenta la colección Pre-Fall 2027 de la diseñadora estadounidense Lela Rose."
     },
-    "00fbe203ce98": {
-      "resumen": "Vogue muestra la colección Pre-Fall 2027 de la firma de diseño Monse."
-    },
-    "f43eb09d0c99": {
-      "resumen": "Vogue adelanta la colección Pre-Fall 2027 de la diseñadora Nili Lotan."
-    },
-    "fb3f2b1bd9fc": {
-      "resumen": "La tienda Nova Moda actualiza su vidriera con las tendencias de la temporada."
-    },
-    "e02d390db0b0": {
-      "resumen": "Tamara Falcó y su suegra, Carolina Molas, coincidieron con abrigos a juego en el mercadillo solidario organizado por Íñigo Onieva."
-    },
-    "2db5d9b1e78c": {
-      "resumen": "La marca Kérastase instaló un espacio dedicado al cuidado del cabello en el Mercado de las Flores de Navidad organizado por Vogue España."
-    },
-    "f95b24f28f89": {
-      "resumen": "Una foto de archivo de Rocío Jurado en Madrid en 1975 combina las dos tendencias del invierno: abrigo de piel y cuello alto."
-    },
-    "16db03253417": {
-      "resumen": "La actriz Zendaya lució un look de cuero color chocolate, una alternativa al negro clásico que marca tendencia esta temporada."
-    },
-    "939fc43c1de3": {
-      "resumen": "El horóscopo del lunes 14 de diciembre de 2026, signo por signo."
-    },
-    "f83ea225579a": {
-      "resumen": "La cantante estadounidense Chelsea Wolfe se presenta en Argentina."
-    },
     "3cb1062a4a98": {
       "resumen": "La Guía MICHELIN repasa a los chefs que están redefiniendo la gastronomía porteña."
     },
-    "3a668c49c8ab": {
-      "resumen": "La presentadora y cantante brasileña Xuxa se presenta en Argentina."
-    },
-    "9a86582aa8a6": {
-      "resumen": "Un repaso de los grandes musicales, las figuras convocantes y los éxitos del teatro off que llegan a la calle Corrientes."
-    },
     "868eeaae20b5": {
       "resumen": "Tres propuestas de planes para hacer en Buenos Aires entre el 18 y el 20 de diciembre, antes de Navidad."
-    },
-    "9769634103d7": {
-      "resumen": "Murió Miguel Fontes, conocido como \"el Rey de los Enanos\", una figura histórica de la noche porteña."
     },
     "8cbb6e204cd6": {
       "resumen": "La Plata tiene una agenda cultural cargada de propuestas para este fin de semana."
@@ -100,11 +39,70 @@
     "f692a58b6428": {
       "resumen": "Ocho planes seleccionados por la revista LINDA para hacer en Buenos Aires este fin de semana."
     },
-    "5c6a5512690d": {
-      "resumen": "Un pueblo a poco más de una hora de Buenos Aires conserva su estación de trenes de 1908 y propone buena cocina criolla para una escapada de un día."
+    "f6d0da1b8a4c": {
+      "resumen": "Cobertura de The ASCO Post sobre un estudio que evalúa la combinación de etentamig (un anticuerpo biespecífico que se une al antígeno de maduración de células B, BCMA, y al receptor CD3 de los linfocitos T) con daratumumab (anticuerpo monoclonal anti-CD38) en pacientes frágiles con mieloma múltiple de diagnóstico reciente que no son candidatos a trasplante. Interesa porque busca opciones eficaces y tolerables para un subgrupo con menos alternativas intensivas.",
+      "destacado": false,
+      "analisis": "Diseño: ensayo clínico (según el título, probablemente en fase temprana) presentado en un congreso de hematología; sin acceso al abstract no se puede precisar la aleatorización, el cegamiento ni el número de centros o pacientes.\nPoblación: pacientes con mieloma múltiple de diagnóstico reciente, frágiles y no candidatos a trasplante de células madre.\nIntervención: combinación de etentamig (anticuerpo biespecífico BCMA/CD3) y daratumumab (anti-CD38); no se especifica comparador en el título.\nResultados: no se dispone de cifras de respuesta, supervivencia libre de progresión ni de toxicidad por falta de acceso al abstract.\nLimitaciones: sin el trabajo completo no puede evaluarse el perfil de seguridad en esta población vulnerable (frágil) ni la durabilidad de la respuesta.\nMensaje: de confirmarse eficacia y tolerancia aceptable, esta combinación podría sumar una opción para pacientes frágiles con mieloma múltiple que hoy tienen pocas alternativas intensivas.\nNota: análisis sin acceso al abstract."
     },
-    "d15daa19883b": {
-      "resumen": "Más de 50 planes para el fin de semana en Buenos Aires, entre recitales, teatro, cine, muestras y propuestas gratuitas."
+    "b48d6197318c": {
+      "resumen": "Video de OncLive en el que el hematólogo Jennifer Davids comenta los datos de eficacia del ensayo fase 3 MAJIC en leucemia linfocítica crónica (LLC). Vale la pena mirarlo porque resume en primera persona los resultados de un ensayo grande que puede influir en la secuencia de tratamiento de la LLC.",
+      "destacado": false,
+      "analisis": "Diseño: ensayo clínico fase 3 (MAJIC); el formato es una entrevista en video, por lo que no se detallan en el título la aleatorización, el cegamiento ni el número de centros o pacientes.\nPoblación: pacientes con leucemia linfocítica crónica (LLC), sin mayor precisión sobre la línea de tratamiento en el título.\nIntervención: no se especifica el esquema evaluado ni el comparador en el título; se trata de un comentario sobre los datos de eficacia del ensayo MAJIC.\nResultados: no se dispone de cifras de supervivencia libre de progresión, tasa de respuesta ni intervalos de confianza por falta de acceso al abstract.\nLimitaciones: al ser un comentario en video y no el artículo original, no puede evaluarse el rigor metodológico ni la magnitud real del beneficio.\nMensaje: de confirmarse los datos de eficacia, el ensayo MAJIC podría influir en la elección de esquemas de tratamiento en leucemia linfocítica crónica, aunque conviene esperar la publicación completa.\nNota: análisis sin acceso al abstract."
+    },
+    "62952a576535": {
+      "resumen": "Cobertura de OncLive sobre el primer día del congreso de hematología ASH 2026, con un repaso de las principales novedades presentadas. Es una nota de actualidad de congreso, no el reporte de un estudio puntual.",
+      "destacado": false
+    },
+    "6b5c340f1046": {
+      "resumen": "OncLive reporta que bexobrutideg, un inhibidor en investigación, logra respuestas en pacientes con leucemia linfocítica crónica o linfoma linfocítico de células pequeñas (LLC/LLCP) en recaída o refractarios al tratamiento previo. Interesa porque suma una opción más para pacientes que ya agotaron líneas de tratamiento estándar.",
+      "destacado": false,
+      "analisis": "Diseño: ensayo clínico, probablemente en fase temprana, presentado en un congreso de hematología; sin acceso al abstract no se puede precisar la aleatorización, el cegamiento ni el número de centros o pacientes.\nPoblación: pacientes con leucemia linfocítica crónica o linfoma linfocítico de células pequeñas (LLC/LLCP) en recaída o refractarios a tratamientos previos.\nIntervención: bexobrutideg (inhibidor en investigación, probablemente dirigido a una diana de la vía del receptor de células B); no se especifica comparador, el estudio parece de brazo único.\nResultados: el título indica que hubo respuestas, pero no se dispone de la tasa de respuesta global, duración de la respuesta ni intervalos de confianza por falta de acceso al abstract.\nLimitaciones: sin el trabajo completo no puede evaluarse el tamaño muestral, el perfil de toxicidad ni la durabilidad de las respuestas.\nMensaje: de confirmarse, bexobrutideg podría sumarse como una alternativa más para pacientes con LLC/LLCP en recaída o refractarios, en un escenario donde las opciones terapéuticas ya se agotaron.\nNota: análisis sin acceso al abstract."
+    },
+    "2ce8753c33aa": {
+      "resumen": "Video de The ASCO Post donde el hematólogo Salomon Manier comenta la comparación entre elranatamab en monoterapia (un anticuerpo biespecífico que se une al antígeno BCMA y al receptor CD3) y el esquema DPd (daratumumab, pomalidomida y dexametasona) en mieloma múltiple en recaída o refractario. Interesa porque compara una terapia dirigida más nueva contra un estándar ya establecido.",
+      "destacado": false,
+      "analisis": "Diseño: comentario en video sobre un ensayo clínico que compara dos esquemas de tratamiento; sin acceso al abstract no se puede precisar si hubo aleatorización, cegamiento, ni el número de centros o pacientes.\nPoblación: pacientes con mieloma múltiple en recaída o refractario a tratamientos previos.\nIntervención: elranatamab en monoterapia (anticuerpo biespecífico BCMA/CD3) frente al esquema DPd (daratumumab, pomalidomida y dexametasona).\nResultados: no se dispone de cifras de supervivencia libre de progresión, tasa de respuesta ni intervalos de confianza por falta de acceso al abstract.\nLimitaciones: al tratarse de un comentario en video y no el artículo original, no puede evaluarse el diseño metodológico completo ni la magnitud real de la diferencia entre ambos brazos.\nMensaje: de confirmarse una ventaja de elranatamab en monoterapia sobre el esquema DPd, podría ofrecerse una alternativa con un solo fármaco en lugar de un esquema combinado de tres drogas en mieloma múltiple en recaída o refractario.\nNota: análisis sin acceso al abstract."
+    },
+    "7c002d981593": {
+      "resumen": "The ASCO Post reporta una \"señal temprana fuerte\" con un nuevo esquema de anticuerpo triespecífico (una molécula diseñada para unirse simultáneamente a tres dianas distintas) en mieloma múltiple de diagnóstico reciente, presentado en el congreso ASH 2026. Vale la pena seguirlo porque los anticuerpos triespecíficos son una innovación todavía en etapas iniciales de desarrollo.",
+      "destacado": false,
+      "analisis": "Diseño: ensayo clínico en fase temprana, presentado en el congreso ASH 2026 y descrito como de \"señal temprana fuerte\"; sin acceso al abstract no se puede precisar la aleatorización, el cegamiento ni el número de centros o pacientes.\nPoblación: pacientes con mieloma múltiple de diagnóstico reciente.\nIntervención: un nuevo esquema con anticuerpo triespecífico (molécula que se une a tres dianas simultáneamente, posiblemente incluyendo BCMA o GPRC5D y CD3); no se especifica comparador, el estudio parece de brazo único.\nResultados: no se dispone de la tasa de respuesta, de supervivencia libre de progresión ni de intervalos de confianza por falta de acceso al abstract; el título solo menciona una señal temprana favorable sin cifras.\nLimitaciones: al ser un estudio en fase temprana, probablemente con pocos pacientes y seguimiento corto, los resultados son preliminares y pueden no sostenerse con el tiempo; sin el trabajo completo no puede evaluarse el perfil de toxicidad.\nMensaje: es un hallazgo preliminar y alentador, pero todavía lejos de modificar la práctica clínica; hay que esperar datos maduros con mayor número de pacientes y seguimiento.\nNota: análisis sin acceso al abstract."
+    },
+    "02bbdd327f1b": {
+      "resumen": "El mocasín vuelve a imponerse como el calzado del momento, de la mano de una tendencia que privilegia la calidad y las prendas atemporales."
+    },
+    "5f82fcbed056": {
+      "resumen": "Kate Middleton relanza los zapatos bicolor, una de las tendencias de calzado más elegantes, y confirma su regreso a la moda."
+    },
+    "ea09652864f6": {
+      "resumen": "Vogue España publica el listado completo de los nominados a los Premios Goya 2027, la entrega de cine español."
+    },
+    "feef001c6ac8": {
+      "resumen": "El color champagne se impone sobre el negro y el dorado como protagonista de los vestidos de fiesta de este invierno."
+    },
+    "3f15836872eb": {
+      "resumen": "Vogue España repasa los discos más esperados y destacados de 2026."
+    },
+    "aea1039702fb": {
+      "resumen": "El jersey de rombos, símbolo de los años 90, vuelve a ser tendencia y Zara ofrece modelos para combinar con faldas de fiesta o jeans."
+    },
+    "3bf46b4fbb10": {
+      "resumen": "Buenos Aires ofrece conciertos navideños con obras de Vivaldi y Corelli como parte de la agenda de fin de año."
+    },
+    "a1a04cbe80a0": {
+      "resumen": "La cantante Julia Zenko cuenta los shows que tiene programados y sus próximos proyectos en el teatro."
+    },
+    "f8d08d032b71": {
+      "resumen": "Más de cien referentes de la cultura convocan a un acto en el teatro El Picadero para reclamar contra lo que consideran agresiones del Gobierno a la prensa y a la ciencia."
+    },
+    "2b6fa4131704": {
+      "resumen": "La banda estadounidense Soul Asylum confirmó su show en el Teatro Vorterix para 2027, con fecha, entradas y precios ya disponibles."
+    },
+    "d41a12bcb4a1": {
+      "resumen": "Una guía con opciones para cenar el 24 de diciembre en Buenos Aires, entre buffets, bodegones y hoteles porteños."
+    },
+    "4dd73827ef1f": {
+      "resumen": "Time Out recomienda los mejores restaurantes de Mar del Plata para comer durante la temporada de verano."
     }
   }
 }
