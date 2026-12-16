@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T10:10:54Z",
+  "generated_at": "2026-12-16T22:10:19Z",
   "summaries": {
     "2025eccd34af": {
       "resumen": "Análisis final del ensayo AURIGA, publicado en el Journal of Clinical Oncology (JCO), que evalúa agregar daratumumab (un anticuerpo monoclonal dirigido contra la proteína CD38) a la lenalidomida de mantenimiento después del trasplante autólogo de células madre en pacientes con mieloma múltiple de diagnóstico reciente. Importa porque define si conviene intensificar el mantenimiento post-trasplante con un segundo fármaco.",
@@ -15,44 +15,8 @@
     "8cbb6e204cd6": {
       "resumen": "La Plata tiene una agenda cultural cargada de propuestas para este fin de semana."
     },
-    "f692a58b6428": {
-      "resumen": "Ocho planes seleccionados por la revista LINDA para hacer en Buenos Aires este fin de semana."
-    },
-    "ea09652864f6": {
-      "resumen": "Vogue España publica el listado completo de los nominados a los Premios Goya 2027, la entrega de cine español."
-    },
     "d41a12bcb4a1": {
       "resumen": "Una guía con opciones para cenar el 24 de diciembre en Buenos Aires, entre buffets, bodegones y hoteles porteños."
-    },
-    "4dd73827ef1f": {
-      "resumen": "Time Out recomienda los mejores restaurantes de Mar del Plata para comer durante la temporada de verano."
-    },
-    "c93e83bfadc5": {
-      "resumen": "Cobertura de OncLive sobre un modelo de inteligencia artificial tipo \"foundation model\" diseñado específicamente para el trasplante de células hematopoyéticas (HCT, por sus siglas en inglés), que mejoraría la predicción de recaída y de mortalidad no relacionada con la recaída (NRM, non-relapse mortality). Interesa porque una mejor estratificación de riesgo post-trasplante podría guiar decisiones de seguimiento más tempranas.",
-      "destacado": false,
-      "analisis": "Diseño: por el título se trata del desarrollo y validación de un modelo de inteligencia artificial (\"foundation model\") entrenado con datos de pacientes trasplantados; sin el texto completo no se puede precisar si es un estudio retrospectivo multicéntrico, el número de centros ni el tamaño de la cohorte.\nPoblación: pacientes oncohematológicos sometidos a trasplante de células hematopoyéticas (HCT), sin especificar si alogénico, autólogo o ambos.\nIntervención: aplicación del modelo de IA para predecir dos desenlaces: la recaída de la enfermedad de base y la mortalidad no relacionada con la recaída (NRM); no hay un comparador farmacológico, sino una comparación implícita contra escalas de riesgo previas.\nResultados: el título afirma una \"mejora\" en la predicción, pero sin el abstract no hay métricas concretas (área bajo la curva, sensibilidad, especificidad) para citar.\nLimitaciones: los modelos de IA entrenados en una población institucional suelen perder rendimiento al aplicarse en otros centros, y una mejor predicción estadística no garantiza por sí sola un cambio en la conducta clínica.\nMensaje: de validarse externamente, podría ayudar a identificar precozmente a los pacientes trasplantados con mayor riesgo de recaída o de NRM, pero hoy es una herramienta en desarrollo, no lista para uso clínico rutinario.\nNota: análisis sin acceso al abstract."
-    },
-    "c9f88e71cf0b": {
-      "resumen": "Nota de perspectiva de OncLive sobre el estado de la inmunoterapia celular (terapias con células T, como los CAR-T) en tumores sólidos, repasando los hitos logrados en melanoma y la expansión hacia otros tipos de cáncer. Vale la pena mirarla para tener un panorama actualizado del campo, aunque no reporta un estudio puntual.",
-      "destacado": false
-    },
-    "eecbb045f10e": {
-      "resumen": "Datos de seguimiento a largo plazo de LV20.19, una terapia de células T con receptor quimérico de antígeno (CAR-T) dirigida en forma dual contra CD19 y CD20, en pacientes con linfoma de células del manto recaído o refractario a tratamientos previos. Importa porque este linfoma suele recaer tras la terapia estándar, y una remisión duradera con CAR-T cambiaría el pronóstico de estos pacientes.",
-      "destacado": false,
-      "analisis": "Diseño: estudio clínico (probablemente de fase temprana) con reporte de resultados a largo plazo; sin el artículo completo no se puede precisar el número de centros, el cegamiento ni el tamaño exacto de la muestra.\nPoblación: pacientes con linfoma de células del manto recaído o refractario a líneas previas de tratamiento, habitualmente tras progresar a inhibidores de BTK (Bruton tirosina quinasa).\nIntervención: infusión del producto de células T con receptor quimérico de antígeno (CAR-T) LV20.19, dirigido simultáneamente contra los antígenos CD19 y CD20 de las células B malignas; al ser terapia celular de un solo brazo, no hay comparador activo.\nResultados: el título reporta \"remisiones de largo plazo\", pero sin el abstract no hay cifras de tasa de respuesta completa, supervivencia libre de progresión ni duración de la remisión para citar con precisión.\nLimitaciones: los estudios de CAR-T en linfoma de células del manto suelen tener muestras pequeñas, seguimiento heterogéneo y riesgo de toxicidades propias de la terapia celular (síndrome de liberación de citoquinas, neurotoxicidad) que la cobertura periodística no siempre detalla.\nMensaje: de confirmarse remisiones duraderas, LV20.19 podría sumarse a las opciones de CAR-T ya disponibles para linfoma de células del manto recaído/refractario, ampliando alternativas para pacientes sin otras opciones curativas.\nNota: análisis sin acceso al abstract."
-    },
-    "9b813327e5a5": {
-      "resumen": "Esta entrada corresponde a la página de términos y condiciones del newsletter \"Today's Cancer Headlines\" de The ASCO Post, no a una noticia con contenido oncológico propio.",
-      "destacado": false
-    },
-    "9dbf781306ac": {
-      "resumen": "Esta entrada corresponde a la página de ayuda para gestionar el email del newsletter \"Today's Cancer Headlines\" de The ASCO Post, no a una noticia con contenido oncológico propio.",
-      "destacado": false
-    },
-    "255169370413": {
-      "resumen": "Resultados presentados en el congreso 2026 de la Sociedad Americana de Hematología (ASH, por sus siglas en inglés) sobre un esquema triple con venetoclax (inhibidor de la proteína BCL-2) en pacientes con leucemia mieloide aguda (LMA) con mutación en el gen FLT3, con altas tasas de remisión completa (CR). Importa porque la LMA con mutación FLT3 tiene peor pronóstico, y una mejor inducción a remisión podría cambiar el manejo inicial de estos pacientes.",
-      "destacado": false,
-      "analisis": "Diseño: comunicación de congreso (ASH 2026) de un estudio clínico con un esquema triple basado en venetoclax; sin el abstract completo no se puede precisar la fase del ensayo, el número de centros, el cegamiento (poco habitual en estudios de inducción de LMA) ni el tamaño de la muestra.\nPoblación: pacientes con leucemia mieloide aguda (LMA) con mutación en el gen FLT3 (FLT3-ITD o FLT3-TKD), un subgrupo de peor pronóstico dentro de la LMA.\nIntervención: esquema triple que incluye venetoclax (inhibidor de BCL-2), probablemente combinado con un inhibidor de FLT3 y quimioterapia o un agente hipometilante; el título no detalla el comparador.\nResultados: se destacan \"altas tasas de remisión completa (CR)\", pero sin el texto completo no hay el porcentaje exacto de CR, la supervivencia libre de progresión ni los intervalos de confianza para citar con precisión.\nLimitaciones: los reportes de congreso suelen presentar datos preliminares, con seguimiento corto y sin revisión por pares completa; sin grupo control resulta difícil establecer el beneficio incremental real.\nMensaje: de confirmarse en publicaciones revisadas por pares y con mayor seguimiento, este triplete con venetoclax podría convertirse en una opción de inducción para el subgrupo de LMA con mutación FLT3, históricamente de pronóstico desfavorable.\nNota: análisis sin acceso al abstract."
     },
     "a4490ba77613": {
       "resumen": "Editorial del Journal of Clinical Oncology (JCO) que acompaña a nuevos estudios sobre la de-escalada (reducción o suspensión) de los agentes modificadores óseos -como bifosfonatos o denosumab- en el tratamiento de las metástasis óseas por cáncer de mama o por cáncer de próstata resistente a la castración. Interesa porque discute si se puede reducir esta terapia de soporte sin aumentar el riesgo de eventos óseos.",
@@ -67,32 +31,76 @@
       "destacado": true,
       "analisis": "Diseño: ensayo clínico aleatorizado, parte del programa REaCT (Rethinking Clinical Trials); por el título no se puede determinar si fue abierto o ciego, ni el número de centros o el tamaño de la muestra sin acceso al texto completo.\nPoblación: pacientes con metástasis óseas por cáncer de mama o por cáncer de próstata resistente a la castración que llevaban más de 2 años recibiendo un agente modificador óseo (bifosfonatos como ácido zoledrónico, o el anticuerpo denosumab).\nIntervención: continuar el agente modificador óseo (BMA) en su esquema habitual frente a de-escalarlo (espaciar la dosis o suspenderlo) después de más de 2 años de tratamiento.\nResultados: sin acceso al abstract no hay cifras de eventos esqueléticos, tiempo al primer evento óseo ni intervalos de confianza para reportar con precisión.\nLimitaciones: los ensayos de de-escalada suelen necesitar seguimiento prolongado para detectar diferencias en eventos óseos poco frecuentes, y un eventual diseño de no inferioridad exige márgenes predefinidos que no se conocen por el título.\nMensaje: de confirmarse la no inferioridad de de-escalar los agentes modificadores óseos tras 2 años de tratamiento estable, podría cambiar la práctica habitual reduciendo la carga de infusiones/inyecciones y efectos adversos a largo plazo (como la osteonecrosis mandibular) sin aumentar el riesgo de fracturas u otros eventos óseos.\nNota: análisis sin acceso al abstract."
     },
-    "4de3c2414ca7": {
-      "resumen": "Vogue repasa la colección pre-otoño 2027 de la diseñadora estadounidense Rachel Comey."
-    },
-    "3bb3be67fc2c": {
-      "resumen": "La diseñadora Covadonga Rodríguez Quintana recomienda apostar por mocasines en Nochebuena en lugar de tacones, para combinar comodidad y elegancia."
-    },
-    "5583f5025a79": {
-      "resumen": "ELLE repasa los conjuntos de terciopelo de Zara pensados para las fiestas de fin de año 2026."
-    },
-    "9b62915ddd8a": {
-      "resumen": "Revista OHLALÁ! repasa seis tendencias de moda que ya luce Antonela Roccuzzo, esposa de Lionel Messi, y que marcarán 2027."
-    },
-    "8495af5f226f": {
-      "resumen": "Vogue México entrevista a la rapera dominicana J Noa, de 21 años, sobre su misión de visibilizar la realidad de los barrios populares de su país."
-    },
     "e648756123cb": {
       "resumen": "Página/12 recomienda planes de la agenda cultural LGBTIQ para este fin de semana en Buenos Aires."
     },
-    "eba9be18bbfc": {
-      "resumen": "La banda estadounidense de rock Soul Asylum anunció su regreso a Buenos Aires en 2027, con fecha y venta de entradas."
+    "378e3236c604": {
+      "resumen": "Nota de perspectiva clínica de OncLive sobre qué estudios pedir y si conviene rebiopsiar al paciente con cáncer de pulmón tratado con osimertinib (un inhibidor de la tirosina quinasa del receptor del factor de crecimiento epidérmico, EGFR) cuando la enfermedad progresa. Vale la pena mirarla para actualizar el algoritmo de manejo ante la progresión, aunque es una discusión de expertos y no presenta datos de un estudio nuevo.",
+      "destacado": false
     },
-    "464bb9a60eef": {
-      "resumen": "Universal Assistance propone seis destinos para una luna de miel con salida desde Argentina."
+    "6f654f63a3aa": {
+      "resumen": "Resultados a largo plazo del ensayo A041702, presentados en el congreso 2026 de la Sociedad Americana de Hematología (ASH), que muestran el beneficio sostenido de ibrutinib (un inhibidor de la tirosina quinasa de Bruton, BTK) en pacientes con leucemia linfática crónica (LLC). Importa porque el seguimiento prolongado ayuda a confirmar la durabilidad de la respuesta a esta terapia dirigida.",
+      "destacado": false,
+      "analisis": "Diseño: ensayo clínico (A041702, de grupo cooperativo) con reporte de resultados a largo plazo presentado en el congreso ASH 2026; sin el abstract completo no se puede precisar el tamaño muestral, el número de centros ni si hubo aleatorización y cegamiento.\nPoblación: pacientes con leucemia linfática crónica (LLC); el título no permite precisar si son pacientes de primera línea o recaídos/refractarios, ni su edad o estado de fragilidad.\nIntervención: ibrutinib (inhibidor de la tirosina quinasa de Bruton, BTK), en un esquema que el título no detalla (monoterapia o combinación); no queda claro el comparador activo.\nResultados: el título reporta \"beneficio\" a largo plazo, pero sin el abstract no hay cifras de supervivencia libre de progresión, supervivencia global ni intervalos de confianza para citar.\nLimitaciones: los reportes de congreso suelen ser datos preliminares con seguimiento variable entre pacientes, y sin texto completo no se puede evaluar la toxicidad acumulada ni las discontinuaciones por efectos adversos, frecuentes con ibrutinib a largo plazo.\nMensaje: refuerza el rol de ibrutinib como opción duradera en leucemia linfática crónica, aunque habrá que confirmar los números exactos en la publicación completa para dimensionar el beneficio real.\nNota: análisis sin acceso al abstract."
     },
-    "94e3afb22cdf": {
-      "resumen": "Un perfil sobre un vecino de Mar del Plata que fundó un teatro histórico de la ciudad y resultó ser el abuelo de un reconocido músico argentino."
+    "ae16c67505b0": {
+      "resumen": "Datos presentados en el congreso 2026 de la Sociedad Americana de Hematología (ASH) sobre un esquema sin quimioterapia que mejoró la supervivencia en pacientes con linfoma folicular recaído o refractario a tratamientos previos. Importa porque evitar la quimioterapia reduce la toxicidad en una enfermedad que suele requerir varias líneas de tratamiento a lo largo de los años.",
+      "destacado": false,
+      "analisis": "Diseño: estudio clínico presentado en el congreso ASH 2026; por el título no se puede determinar si es un ensayo aleatorizado, el número de centros ni el tamaño de la muestra sin acceso al abstract completo.\nPoblación: pacientes con linfoma folicular recaído o refractario a líneas previas de tratamiento.\nIntervención: un esquema de tratamiento \"libre de quimioterapia\" (posiblemente con anticuerpos monoclonales o inmunoterapia), frente a un comparador no especificado en el título, probablemente un esquema basado en quimioterapia.\nResultados: se reporta \"supervivencia mejorada\", pero sin el abstract no hay cifras de supervivencia libre de progresión, supervivencia global, razones de riesgo ni valores de p para citar con precisión.\nLimitaciones: los datos de congreso suelen ser preliminares, con seguimiento todavía corto para una enfermedad de curso indolente como el linfoma folicular, donde las diferencias de supervivencia global tardan años en manifestarse.\nMensaje: de confirmarse, un esquema sin quimioterapia con mejor supervivencia en linfoma folicular recaído/refractario podría desplazar a los esquemas quimioterápicos en esta población, reduciendo la toxicidad acumulada.\nNota: análisis sin acceso al abstract."
+    },
+    "7ff3a9fb1e7f": {
+      "resumen": "Un estudio identificó una segunda cepa de BCG (bacilo de Calmette-Guérin, la inmunoterapia intravesical estándar) eficaz en cáncer de vejiga, en un contexto de escasez mundial de este fármaco. Importa porque ampliar las cepas disponibles podría aliviar el desabastecimiento que viene complicando el tratamiento de esta enfermedad.",
+      "destacado": false,
+      "analisis": "Diseño: estudio (por el título, probablemente una cohorte o serie comparativa de cepas) que evalúa la eficacia de una segunda cepa de BCG; sin el texto completo no se puede precisar si fue aleatorizado, el número de centros ni el tamaño de la muestra.\nPoblación: pacientes con cáncer de vejiga no músculo-invasivo tratados con inmunoterapia intravesical con BCG (bacilo de Calmette-Guérin).\nIntervención: una cepa alternativa de BCG, comparada implícitamente con la cepa estándar habitualmente usada en el contexto de desabastecimiento global.\nResultados: el título afirma que la cepa es \"efectiva\", pero sin el abstract no hay cifras de tasa de respuesta, recurrencia o progresión tumoral, ni intervalos de confianza para citar.\nLimitaciones: los estudios de cepas alternativas de BCG suelen tener menor número de pacientes y seguimiento más corto que los ensayos que establecieron la cepa de referencia, lo que limita la comparación directa de eficacia.\nMensaje: de confirmarse la eficacia de esta segunda cepa, podría ofrecer una alternativa concreta frente a la escasez global de BCG, sosteniendo el acceso a esta inmunoterapia estándar en cáncer de vejiga.\nNota: análisis sin acceso al abstract."
+    },
+    "4bd942d8693b": {
+      "resumen": "Datos actualizados muestran que docirbrutinib (un inhibidor en investigación de la tirosina quinasa de Bruton, BTK) genera respuestas en pacientes con linfoma de células del manto recaído o refractario a tratamientos previos. Importa porque esta población, que suele progresar tras los inhibidores de BTK ya aprobados, necesita nuevas opciones dirigidas.",
+      "destacado": false,
+      "analisis": "Diseño: estudio clínico (probablemente de fase temprana, al tratarse de un fármaco en investigación) con reporte de datos actualizados; sin el abstract completo no se puede precisar la fase exacta, el número de centros ni el tamaño de la muestra.\nPoblación: pacientes con linfoma de células del manto (MCL) recaído o refractario (R/R) a líneas previas de tratamiento, probablemente incluyendo progresión a otros inhibidores de BTK.\nIntervención: docirbrutinib, un inhibidor de la tirosina quinasa de Bruton (BTK), en monoterapia; al ser un estudio de un solo brazo no habría comparador activo.\nResultados: se reportan \"respuestas\", pero sin el abstract no hay tasa de respuesta global, tasa de respuesta completa ni duración de la respuesta para citar con precisión.\nLimitaciones: los estudios tempranos con un nuevo inhibidor de BTK suelen tener muestras pequeñas y seguimiento corto, y la eficacia en pacientes ya expuestos a otros inhibidores de BTK puede diferir de la eficacia en pacientes vírgenes de esta clase de fármacos.\nMensaje: de confirmarse las respuestas en estudios más grandes, docirbrutinib podría sumarse como opción para linfoma de células del manto recaído/refractario, en particular tras progresión a otros inhibidores de BTK.\nNota: análisis sin acceso al abstract."
+    },
+    "12bdf06a61a4": {
+      "resumen": "Un metaanálisis en red comparó darolutamida (un inhibidor del receptor de andrógenos, ARI) y otras combinaciones dobles de ARI en cáncer de próstata metastásico sensible a la castración (mHSPC). Importa porque, al no existir comparaciones directas entre todos estos esquemas, el metaanálisis en red ayuda a posicionar cada combinación en la práctica.",
+      "destacado": false,
+      "analisis": "Diseño: metaanálisis en red que compara de forma indirecta distintos esquemas dobles con inhibidores del receptor de andrógenos (ARI); por el título no se puede precisar cuántos ensayos ni cuántos pacientes totales incluyó.\nPoblación: pacientes con cáncer de próstata metastásico sensible a la castración (mHSPC).\nIntervención: darolutamida y otros inhibidores del receptor de andrógenos (ARI) en combinación doble (habitualmente con terapia de privación androgénica), comparados entre sí mediante comparación indirecta.\nResultados: sin acceso al abstract no hay razones de riesgo, intervalos de confianza ni jerarquización de los esquemas comparados para citar con precisión.\nLimitaciones: los metaanálisis en red dependen de la calidad y homogeneidad de los ensayos originales, y las comparaciones indirectas entre esquemas que nunca se enfrentaron cabeza a cabeza tienen menor certeza que un ensayo aleatorizado directo.\nMensaje: puede ayudar a elegir entre las distintas combinaciones dobles con ARI disponibles en mHSPC cuando no hay comparación directa, pero no reemplaza a un eventual ensayo head-to-head.\nNota: análisis sin acceso al abstract."
+    },
+    "5642115bed35": {
+      "resumen": "El Teatro Colón suma un nuevo centro de formación artística de alcance internacional, un hito en su historia."
+    },
+    "1931f95cf5d5": {
+      "resumen": "Vogue repasa la colección pre-otoño 2027 de Max Mara."
+    },
+    "88c3e932cf37": {
+      "resumen": "Vogue repasa la colección pre-otoño 2027 de la diseñadora libanesa Reem Acra."
+    },
+    "ff066dc858b0": {
+      "resumen": "Vogue repasa la colección pre-otoño 2027 de la marca danesa Ganni."
+    },
+    "0e431f490f5c": {
+      "resumen": "El Teatro Colón inaugura un Instituto Superior de Arte dentro de su propio edificio."
+    },
+    "8be402f74736": {
+      "resumen": "La banda estadounidense de rock Soul Asylum confirmó shows en Argentina."
+    },
+    "ffac6b9021d5": {
+      "resumen": "Vogue repasa la colección pre-otoño 2027 de la firma TWP."
+    },
+    "6823dca267d1": {
+      "resumen": "La ópera vive un resurgimiento en la escena cultural de Buenos Aires."
+    },
+    "227c0d060cd8": {
+      "resumen": "Buenos Aires quedó entre las diez mejores ciudades del mundo para comer, según un ranking que destaca sus platos emblemáticos."
+    },
+    "8b48a1942e7d": {
+      "resumen": "Una guía de jeans rectos para combinar con botines, la apuesta de moda de diciembre 2026."
+    },
+    "35640d92abc1": {
+      "resumen": "Un repaso de las tendencias en gafas de sol que marcarán el estilo en 2027."
+    },
+    "8cb5fb11a718": {
+      "resumen": "Telva presenta el jean de Zara con aire de firma francesa de lujo que se volvió el más buscado."
+    },
+    "3afbcba48def": {
+      "resumen": "Seis tendencias de manicura para pedir en el salón esta Navidad de 2026."
     }
   }
 }
