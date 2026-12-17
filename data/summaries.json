@@ -1,14 +1,6 @@
 {
-  "generated_at": "2026-12-16T22:10:19Z",
+  "generated_at": "2026-12-17T10:09:59Z",
   "summaries": {
-    "2025eccd34af": {
-      "resumen": "Análisis final del ensayo AURIGA, publicado en el Journal of Clinical Oncology (JCO), que evalúa agregar daratumumab (un anticuerpo monoclonal dirigido contra la proteína CD38) a la lenalidomida de mantenimiento después del trasplante autólogo de células madre en pacientes con mieloma múltiple de diagnóstico reciente. Importa porque define si conviene intensificar el mantenimiento post-trasplante con un segundo fármaco.",
-      "destacado": false,
-      "analisis": "Diseño: ensayo clínico aleatorizado (AURIGA), presentado como \"análisis final\"; sin acceso al abstract no se puede precisar el cegamiento, el número de centros ni el tamaño muestral exacto.\nPoblación: pacientes con mieloma múltiple de diagnóstico reciente (de novo) que ya recibieron trasplante autólogo de células madre hematopoyéticas.\nIntervención: daratumumab (anticuerpo monoclonal anti-CD38) sumado a lenalidomida de mantenimiento post-trasplante, frente a lenalidomida en monoterapia como mantenimiento (comparador implícito por el \"plus\" del título).\nResultados: no se dispone de cifras de supervivencia libre de progresión, tasas de enfermedad mínima residual negativa ni intervalos de confianza por falta de acceso al abstract.\nLimitaciones: sin el artículo completo no puede evaluarse el beneficio neto frente a la toxicidad y el costo de sumar un segundo fármaco al mantenimiento, ni el tiempo de seguimiento de este análisis final.\nMensaje: de confirmarse el beneficio, el mantenimiento combinado con daratumumab y lenalidomida podría consolidarse como una opción post-trasplante en mieloma múltiple, aunque todavía no reemplaza automáticamente al estándar de lenalidomida sola.\nNota: análisis sin acceso al abstract."
-    },
-    "3cb1062a4a98": {
-      "resumen": "La Guía MICHELIN repasa a los chefs que están redefiniendo la gastronomía porteña."
-    },
     "868eeaae20b5": {
       "resumen": "Tres propuestas de planes para hacer en Buenos Aires entre el 18 y el 20 de diciembre, antes de Navidad."
     },
@@ -22,46 +14,12 @@
       "resumen": "Editorial del Journal of Clinical Oncology (JCO) que acompaña a nuevos estudios sobre la de-escalada (reducción o suspensión) de los agentes modificadores óseos -como bifosfonatos o denosumab- en el tratamiento de las metástasis óseas por cáncer de mama o por cáncer de próstata resistente a la castración. Interesa porque discute si se puede reducir esta terapia de soporte sin aumentar el riesgo de eventos óseos.",
       "destacado": false
     },
-    "e84171a73005": {
-      "resumen": "Artículo de revisión del Journal of Clinical Oncology (JCO) sobre las distintas estrategias para de-escalar (reducir la frecuencia o suspender) la terapia dirigida al hueso -bifosfonatos o denosumab- en pacientes con metástasis óseas, buscando disminuir la morbilidad esquelética sin perder eficacia. Interesa porque resume la evidencia disponible para guiar una decisión frecuente en la práctica oncológica.",
-      "destacado": false
-    },
-    "e7f7d57ac406": {
-      "resumen": "Ensayo aleatorizado del programa REaCT (Rethinking Clinical Trials) que compara continuar versus de-escalar (espaciar o suspender) los agentes modificadores óseos -bifosfonatos o denosumab- después de más de 2 años de uso, en pacientes con metástasis óseas por cáncer de mama o por cáncer de próstata resistente a la castración. Importa porque es uno de los primeros ensayos aleatorizados que pone a prueba esta práctica, cada vez más habitual, de reducir la terapia de soporte ósea a largo plazo.",
-      "destacado": true,
-      "analisis": "Diseño: ensayo clínico aleatorizado, parte del programa REaCT (Rethinking Clinical Trials); por el título no se puede determinar si fue abierto o ciego, ni el número de centros o el tamaño de la muestra sin acceso al texto completo.\nPoblación: pacientes con metástasis óseas por cáncer de mama o por cáncer de próstata resistente a la castración que llevaban más de 2 años recibiendo un agente modificador óseo (bifosfonatos como ácido zoledrónico, o el anticuerpo denosumab).\nIntervención: continuar el agente modificador óseo (BMA) en su esquema habitual frente a de-escalarlo (espaciar la dosis o suspenderlo) después de más de 2 años de tratamiento.\nResultados: sin acceso al abstract no hay cifras de eventos esqueléticos, tiempo al primer evento óseo ni intervalos de confianza para reportar con precisión.\nLimitaciones: los ensayos de de-escalada suelen necesitar seguimiento prolongado para detectar diferencias en eventos óseos poco frecuentes, y un eventual diseño de no inferioridad exige márgenes predefinidos que no se conocen por el título.\nMensaje: de confirmarse la no inferioridad de de-escalar los agentes modificadores óseos tras 2 años de tratamiento estable, podría cambiar la práctica habitual reduciendo la carga de infusiones/inyecciones y efectos adversos a largo plazo (como la osteonecrosis mandibular) sin aumentar el riesgo de fracturas u otros eventos óseos.\nNota: análisis sin acceso al abstract."
-    },
     "e648756123cb": {
       "resumen": "Página/12 recomienda planes de la agenda cultural LGBTIQ para este fin de semana en Buenos Aires."
     },
     "378e3236c604": {
       "resumen": "Nota de perspectiva clínica de OncLive sobre qué estudios pedir y si conviene rebiopsiar al paciente con cáncer de pulmón tratado con osimertinib (un inhibidor de la tirosina quinasa del receptor del factor de crecimiento epidérmico, EGFR) cuando la enfermedad progresa. Vale la pena mirarla para actualizar el algoritmo de manejo ante la progresión, aunque es una discusión de expertos y no presenta datos de un estudio nuevo.",
       "destacado": false
-    },
-    "6f654f63a3aa": {
-      "resumen": "Resultados a largo plazo del ensayo A041702, presentados en el congreso 2026 de la Sociedad Americana de Hematología (ASH), que muestran el beneficio sostenido de ibrutinib (un inhibidor de la tirosina quinasa de Bruton, BTK) en pacientes con leucemia linfática crónica (LLC). Importa porque el seguimiento prolongado ayuda a confirmar la durabilidad de la respuesta a esta terapia dirigida.",
-      "destacado": false,
-      "analisis": "Diseño: ensayo clínico (A041702, de grupo cooperativo) con reporte de resultados a largo plazo presentado en el congreso ASH 2026; sin el abstract completo no se puede precisar el tamaño muestral, el número de centros ni si hubo aleatorización y cegamiento.\nPoblación: pacientes con leucemia linfática crónica (LLC); el título no permite precisar si son pacientes de primera línea o recaídos/refractarios, ni su edad o estado de fragilidad.\nIntervención: ibrutinib (inhibidor de la tirosina quinasa de Bruton, BTK), en un esquema que el título no detalla (monoterapia o combinación); no queda claro el comparador activo.\nResultados: el título reporta \"beneficio\" a largo plazo, pero sin el abstract no hay cifras de supervivencia libre de progresión, supervivencia global ni intervalos de confianza para citar.\nLimitaciones: los reportes de congreso suelen ser datos preliminares con seguimiento variable entre pacientes, y sin texto completo no se puede evaluar la toxicidad acumulada ni las discontinuaciones por efectos adversos, frecuentes con ibrutinib a largo plazo.\nMensaje: refuerza el rol de ibrutinib como opción duradera en leucemia linfática crónica, aunque habrá que confirmar los números exactos en la publicación completa para dimensionar el beneficio real.\nNota: análisis sin acceso al abstract."
-    },
-    "ae16c67505b0": {
-      "resumen": "Datos presentados en el congreso 2026 de la Sociedad Americana de Hematología (ASH) sobre un esquema sin quimioterapia que mejoró la supervivencia en pacientes con linfoma folicular recaído o refractario a tratamientos previos. Importa porque evitar la quimioterapia reduce la toxicidad en una enfermedad que suele requerir varias líneas de tratamiento a lo largo de los años.",
-      "destacado": false,
-      "analisis": "Diseño: estudio clínico presentado en el congreso ASH 2026; por el título no se puede determinar si es un ensayo aleatorizado, el número de centros ni el tamaño de la muestra sin acceso al abstract completo.\nPoblación: pacientes con linfoma folicular recaído o refractario a líneas previas de tratamiento.\nIntervención: un esquema de tratamiento \"libre de quimioterapia\" (posiblemente con anticuerpos monoclonales o inmunoterapia), frente a un comparador no especificado en el título, probablemente un esquema basado en quimioterapia.\nResultados: se reporta \"supervivencia mejorada\", pero sin el abstract no hay cifras de supervivencia libre de progresión, supervivencia global, razones de riesgo ni valores de p para citar con precisión.\nLimitaciones: los datos de congreso suelen ser preliminares, con seguimiento todavía corto para una enfermedad de curso indolente como el linfoma folicular, donde las diferencias de supervivencia global tardan años en manifestarse.\nMensaje: de confirmarse, un esquema sin quimioterapia con mejor supervivencia en linfoma folicular recaído/refractario podría desplazar a los esquemas quimioterápicos en esta población, reduciendo la toxicidad acumulada.\nNota: análisis sin acceso al abstract."
-    },
-    "7ff3a9fb1e7f": {
-      "resumen": "Un estudio identificó una segunda cepa de BCG (bacilo de Calmette-Guérin, la inmunoterapia intravesical estándar) eficaz en cáncer de vejiga, en un contexto de escasez mundial de este fármaco. Importa porque ampliar las cepas disponibles podría aliviar el desabastecimiento que viene complicando el tratamiento de esta enfermedad.",
-      "destacado": false,
-      "analisis": "Diseño: estudio (por el título, probablemente una cohorte o serie comparativa de cepas) que evalúa la eficacia de una segunda cepa de BCG; sin el texto completo no se puede precisar si fue aleatorizado, el número de centros ni el tamaño de la muestra.\nPoblación: pacientes con cáncer de vejiga no músculo-invasivo tratados con inmunoterapia intravesical con BCG (bacilo de Calmette-Guérin).\nIntervención: una cepa alternativa de BCG, comparada implícitamente con la cepa estándar habitualmente usada en el contexto de desabastecimiento global.\nResultados: el título afirma que la cepa es \"efectiva\", pero sin el abstract no hay cifras de tasa de respuesta, recurrencia o progresión tumoral, ni intervalos de confianza para citar.\nLimitaciones: los estudios de cepas alternativas de BCG suelen tener menor número de pacientes y seguimiento más corto que los ensayos que establecieron la cepa de referencia, lo que limita la comparación directa de eficacia.\nMensaje: de confirmarse la eficacia de esta segunda cepa, podría ofrecer una alternativa concreta frente a la escasez global de BCG, sosteniendo el acceso a esta inmunoterapia estándar en cáncer de vejiga.\nNota: análisis sin acceso al abstract."
-    },
-    "4bd942d8693b": {
-      "resumen": "Datos actualizados muestran que docirbrutinib (un inhibidor en investigación de la tirosina quinasa de Bruton, BTK) genera respuestas en pacientes con linfoma de células del manto recaído o refractario a tratamientos previos. Importa porque esta población, que suele progresar tras los inhibidores de BTK ya aprobados, necesita nuevas opciones dirigidas.",
-      "destacado": false,
-      "analisis": "Diseño: estudio clínico (probablemente de fase temprana, al tratarse de un fármaco en investigación) con reporte de datos actualizados; sin el abstract completo no se puede precisar la fase exacta, el número de centros ni el tamaño de la muestra.\nPoblación: pacientes con linfoma de células del manto (MCL) recaído o refractario (R/R) a líneas previas de tratamiento, probablemente incluyendo progresión a otros inhibidores de BTK.\nIntervención: docirbrutinib, un inhibidor de la tirosina quinasa de Bruton (BTK), en monoterapia; al ser un estudio de un solo brazo no habría comparador activo.\nResultados: se reportan \"respuestas\", pero sin el abstract no hay tasa de respuesta global, tasa de respuesta completa ni duración de la respuesta para citar con precisión.\nLimitaciones: los estudios tempranos con un nuevo inhibidor de BTK suelen tener muestras pequeñas y seguimiento corto, y la eficacia en pacientes ya expuestos a otros inhibidores de BTK puede diferir de la eficacia en pacientes vírgenes de esta clase de fármacos.\nMensaje: de confirmarse las respuestas en estudios más grandes, docirbrutinib podría sumarse como opción para linfoma de células del manto recaído/refractario, en particular tras progresión a otros inhibidores de BTK.\nNota: análisis sin acceso al abstract."
-    },
-    "12bdf06a61a4": {
-      "resumen": "Un metaanálisis en red comparó darolutamida (un inhibidor del receptor de andrógenos, ARI) y otras combinaciones dobles de ARI en cáncer de próstata metastásico sensible a la castración (mHSPC). Importa porque, al no existir comparaciones directas entre todos estos esquemas, el metaanálisis en red ayuda a posicionar cada combinación en la práctica.",
-      "destacado": false,
-      "analisis": "Diseño: metaanálisis en red que compara de forma indirecta distintos esquemas dobles con inhibidores del receptor de andrógenos (ARI); por el título no se puede precisar cuántos ensayos ni cuántos pacientes totales incluyó.\nPoblación: pacientes con cáncer de próstata metastásico sensible a la castración (mHSPC).\nIntervención: darolutamida y otros inhibidores del receptor de andrógenos (ARI) en combinación doble (habitualmente con terapia de privación androgénica), comparados entre sí mediante comparación indirecta.\nResultados: sin acceso al abstract no hay razones de riesgo, intervalos de confianza ni jerarquización de los esquemas comparados para citar con precisión.\nLimitaciones: los metaanálisis en red dependen de la calidad y homogeneidad de los ensayos originales, y las comparaciones indirectas entre esquemas que nunca se enfrentaron cabeza a cabeza tienen menor certeza que un ensayo aleatorizado directo.\nMensaje: puede ayudar a elegir entre las distintas combinaciones dobles con ARI disponibles en mHSPC cuando no hay comparación directa, pero no reemplaza a un eventual ensayo head-to-head.\nNota: análisis sin acceso al abstract."
     },
     "5642115bed35": {
       "resumen": "El Teatro Colón suma un nuevo centro de formación artística de alcance internacional, un hito en su historia."
@@ -84,23 +42,66 @@
     "ffac6b9021d5": {
       "resumen": "Vogue repasa la colección pre-otoño 2027 de la firma TWP."
     },
-    "6823dca267d1": {
-      "resumen": "La ópera vive un resurgimiento en la escena cultural de Buenos Aires."
-    },
     "227c0d060cd8": {
       "resumen": "Buenos Aires quedó entre las diez mejores ciudades del mundo para comer, según un ranking que destaca sus platos emblemáticos."
     },
-    "8b48a1942e7d": {
-      "resumen": "Una guía de jeans rectos para combinar con botines, la apuesta de moda de diciembre 2026."
+    "c569ed88f053": {
+      "resumen": "Nota editorial del Journal of Clinical Oncology (JCO) que celebra un hito o aniversario de la revista, repasando su historia y su rol en el campo de la oncología clínica. Es una pieza institucional y conmemorativa, sin datos clínicos nuevos, pero sirve para dimensionar la trayectoria de una de las revistas de referencia de la especialidad.",
+      "destacado": false
     },
-    "35640d92abc1": {
-      "resumen": "Un repaso de las tendencias en gafas de sol que marcarán el estilo en 2027."
+    "e30ff1b75f56": {
+      "resumen": "Aviso de retractación del Journal of Clinical Oncology (JCO) sobre un estudio que había vinculado la proteína PIN1 y la biosíntesis de colesterol con la evolución clínica del carcinoma urotelial (tumor originado en el revestimiento de la vejiga y las vías urinarias). Vale la pena registrarlo porque anula las conclusiones de ese trabajo: conviene revisar cualquier cita previa que se apoyara en él.",
+      "destacado": false
     },
-    "8cb5fb11a718": {
-      "resumen": "Telva presenta el jean de Zara con aire de firma francesa de lujo que se volvió el más buscado."
+    "c1af02a2b171": {
+      "resumen": "Cobertura de OncLive con las reflexiones de especialistas en cáncer de mama sobre las novedades presentadas en el simposio SABCS (San Antonio Breast Cancer Symposium) 2026. Es un repaso editorial de varios temas en danza del congreso, útil para tener el panorama general sin tratarse de un estudio puntual.",
+      "destacado": false
     },
-    "3afbcba48def": {
-      "resumen": "Seis tendencias de manicura para pedir en el salón esta Navidad de 2026."
+    "4d6a70cb5cb5": {
+      "resumen": "OncLive reporta que pumitamig combinado con quimioterapia logró respuestas tumorales en pacientes con cáncer de mama triple negativo (TNBC, sin receptores de estrógeno, de progesterona ni de HER2) localmente avanzado o metastásico. Interesa como dato temprano de eficacia de un fármaco en desarrollo para una población con pocas opciones terapéuticas.",
+      "destacado": true,
+      "analisis": "Diseño: según el título se trataría de un estudio clínico en etapa temprana (probablemente fase I/II); no hay datos disponibles sobre aleatorización, ciego, número de centros ni de pacientes.\nPoblación: pacientes con cáncer de mama triple negativo (TNBC) localmente avanzado o metastásico.\nIntervención: pumitamig asociado a quimioterapia; no se menciona comparador.\nResultados: se reportan \"respuestas\" tumorales (probablemente tasa de respuesta objetiva), sin cifras ni intervalos de confianza disponibles en el título.\nLimitaciones: sin el abstract no puede evaluarse el tamaño muestral, la durabilidad de las respuestas ni la toxicidad; es previsible que sean datos preliminares de un estudio en curso.\nMensaje: señal de eficacia alentadora pero preliminar para un fármaco en desarrollo en TNBC; aún no cambia la práctica clínica hasta contar con datos maduros y comparativos.\nNota: análisis sin acceso al abstract."
+    },
+    "a1f5b3ca8eb1": {
+      "resumen": "Cobertura de The ASCO Post del 24° congreso anual de la Society of Urologic Oncology (SUO), la sociedad dedicada a los tumores urológicos (próstata, vejiga, riñón, testículo). Da una foto rápida de las novedades discutidas en uno de los encuentros de referencia de la subespecialidad, sin profundizar en un estudio puntual.",
+      "destacado": false
+    },
+    "fc162f175298": {
+      "resumen": "Artículo de revisión de The ASCO Post sobre las neoplasias mieloproliferativas (MPN), un grupo de enfermedades de la médula ósea -como la policitemia vera, la trombocitemia esencial y la mielofibrosis- con riesgo de progresión a leucemia. Sirve como actualización general del manejo de estas entidades, sin presentar un estudio específico.",
+      "destacado": false
+    },
+    "3717d4889c1d": {
+      "resumen": "The ASCO Post analiza si rafutrombopag, un agonista del receptor de trombopoyetina (la hormona que estimula la producción de plaquetas), puede mejorar la trombocitopenia inducida por quimioterapia (caída de plaquetas por el tratamiento) en pacientes con tumores sólidos. Interesa porque esta complicación suele obligar a retrasar o reducir dosis de quimioterapia.",
+      "destacado": false,
+      "analisis": "Diseño: no puede determinarse con precisión a partir del título; probablemente se trate de un ensayo clínico que evalúa un agonista del receptor de trombopoyetina, sin datos de aleatorización, ciego, centros ni número de pacientes.\nPoblación: pacientes con tumores sólidos que desarrollan trombocitopenia inducida por quimioterapia.\nIntervención: rafutrombopag (agonista oral del receptor de trombopoyetina) frente a un comparador no especificado en el título, probablemente placebo o manejo estándar.\nResultados: no hay cifras disponibles; el formato de pregunta del título sugiere que el artículo discute si el fármaco logra elevar o sostener el recuento plaquetario.\nLimitaciones: sin abstract no puede juzgarse el tamaño muestral, el criterio de valoración principal ni la solidez estadística de los resultados.\nMensaje: de confirmarse el beneficio, podría sumar una herramienta para evitar retrasos o reducciones de dosis de quimioterapia por trombocitopenia; por ahora es una lectura preliminar.\nNota: análisis sin acceso al abstract."
+    },
+    "43b0d48c2b40": {
+      "resumen": "Aviso de retractación del Journal of Clinical Oncology (JCO) sobre un estudio que relacionaba mutaciones conductoras (driver mutations, las alteraciones genéticas que impulsan el crecimiento tumoral) con el microambiente inmune en pacientes con cáncer colorrectal. Importa para dar de baja las conclusiones de ese trabajo en la bibliografía propia.",
+      "destacado": false
+    },
+    "8e23bf3043d2": {
+      "resumen": "Un repaso de los cortes de pelo masculinos que se impondrán en 2027, pensados para verse prolijos y modernos sin demandar demasiado mantenimiento."
+    },
+    "34605dad3a94": {
+      "resumen": "Vogue España presenta la amistad entre Olivia Bay y Claudia Arenas, dos figuras unidas por la música, y repasa el estilo detrás de sus melenas."
+    },
+    "e35101de8e56": {
+      "resumen": "Harper's BAZAAR propone la chaqueta de fiesta como alternativa al vestido para la Nochevieja, una opción abrigada y con estilo para despedir el año."
+    },
+    "195ea8b3d80c": {
+      "resumen": "Cosmopolitan repasa el \"British Heritage\", la estética de inspiración campestre británica que se impone como tendencia favorita para el otoño-invierno 2026."
+    },
+    "8c6efe5af9f4": {
+      "resumen": "EL PAÍS cuenta cómo las alianzas y los anillos de pedida con terminaciones imperfectas o de aspecto inacabado se vuelven tendencia, alejándose de los diseños clásicos de joyería."
+    },
+    "8cbaf84fc930": {
+      "resumen": "Vogue México resume las principales novedades y lanzamientos del mundo de la moda previstos para diciembre de 2026."
+    },
+    "a3e4ed8e5512": {
+      "resumen": "El actor y director Pompeyo Audivert estrena su obra Trastorno en Buenos Aires; la nota detalla la fecha de estreno y cómo conseguir entradas."
+    },
+    "a3dcd607d519": {
+      "resumen": "La Nación relevó 12 restaurantes porteños que ofrecen menú ejecutivo, con el detalle de los platos incluidos y sus precios."
     }
   }
 }
