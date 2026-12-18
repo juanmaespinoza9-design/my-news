@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T22:10:01Z",
+  "generated_at": "2026-12-18T10:09:48Z",
   "summaries": {
     "c569ed88f053": {
       "resumen": "Nota editorial del Journal of Clinical Oncology (JCO) que celebra un hito o aniversario de la revista, repasando su historia y su rol en el campo de la oncología clínica. Es una pieza institucional y conmemorativa, sin datos clínicos nuevos, pero sirve para dimensionar la trayectoria de una de las revistas de referencia de la especialidad.",
@@ -9,93 +9,88 @@
       "resumen": "Aviso de retractación del Journal of Clinical Oncology (JCO) sobre un estudio que había vinculado la proteína PIN1 y la biosíntesis de colesterol con la evolución clínica del carcinoma urotelial (tumor originado en el revestimiento de la vejiga y las vías urinarias). Vale la pena registrarlo porque anula las conclusiones de ese trabajo: conviene revisar cualquier cita previa que se apoyara en él.",
       "destacado": false
     },
-    "851a1ad6ed63": {
-      "resumen": "Entrevista de The ASCO Post a Stephen J. Pettitt, PhD, sobre cómo abordar la resistencia a los inhibidores de PARP (poli-ADP-ribosa polimerasa, enzima clave en la reparación del ADN) en tumores con mutaciones en los genes BRCA. Interesa para entender los mecanismos de resistencia y las estrategias en desarrollo para superarla.",
+    "fa190f1db0b6": {
+      "resumen": "Entrevista en video de OncLive al doctor Raab sobre el potencial del anticuerpo ramantamig combinado con daratumumab y lenalidomida para desafiar al trasplante autólogo de médula ósea como tratamiento de primera línea del mieloma múltiple. Interesa como adelanto de una estrategia que podría correr al trasplante de su lugar protagónico en esta enfermedad.",
       "destacado": false
     },
-    "721b05fff2b5": {
-      "resumen": "Cobertura de The ASCO Post del congreso ASH (American Society of Hematology) 2026 sobre un estudio que encontró toxicidad financiera (el impacto económico del tratamiento sobre el paciente) en una proporción importante de pacientes con linfoma y mieloma múltiple tratados con inmunoterapia. Vale la pena mirarlo porque pone en agenda una complicación poco visibilizada de estos tratamientos de alto costo.",
+    "c1612bb7ca00": {
+      "resumen": "Entrevista en video de OncLive al doctor Pulsipher sobre el debate entre el trasplante de médula ósea (BMT) de donante no emparentado como primera línea frente a la terapia inmunosupresora (IST) en la anemia aplásica severa. Resume el estado de la discusión clínica sobre qué estrategia conviene priorizar al momento del diagnóstico.",
+      "destacado": false
+    },
+    "d2c9c50ee548": {
+      "resumen": "La revista Blood publicó una serie de artículos que unifican y actualizan las clasificaciones de los cánceres hematológicos (leucemias, linfomas y síndromes mielodisplásicos, entre otros). Es una actualización de referencia que puede modificar cómo se nombran y agrupan estas enfermedades en la práctica diaria.",
+      "destacado": false
+    },
+    "92e59043b4d4": {
+      "resumen": "Estudio presentado en el congreso ASH (American Society of Hematology) 2026 que vincula el uso de inmunoterapias novedosas con toxicidad financiera (la carga económica que el tratamiento impone al paciente) en personas con linfoma y mieloma múltiple. Pone en agenda una consecuencia poco visibilizada de estos tratamientos de alto costo.",
       "destacado": false,
-      "analisis": "Diseño: no se detalla en el título; parece un estudio observacional o una encuesta presentada en el congreso ASH (American Society of Hematology) 2026, sin datos de aleatorización, ciego, centros ni número de pacientes.\nPoblación: pacientes con linfoma y con mieloma múltiple tratados con inmunoterapias.\nIntervención: no aplica un tratamiento experimental; se evalúa el impacto económico (toxicidad financiera) asociado al uso de inmunoterapias.\nResultados: el título indica que una \"porción sustancial\" de pacientes presentó toxicidad financiera, sin cifras disponibles en el título.\nLimitaciones: sin el abstract no puede precisarse el tamaño muestral, la definición operativa de toxicidad financiera ni si el análisis fue transversal o longitudinal.\nMensaje: pone de relieve una carga económica relevante y probablemente subestimada del tratamiento con inmunoterapias en hemato-oncología, que podría justificar intervenciones de apoyo social y financiero en la práctica.\nNota: análisis sin acceso al abstract."
+      "analisis": "Diseño: No se detalla en el título; por el contexto (congreso ASH 2026) probablemente se trate de un estudio observacional o una encuesta transversal presentada como abstract, sin datos de aleatorización, ciego, número de centros ni de pacientes.\nPoblación: Pacientes con linfoma y con mieloma múltiple en tratamiento con inmunoterapias novedosas (por ejemplo, anticuerpos biespecíficos o células CAR-T).\nIntervención: No hay una intervención experimental; se evalúa el impacto económico asociado al uso de estas inmunoterapias sobre los pacientes.\nResultados: El título indica una asociación entre el uso de inmunoterapias y la toxicidad financiera, sin cifras disponibles a partir del título.\nLimitaciones: Sin el abstract no puede precisarse el tamaño muestral, cómo se midió la toxicidad financiera ni si se controló por otros factores socioeconómicos.\nMensaje: Refuerza la necesidad de incorporar la evaluación del impacto económico al seguimiento de pacientes que reciben inmunoterapias de alto costo, y de desarrollar estrategias de apoyo financiero en la práctica oncohematológica.\nNota: análisis sin acceso al abstract."
     },
-    "151b6e1b930d": {
-      "resumen": "Columna de The ASCO Post sobre la experiencia de pacientes oncológicos que, al terminar el tratamiento, no logran volver a su vida \"normal\" previa al diagnóstico. Aporta una mirada sobre sobrevida y calidad de vida más allá de los resultados clínicos, útil para la práctica diaria.",
-      "destacado": false
+    "87979d63c43a": {
+      "resumen": "Desarrollo del modelo NeoRisk para predecir el riesgo de recurrencia después del tratamiento en el melanoma en estadio III (enfermedad con compromiso ganglionar regional). Un modelo de este tipo podría ayudar a seleccionar mejor a los pacientes que más se benefician de la terapia adyuvante.",
+      "destacado": false,
+      "analisis": "Diseño: No se detalla en el título; por tratarse de un modelo predictivo probablemente derive de una cohorte retrospectiva o prospectiva usada para construir y validar el modelo NeoRisk, sin datos de aleatorización ni ciego.\nPoblación: Pacientes con melanoma en estadio III (con compromiso ganglionar regional) tratados, presumiblemente con terapia adyuvante.\nIntervención: No aplica un tratamiento experimental; se trata de un modelo predictivo de riesgo de recurrencia construido a partir de variables clínicas y/o moleculares.\nResultados: No hay cifras de desempeño del modelo (como el índice C o el área bajo la curva) disponibles a partir del título.\nLimitaciones: Sin el abstract no puede evaluarse el tamaño de la cohorte de desarrollo y validación, el riesgo de sobreajuste ni si el modelo fue validado externamente.\nMensaje: Si se valida de forma robusta, un modelo como NeoRisk podría mejorar la estratificación de riesgo y la toma de decisiones sobre terapia adyuvante en el melanoma en estadio III; por ahora es una herramienta en desarrollo que todavía no está lista para la práctica rutinaria.\nNota: análisis sin acceso al abstract."
     },
     "4b55087b88d2": {
       "resumen": "Discusión de casos de OncLive sobre cómo incorporar los inhibidores de PD-1 (receptor de muerte celular programada 1, una vía de frenado del sistema inmune que bloquean las inmunoterapias) al manejo del carcinoma nasofaríngeo. Sirve como guía práctica de especialistas para decisiones de tratamiento en esta neoplasia poco frecuente.",
       "destacado": false
     },
-    "f6b117f0c84b": {
-      "resumen": "Nota de OncLive sobre modelos de atención compartida entre centros de referencia y centros comunitarios para ampliar el acceso a las terapias CAR-T (células T con receptor de antígeno quimérico) en el linfoma difuso de células B grandes (DLBCL). Interesa por la brecha de acceso real que existe hoy a estos tratamientos de alta complejidad.",
+    "2884165077fd": {
+      "resumen": "Fe de erratas del Journal of Clinical Oncology (JCO) sobre el estudio OptimUM-01, que evaluó darovasertib más crizotinib como primera línea en el melanoma uveal metastásico (tumor originado en la capa pigmentada del ojo). Corrige datos de supervivencia global, eficacia o seguridad del trabajo original, por lo que conviene chequear la versión corregida antes de citarlo.",
       "destacado": false
     },
-    "6875d63f05cf": {
-      "resumen": "OncLive analiza el uso de criterios de valoración subrogados (surrogate end points, variables que predicen un desenlace clínico mayor) a partir de los datos del ensayo EMBARK en pacientes con recurrencia bioquímica de alto riesgo tras el tratamiento local del cáncer de próstata. Relevante porque podría acelerar la aprobación de nuevos fármacos en este escenario.",
+    "3421a1dd4bc9": {
+      "resumen": "Ensayo clínico fase III, aleatorizado, de no inferioridad (STEREO) que compara la radioterapia estereotáctica corporal (SBRT) con la ablación por radiofrecuencia (RFA) en el carcinoma hepatocelular pequeño (≤3 cm, el tumor primario más frecuente del hígado). Es un estudio clave porque podría consolidar a la SBRT como alternativa no invasiva frente a la RFA, el estándar actual en tumores pequeños.",
       "destacado": true,
-      "analisis": "Diseño: no se detalla en el título; se trataría de un análisis secundario o de criterios subrogados sobre los datos del ensayo clínico EMBARK (ensayo fase III, aleatorizado, que evaluó enzalutamida con o sin terapia de deprivación androgénica en recurrencia bioquímica de alto riesgo de cáncer de próstata).\nPoblación: pacientes con cáncer de próstata y recurrencia bioquímica de alto riesgo tras tratamiento local definitivo (cirugía o radioterapia).\nIntervención: se discuten criterios de valoración subrogados dentro del ensayo EMBARK; no hay detalle de brazos de tratamiento en el título.\nResultados: no hay cifras disponibles a partir del título.\nLimitaciones: sin el abstract no puede evaluarse qué variable subrogada se analizó, su correlación estadística con la supervivencia global ni la solidez metodológica de la validación.\nMensaje: si se valida un criterio subrogado robusto en este escenario, podría acortar los tiempos de los ensayos futuros en recurrencia bioquímica de alto riesgo; por ahora es una discusión metodológica que todavía no cambia la práctica.\nNota: análisis sin acceso al abstract."
+      "analisis": "Diseño: Ensayo clínico aleatorizado, fase III, de no inferioridad (STEREO); el título no especifica si fue multicéntrico, el número de centros ni si hubo cegamiento (poco habitual en comparaciones de técnicas de radioterapia vs. ablación).\nPoblación: Pacientes con carcinoma hepatocelular pequeño, de hasta 3 cm de diámetro, candidatos a tratamiento ablativo local.\nIntervención: Radioterapia estereotáctica corporal (SBRT) comparada con ablación por radiofrecuencia (RFA), el tratamiento percutáneo estándar para estos tumores pequeños.\nResultados: El título indica un diseño de no inferioridad, pero no se dispone de las cifras del criterio de valoración principal (por ejemplo, control local, supervivencia libre de progresión o supervivencia global, con sus intervalos de confianza y valor de p) a partir del título.\nLimitaciones: Sin el abstract no puede confirmarse el número de pacientes incluidos, el margen de no inferioridad preespecificado ni el tiempo de seguimiento.\nMensaje: Si confirma la no inferioridad, la SBRT se consolidaría como una alternativa no invasiva válida a la RFA en el carcinoma hepatocelular pequeño, ampliando las opciones para pacientes en quienes la ablación percutánea es técnicamente difícil o está contraindicada.\nNota: análisis sin acceso al abstract."
     },
-    "43b0d48c2b40": {
-      "resumen": "Aviso de retractación del Journal of Clinical Oncology (JCO) sobre un estudio que relacionaba mutaciones conductoras (driver mutations, las alteraciones genéticas que impulsan el crecimiento tumoral) con el microambiente inmune en pacientes con cáncer colorrectal. Importa para dar de baja las conclusiones de ese trabajo en la bibliografía propia.",
-      "destacado": false
+    "dcb9e4677926": {
+      "resumen": "Canal26 cuenta cuál es la tendencia 2027 que reemplaza a los imanes de heladera por una estética de cocina más minimalista."
     },
-    "a4490ba77613": {
-      "resumen": "Editorial del Journal of Clinical Oncology (JCO) que acompaña a nuevos estudios sobre la de-escalada (reducción o suspensión) de los agentes modificadores óseos -como bifosfonatos o denosumab- en el tratamiento de las metástasis óseas por cáncer de mama o por cáncer de próstata resistente a la castración. Interesa porque discute si se puede reducir esta terapia de soporte sin aumentar el riesgo de eventos óseos.",
-      "destacado": false
+    "3f705c90fc90": {
+      "resumen": "Telva reúne las recomendaciones de regalos navideños de una editora de moda, pensadas para quienes siguen de cerca las tendencias."
     },
-    "d0507f714204": {
-      "resumen": "Vogue México analiza si el cortisol, la hormona del estrés, es realmente el responsable de buena parte de los malestares cotidianos."
+    "f44abba1a761": {
+      "resumen": "Reforma anuncia el desembarco de la marca Parfois en México, con una propuesta de moda versátil y de precios accesibles."
     },
-    "5d1569f88f69": {
-      "resumen": "Mujerhoy repasa el regreso de las minifaldas de colores, tendencia ochentosa que se impone este invierno, con consejos para llevarlas."
+    "1813c2ebf218": {
+      "resumen": "ELLE repasa cómo Zara renueva sus camperas plumíferas térmicas siguiendo las tres tendencias clave del invierno 2027."
     },
-    "f658e63d8cfe": {
-      "resumen": "Vogue México sugiere qué zapatos de tacón combinar con vestidos de fiesta elegantes para los festejos de fin de año."
+    "6f0d357761ee": {
+      "resumen": "Vogue México presenta la nueva instalación de arte y fantasía de la diseñadora Joana Vasconcelos en Wattens."
     },
-    "c2bb56282c3d": {
-      "resumen": "Harper's BAZAAR cuenta cómo la cantante Raye quedó conquistada por los vestidos a medida de un diseñador manchego."
+    "aef8298d2e96": {
+      "resumen": "Vogue México destaca cómo la actriz Anya Taylor-Joy adoptó los zapatos de tacón rojos para las fiestas de fin de año, un gesto que ya había marcado Amal Clooney."
     },
-    "faec9e92d24d": {
-      "resumen": "El maquillador Antonio Romero repasa las tendencias de maquillaje para esta Navidad y destaca el auge del color borgoña en los ojos."
+    "9bcaba64ccc5": {
+      "resumen": "El Día de La Plata repasa la cartelera teatral porteña del verano, con figuras de peso entre sus principales atractivos."
     },
-    "a8b1dfd3fb82": {
-      "resumen": "Semana repasa el look de la Reina Letizia en Guipúzcoa, que combinó dos tipos de denim, blazer gris y mocasines con flecos."
+    "edbc837ee23c": {
+      "resumen": "El Día de La Plata publica su agenda de espectáculos disponibles en Buenos Aires."
     },
-    "a3f7c4f1a673": {
-      "resumen": "Clarín Espectáculos advierte que la película \"Expreso de medianoche\" no envejeció tan bien como se la recuerda."
+    "693970b0835b": {
+      "resumen": "FM Alpina propone más de 50 planes para el fin de semana del 18 al 20 de diciembre en Buenos Aires, entre recitales, teatro, cine y muestras, con opciones gratuitas."
     },
-    "82d6ca5cd419": {
-      "resumen": "ImpulsoBaires repasa los actos por el Día de la Policía de la Provincia de Buenos Aires realizados en Magdalena."
+    "c1bce81d4e4d": {
+      "resumen": "Impacto Castex reúne recitales y otros planes para el fin de semana del 18 al 20 de diciembre en Buenos Aires."
     },
-    "344630d7144c": {
-      "resumen": "Revista GENTE reúne ocho planes recomendados por LINDA para disfrutar este fin de semana en Buenos Aires."
+    "d8e12af14308": {
+      "resumen": "La Nación recomienda cinco restaurantes porteños que renuevan la cocina italiana más allá de las pastas tradicionales."
     },
-    "0bd0a0c77fb4": {
-      "resumen": "Meteored Argentina propone seis planes navideños en Buenos Aires, con conciertos, villancicos y desfiles para disfrutar en familia."
+    "3743597f90f1": {
+      "resumen": "MinutoUno detalla la programación oficial de la Ciudad de Buenos Aires para el fin de semana previo a Navidad."
     },
-    "a1a04cbe80a0": {
-      "resumen": "La cantante Julia Zenko cuenta su agenda de shows y los nuevos proyectos de teatro que tiene en marcha."
+    "b078a90e7d9f": {
+      "resumen": "Diario CEMBA arma una agenda de ferias, conciertos, cine y actividades familiares para el fin de semana en Buenos Aires."
     },
-    "a3e4ed8e5512": {
-      "resumen": "El actor y director Pompeyo Audivert estrena su obra Trastorno en Buenos Aires; la nota detalla la fecha de estreno y cómo conseguir entradas."
+    "cecfd1cd493b": {
+      "resumen": "La Nación releva doce restaurantes porteños con menú ejecutivo para almorzar desde $17.500."
     },
-    "a3dcd607d519": {
-      "resumen": "La Nación relevó 12 restaurantes porteños que ofrecen menú ejecutivo, con el detalle de los platos incluidos y sus precios."
+    "3ddca7b39b46": {
+      "resumen": "El Enviador propone planes para hacer en Buenos Aires entre el 18 y el 20 de diciembre."
     },
-    "227c0d060cd8": {
-      "resumen": "Buenos Aires quedó entre las diez mejores ciudades del mundo para comer, según un ranking que destaca sus platos emblemáticos."
-    },
-    "e648756123cb": {
-      "resumen": "Página/12 recomienda planes de la agenda cultural LGBTIQ para este fin de semana en Buenos Aires."
-    },
-    "d41a12bcb4a1": {
-      "resumen": "Una guía con opciones para cenar el 24 de diciembre en Buenos Aires, entre buffets, bodegones y hoteles porteños."
-    },
-    "868eeaae20b5": {
-      "resumen": "Tres propuestas de planes para hacer en Buenos Aires entre el 18 y el 20 de diciembre, antes de Navidad."
-    },
-    "ff066dc858b0": {
-      "resumen": "Vogue repasa la colección pre-otoño 2027 de la marca danesa Ganni."
+    "c4ecdb6fbaca": {
+      "resumen": "El Enviador informa que los precios de restaurantes y hoteles subieron 1,7% en noviembre."
     }
   }
 }
