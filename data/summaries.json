@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T22:09:48Z",
+  "generated_at": "2026-12-19T10:09:17Z",
   "summaries": {
     "c569ed88f053": {
       "resumen": "Nota editorial del Journal of Clinical Oncology (JCO) que celebra un hito o aniversario de la revista, repasando su historia y su rol en el campo de la oncología clínica. Es una pieza institucional y conmemorativa, sin datos clínicos nuevos, pero sirve para dimensionar la trayectoria de una de las revistas de referencia de la especialidad.",
@@ -8,6 +8,15 @@
     "e30ff1b75f56": {
       "resumen": "Aviso de retractación del Journal of Clinical Oncology (JCO) sobre un estudio que había vinculado la proteína PIN1 y la biosíntesis de colesterol con la evolución clínica del carcinoma urotelial (tumor originado en el revestimiento de la vejiga y las vías urinarias). Vale la pena registrarlo porque anula las conclusiones de ese trabajo: conviene revisar cualquier cita previa que se apoyara en él.",
       "destacado": false
+    },
+    "4ae574cf3342": {
+      "resumen": "Iza-Bren (izalontamab brengitecán) es un anticuerpo biespecífico conjugado a quimioterapia (ADC, por sus siglas en inglés) dirigido a EGFR y HER3, en investigación para el cáncer de pulmón no células pequeñas (NSCLC) con mutación en EGFR. En esta entrevista de OncLive, un especialista repasa su mecanismo de acción y los datos del estudio PANKU-Lung01. Vale la pena seguirlo porque podría ampliar las opciones terapéuticas dirigidas en este subgrupo de NSCLC.",
+      "destacado": false
+    },
+    "ca3e93031268": {
+      "resumen": "INSPIRE-LM es un estudio en pacientes con cáncer de mama HER2 positivo (con sobreexpresión del receptor 2 del factor de crecimiento epidérmico humano) que desarrollaron metástasis leptomeníngea (diseminación tumoral a las membranas que recubren el cerebro y la médula espinal), una complicación de pronóstico históricamente muy grave. The ASCO Post reporta que la supervivencia global (OS) mediana alcanzó los 36.2 meses. Vale la pena mirarlo porque esa cifra es notablemente alta para un escenario asociado tradicionalmente a pocos meses de vida.",
+      "destacado": false,
+      "analisis": "Diseño: El título sugiere un estudio de cohorte o registro (posiblemente retrospectivo o un análisis prospectivo observacional) denominado INSPIRE-LM; no hay datos sobre aleatorización, cegamiento, número de centros ni tamaño de la muestra.\nPoblación: Pacientes con cáncer de mama HER2 positivo (sobreexpresión del receptor 2 del factor de crecimiento epidérmico humano) que desarrollaron metástasis leptomeníngea.\nIntervención: El título no especifica el tratamiento recibido; probablemente incluya terapias anti-HER2 modernas (por ejemplo trastuzumab deruxtecán u otros antiHER2) junto con manejo estándar de la afectación leptomeníngea.\nResultados: Supervivencia global (OS) mediana de 36.2 meses; no se dispone de razón de riesgo, intervalos de confianza ni valor de p a partir del título.\nLimitaciones: Sin el abstract no puede precisarse el tamaño muestral, el diseño exacto (retrospectivo o prospectivo) ni qué tratamientos específicos explican ese resultado.\nMensaje: Una supervivencia mediana de 36.2 meses en metástasis leptomeníngea HER2 positiva —tradicionalmente de pronóstico muy sombrío— sugiere que las terapias anti-HER2 modernas podrían estar cambiando sustancialmente la historia natural de esta complicación.\nNota: análisis sin acceso al abstract."
     },
     "c92dbc768d14": {
       "resumen": "Giredestrant es un degradador selectivo oral del receptor de estrógeno (SERD, por sus siglas en inglés) en investigación para el cáncer de mama con receptores hormonales positivos. The ASCO Post reporta que mejoró la supervivencia libre de enfermedad invasiva (iDFS, el tiempo sin recaída invasiva tras el tratamiento) en cáncer de mama temprano. Vale la pena seguirlo porque los SERD orales podrían sumarse o reemplazar a la terapia endocrina adyuvante estándar.",
@@ -19,21 +28,12 @@
       "destacado": false,
       "analisis": "Diseño: El título no permite determinar con certeza si se trata de un estudio original (por ejemplo, un análisis de cohorte o de registro) o de una revisión sobre el uso del perfil genómico; probablemente corresponda a un análisis descriptivo de una cohorte con secuenciación ampliada.\nPoblación: Pacientes con carcinoma seroso de alto grado, el subtipo histológico más frecuente y agresivo del cáncer de ovario.\nIntervención: No hay una intervención terapéutica; se evalúa el perfil genómico avanzado (mutaciones en genes como BRCA1/2 y otras alteraciones de la vía de recombinación homóloga) como herramienta diagnóstica y pronóstica.\nResultados: No hay cifras (frecuencia de alteraciones, impacto pronóstico) disponibles a partir del título.\nLimitaciones: Sin el abstract no puede precisarse el tamaño de la cohorte, la plataforma de secuenciación utilizada ni si el perfil se asoció con cambios reales en el tratamiento o en los desenlaces clínicos.\nMensaje: Reafirma el valor de incorporar un perfil genómico amplio en el carcinoma seroso de alto grado para identificar candidatas a terapias dirigidas, en particular inhibidores de PARP en tumores con déficit de recombinación homóloga.\nNota: análisis sin acceso al abstract."
     },
-    "be968da1f5fa": {
-      "resumen": "La leucemia mieloide aguda (LMA) con mutación en el gen FLT3 es un subtipo de peor pronóstico. Esta nota del congreso ASH (American Society of Hematology) 2026, publicada por The ASCO Post, reporta que gilteritinib, un inhibidor oral de FLT3, mejoró la supervivencia libre de eventos (EFS, el tiempo sin recaída, progresión o muerte) en estos pacientes. Es relevante porque podría reforzar el rol de gilteritinib en etapas más tempranas del tratamiento de esta leucemia.",
-      "destacado": false,
-      "analisis": "Diseño: Estudio presentado en el congreso ASH (American Society of Hematology) 2026, probablemente un ensayo clínico aleatorizado dado que reporta una mejora comparativa en la supervivencia libre de eventos; no se detallan en el título el cegamiento, el número de centros ni el tamaño de la muestra.\nPoblación: Pacientes con leucemia mieloide aguda (LMA) con mutación en el gen FLT3, un subtipo de peor pronóstico; no se especifica la línea de tratamiento (de novo, recaída/refractaria o mantenimiento).\nIntervención: Gilteritinib, un inhibidor oral de FLT3, probablemente comparado con quimioterapia estándar o placebo, o evaluado como mantenimiento.\nResultados: El título indica una mejora en la supervivencia libre de eventos (EFS), pero no hay cifras (razón de riesgo, intervalos de confianza, valor de p) disponibles a partir del título.\nLimitaciones: Sin el abstract no puede precisarse el tamaño muestral, el contexto exacto del tratamiento (primera línea, mantenimiento o recaída) ni la madurez del seguimiento.\nMensaje: Si se confirma, refuerza el uso de gilteritinib en el tratamiento de la LMA con mutación FLT3, ampliando potencialmente su indicación a etapas más tempranas o de mantenimiento.\nNota: análisis sin acceso al abstract."
-    },
     "2b90ca6b1a9b": {
       "resumen": "Repaso de OncLive sobre qué características de alto riesgo en el linfoma folicular (un linfoma no Hodgkin habitualmente de curso indolente) deberían motivar la derivación temprana a un centro que ofrezca terapia con células CAR-T (linfocitos T modificados genéticamente para atacar el tumor). Sirve como guía práctica para no demorar el acceso a esta terapia en los pacientes que más la necesitan.",
       "destacado": false
     },
     "e06f142d7905": {
       "resumen": "Artículo de OncLive que analiza cómo la durabilidad de la respuesta y el perfil de eventos adversos orientan la elección entre los inhibidores de tirosina quinasa (TKI, fármacos que bloquean enzimas clave para el crecimiento tumoral) de nueva generación en el cáncer de pulmón no células pequeñas (NSCLC) con reordenamiento de ROS1. Sirve de guía para decidir qué TKI priorizar en esta población.",
-      "destacado": false
-    },
-    "740d209b0e1a": {
-      "resumen": "Nota de OncLive sobre las barreras de acceso y los costos de los inhibidores de tirosina quinasa (TKI) orales en el cáncer de pulmón no células pequeñas (NSCLC) con mutación en HER2. Pone el foco en un problema práctico y creciente: la disponibilidad real de estos tratamientos para los pacientes, más allá de su eficacia clínica.",
       "destacado": false
     },
     "2884165077fd": {
@@ -57,29 +57,41 @@
     "f7fc69277bb2": {
       "resumen": "Vogue presenta la colección pre-otoño 2027 de la diseñadora irlandesa Maria McManus."
     },
-    "9efd656619e5": {
-      "resumen": "Vogue México cuenta, en primera persona, cómo una lectora logró su propósito de dejarse crecer el pelo largo nuevamente."
+    "3667858d6314": {
+      "resumen": "Vogue España presenta a Adéla, una de las modelos que promete pisar fuerte en 2027."
     },
-    "0b1a6ad9098d": {
-      "resumen": "Vogue México adelanta por qué 2027 se perfila como un año clave para la industria de la moda en México."
+    "af666dd0fa8c": {
+      "resumen": "Identidad Correntina anticipa que los pantalones barrel, de corte amplio y abombado, serán la tendencia que marcará 2027."
     },
-    "615ee3573ce7": {
-      "resumen": "Vogue México destaca la combinación de jeans oxford (wide leg) y botines de punta almendrada que llevó la actriz Anya Taylor-Joy este diciembre."
+    "dd8e6a44b620": {
+      "resumen": "Perfil repasa las tendencias de moda para 2027 que impone la generación Z, con los jeans de tiro bajo y las prendas cómodas a la cabeza."
     },
-    "3e6ee51ccce7": {
-      "resumen": "Caras repasa el vestido elegido por Agustina Casanova que anticipa las tendencias de moda para el verano 2027."
+    "61bb11128fb7": {
+      "resumen": "Vogue México propone cómo combinar el blazer de terciopelo con jeans, faldas y pantalones para las fiestas de fin de año."
     },
-    "bb6169bb4ec9": {
-      "resumen": "Radio Mitre señala que los imanes de heladera quedaron atrás y que la tendencia 2027 apuesta por cocinas con una estética más minimalista."
+    "c1445133f37c": {
+      "resumen": "TN señala que los pisos grises quedaron atrás y que la tendencia de decoración para 2027 busca recuperar la calidez en los hogares."
     },
-    "7c5846366e90": {
-      "resumen": "Yahoo repasa cómo la estética de la película Dune: Parte Tres, a través de los looks de Zendaya y Anya Taylor-Joy, inspira tendencias de moda futurista."
+    "124036fe586c": {
+      "resumen": "Vogue México critica que Dune 3 repite, a través del personaje de Paul Atreides, el cliché del hombre que abandona todo para 'cuidar', en un análisis que la publicación considera decepcionante."
+    },
+    "e14f240e4e9c": {
+      "resumen": "Cadena 3 Argentina cuenta cómo Jorge 'Corcho' Rodríguez homenajeó a su madre al donar un libro al Teatro Colón."
+    },
+    "cd96bb8f4c1a": {
+      "resumen": "SM Noticias informa que el Teatro Seminari - Cine Italia fue declarado patrimonio histórico y cultural de la provincia de Buenos Aires."
+    },
+    "ce6b66ffad08": {
+      "resumen": "Compacto Diario recomienda cinco restaurantes porteños que renuevan la cocina italiana más allá de las pastas tradicionales."
     },
     "9bcaba64ccc5": {
       "resumen": "El Día de La Plata repasa la cartelera teatral porteña del verano, con figuras de peso entre sus principales atractivos."
     },
-    "edbc837ee23c": {
-      "resumen": "El Día de La Plata publica su agenda de espectáculos disponibles en Buenos Aires."
+    "693970b0835b": {
+      "resumen": "FM Alpina reúne más de 50 planes para el fin de semana del 18 al 20 de diciembre en Buenos Aires, entre recitales, teatro, cine, streaming, muestras y propuestas gratuitas."
+    },
+    "1bbce4e20fcd": {
+      "resumen": "examedia.com.ar reúne más de 50 planes para el fin de semana del 18 al 20 de diciembre en Buenos Aires, entre recitales, teatro, cine y muestras, con opciones gratuitas."
     },
     "c1bce81d4e4d": {
       "resumen": "Impacto Castex reúne recitales y otros planes para el fin de semana del 18 al 20 de diciembre en Buenos Aires."
@@ -87,26 +99,14 @@
     "d8e12af14308": {
       "resumen": "La Nación recomienda cinco restaurantes porteños que renuevan la cocina italiana más allá de las pastas tradicionales."
     },
-    "3743597f90f1": {
-      "resumen": "MinutoUno detalla la programación oficial de la Ciudad de Buenos Aires para el fin de semana previo a Navidad."
-    },
     "cecfd1cd493b": {
       "resumen": "La Nación releva doce restaurantes porteños con menú ejecutivo para almorzar desde $17.500."
     },
     "59ae31c17edc": {
       "resumen": "Buenos Aires Secreta propone un recorrido cultural gratuito por la semana, desde el Museo Quinquela Martín hasta Colón Fábrica."
     },
-    "dfb40b784829": {
-      "resumen": "Zona Norte Hoy informa que el Teatro Seminari - Cine Italia fue declarado patrimonio histórico y cultural de la provincia de Buenos Aires."
-    },
-    "4cc1c4921e4d": {
-      "resumen": "Radio Buenos Aires AM 1350 anuncia el regreso de la cantante Lena Burke a Buenos Aires para presentar su repertorio."
-    },
-    "1bbce4e20fcd": {
-      "resumen": "examedia.com.ar reúne más de 50 planes para el fin de semana del 18 al 20 de diciembre en Buenos Aires, entre recitales, teatro, cine y muestras, con opciones gratuitas."
-    },
-    "f8ae2062a9e7": {
-      "resumen": "La Nación informa que comenzó la segunda barata online de la editorial Eudeba, con libros entre $5.000 y $12.000 para todo público."
+    "c720043ac72f": {
+      "resumen": "Infobae publica una columna de opinión que, a 25 años de la crisis de 2001, analiza la transformación política del país y la deuda social que persiste."
     }
   }
 }
