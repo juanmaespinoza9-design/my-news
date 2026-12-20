@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T22:09:19Z",
+  "generated_at": "2026-12-20T10:10:45Z",
   "summaries": {
     "c569ed88f053": {
       "resumen": "Nota editorial del Journal of Clinical Oncology (JCO) que celebra un hito o aniversario de la revista, repasando su historia y su rol en el campo de la oncología clínica. Es una pieza institucional y conmemorativa, sin datos clínicos nuevos, pero sirve para dimensionar la trayectoria de una de las revistas de referencia de la especialidad.",
@@ -11,7 +11,8 @@
     },
     "4ae574cf3342": {
       "resumen": "Iza-Bren (izalontamab brengitecán) es un anticuerpo biespecífico conjugado a quimioterapia (ADC, por sus siglas en inglés) dirigido a EGFR y HER3, en investigación para el cáncer de pulmón no células pequeñas (NSCLC) con mutación en EGFR. En esta entrevista de OncLive, un especialista repasa su mecanismo de acción y los datos del estudio PANKU-Lung01. Vale la pena seguirlo porque podría ampliar las opciones terapéuticas dirigidas en este subgrupo de NSCLC.",
-      "destacado": false
+      "destacado": false,
+      "analisis": "Diseño: Entrevista/comentario de OncLive a un especialista sobre el estudio PANKU-Lung01; el título no precisa si es un ensayo clínico fase I, II o III, ni su aleatorización, cegamiento, número de centros o de pacientes.\nPoblación: Pacientes con cáncer de pulmón no células pequeñas (NSCLC) con mutación en el receptor del factor de crecimiento epidérmico (EGFR).\nIntervención: Iza-Bren (izalontamab brengitecán), un anticuerpo biespecífico conjugado a quimioterapia (ADC) dirigido a EGFR y HER3; el título no menciona un comparador.\nResultados: No hay cifras de eficacia (respuesta objetiva, supervivencia libre de progresión) ni de seguridad disponibles a partir del título ni de la entrevista.\nLimitaciones: Al tratarse de una nota de opinión de un especialista y no del artículo original, no permite evaluar el diseño metodológico, el tamaño muestral ni el riesgo de sesgo del estudio PANKU-Lung01.\nMensaje: Si los datos de PANKU-Lung01 se confirman en la publicación completa, Iza-Bren podría sumar una opción terapéutica dirigida para un subgrupo de NSCLC con EGFR mutado que hoy tiene alternativas limitadas tras progresar a los tratamientos estándar.\nNota: análisis sin acceso al abstract."
     },
     "ca3e93031268": {
       "resumen": "INSPIRE-LM es un estudio en pacientes con cáncer de mama HER2 positivo (con sobreexpresión del receptor 2 del factor de crecimiento epidérmico humano) que desarrollaron metástasis leptomeníngea (diseminación tumoral a las membranas que recubren el cerebro y la médula espinal), una complicación de pronóstico históricamente muy grave. The ASCO Post reporta que la supervivencia global (OS) mediana alcanzó los 36.2 meses. Vale la pena mirarlo porque esa cifra es notablemente alta para un escenario asociado tradicionalmente a pocos meses de vida.",
@@ -58,9 +59,6 @@
     "ce6b66ffad08": {
       "resumen": "Compacto Diario recomienda cinco restaurantes porteños que renuevan la cocina italiana más allá de las pastas tradicionales."
     },
-    "cecfd1cd493b": {
-      "resumen": "La Nación releva doce restaurantes porteños con menú ejecutivo para almorzar desde $17.500."
-    },
     "59ae31c17edc": {
       "resumen": "Buenos Aires Secreta propone un recorrido cultural gratuito por la semana, desde el Museo Quinquela Martín hasta Colón Fábrica."
     },
@@ -70,25 +68,8 @@
     },
     "740d209b0e1a": {
       "resumen": "OncLive analiza las barreras de acceso y los costos de los inhibidores de tirosina quinasa (TKI, fármacos orales que bloquean enzimas clave para el crecimiento tumoral) en el cáncer de pulmón no células pequeñas (NSCLC) con mutación en HER2 (receptor 2 del factor de crecimiento epidérmico humano). Vale la pena mirarlo porque el acceso económico a estas terapias orales suele ser tan determinante como su eficacia clínica.",
-      "destacado": false
-    },
-    "f5b99e5c6720": {
-      "resumen": "Vogue España repasa los vestidos lucidos en la alfombra roja de los Premios Forqué 2026."
-    },
-    "7f71b53b54ae": {
-      "resumen": "Vogue México repasa la historia de amor de Tini Stoessel y Rodrigo De Paul, desde sus comienzos hasta la boda."
-    },
-    "5716941618e3": {
-      "resumen": "Radio Mitre repasa qué dice la psicología sobre quienes siguen las tendencias de moda: una forma de expresarse y de leer a los demás a través de la ropa."
-    },
-    "dcb9e4677926": {
-      "resumen": "Canal26 señala que los imanes de heladera quedaron atrás y que la tendencia de decoración para 2027 apunta a cocinas más minimalistas."
-    },
-    "5a1f87d67bd0": {
-      "resumen": "Telva recomienda un abrigo de Bimba y Lola inspirado en el estilo de Cameron Diaz en 'The Holiday', como apuesta de tendencia para esta temporada."
-    },
-    "709f733d194b": {
-      "resumen": "Harper's Bazaar presenta el 'blush-ling', la nueva técnica de maquillaje que realza el rubor natural de las mejillas."
+      "destacado": false,
+      "analisis": "Diseño: Nota de OncLive sobre barreras de acceso; el título no permite determinar si se basa en un estudio original (por ejemplo, un análisis de datos de prescripciones o encuestas a pacientes) o es un artículo de opinión/análisis de políticas de salud.\nPoblación: Pacientes con cáncer de pulmón no células pequeñas (NSCLC) con mutación en HER2 (receptor 2 del factor de crecimiento epidérmico humano) en tratamiento con inhibidores de tirosina quinasa (TKI) orales.\nIntervención: No describe un tratamiento específico comparado contra otro; analiza el acceso y los costos de los TKI orales disponibles para este subgrupo.\nResultados: No hay cifras (por ejemplo, proporción de pacientes con barreras de acceso, tiempo hasta el inicio del tratamiento o costo de bolsillo) disponibles a partir del título.\nLimitaciones: Sin el abstract no puede precisarse la fuente de datos, el tamaño de la muestra analizada ni el sistema de salud o cobertura al que se refiere, algo relevante porque las barreras de acceso varían mucho según el país.\nMensaje: Más allá de la eficacia demostrada de los TKI orales en NSCLC con HER2 mutado, el acceso económico y los trámites de cobertura pueden terminar siendo la barrera real para que el paciente reciba el tratamiento indicado.\nNota: análisis sin acceso al abstract."
     },
     "a837bf209f4a": {
       "resumen": "Ámbito recomienda restaurantes porteños ubicados fuera de los polos gastronómicos tradicionales."
@@ -96,11 +77,43 @@
     "7fd1f12ac427": {
       "resumen": "Revista Gente anticipa una fiesta gastronómica gratuita en Buenos Aires con 55 corderos a la parrilla como plan para el fin de semana."
     },
-    "a1a04cbe80a0": {
-      "resumen": "Julia Zenko repasó en Radio Buenos Aires su agenda de shows y los nuevos proyectos teatrales que tiene en carpeta."
-    },
     "abcdd3e829f4": {
       "resumen": "Radio Hache reúne más de 50 planes para el fin de semana del 18 al 20 de diciembre en Buenos Aires, entre recitales, teatro, cine y propuestas gratuitas."
+    },
+    "5f669c421879": {
+      "resumen": "Nota editorial de The Lancet Oncology sobre la fragilidad de la cadena de suministro de insumos oncológicos (drogas, equipamiento y reactivos) y su impacto en la continuidad de los tratamientos contra el cáncer. Plantea por qué fortalecer esa logística es clave para sostener la atención oncológica, sobre todo en sistemas de salud con recursos limitados.",
+      "destacado": false
+    },
+    "975cf3db4889": {
+      "resumen": "Crónica de The Lancet Oncology sobre un foro realizado en Abuja, Nigeria, que puso bajo la lupa el estado de la atención oncológica en África: acceso al diagnóstico, al tratamiento y a la investigación. Sirve para dimensionar las brechas globales en cáncer y los desafíos de los sistemas de salud con menos recursos.",
+      "destacado": false
+    },
+    "a6d8f6d8eb6c": {
+      "resumen": "Un estudiante de 21 años fue elegido por el diseñador vietnamita Do Manh Cuong gracias a una propuesta que se animó a ir a contramano de las tendencias."
+    },
+    "f6aba53bb68b": {
+      "resumen": "Vogue México resume el final de Dune 3: qué pasa con Paul Atreides y quién se queda con la guerra."
+    },
+    "2110a41f8ea8": {
+      "resumen": "Oriana Sabatini suma una campaña de moda y marca tendencia con un look de belleza natural."
+    },
+    "2e64b04e911e": {
+      "resumen": "Stefanía Roitman lució un vestido azul zafiro como invitada a la boda de Tini Stoessel y Rodrigo De Paul."
+    },
+    "eaa869faf1eb": {
+      "resumen": "Vogue España publica la lista completa de ganadores de los Premios Forqué 2026, los galardones del cine español."
+    },
+    "2e28a4e2e94f": {
+      "resumen": "Pinterest adelanta cuáles serán las tendencias de moda y estilo de vida que van a marcar el 2027."
+    },
+    "8faf68211e6c": {
+      "resumen": "Ámbito reúne los restaurantes porteños que abren el 25 de diciembre para quienes quieran festejar la Navidad afuera."
+    },
+    "cb5b82d7ea50": {
+      "resumen": "El actor Darío Grandinetti cuestiona el uso de hologramas en el teatro y defiende la presencia humana en escena."
+    },
+    "d8495bf780c0": {
+      "resumen": "El Gobierno porteño presenta 'Linda', un sitio oficial con propuestas para disfrutar la Ciudad de Buenos Aires."
     }
   }
 }
