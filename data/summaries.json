@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T10:10:45Z",
+  "generated_at": "2026-12-20T22:09:04Z",
   "summaries": {
     "c569ed88f053": {
       "resumen": "Nota editorial del Journal of Clinical Oncology (JCO) que celebra un hito o aniversario de la revista, repasando su historia y su rol en el campo de la oncología clínica. Es una pieza institucional y conmemorativa, sin datos clínicos nuevos, pero sirve para dimensionar la trayectoria de una de las revistas de referencia de la especialidad.",
@@ -38,6 +38,14 @@
       "destacado": true,
       "analisis": "Diseño: Ensayo clínico aleatorizado, fase III, de no inferioridad (STEREO); el título no especifica si fue multicéntrico, el número de centros ni si hubo cegamiento (poco habitual en comparaciones de técnicas de radioterapia vs. ablación).\nPoblación: Pacientes con carcinoma hepatocelular pequeño, de hasta 3 cm de diámetro, candidatos a tratamiento ablativo local.\nIntervención: Radioterapia estereotáctica corporal (SBRT) comparada con ablación por radiofrecuencia (RFA), el tratamiento percutáneo estándar para estos tumores pequeños.\nResultados: El título indica un diseño de no inferioridad, pero no se dispone de las cifras del criterio de valoración principal (por ejemplo, control local, supervivencia libre de progresión o supervivencia global, con sus intervalos de confianza y valor de p) a partir del título.\nLimitaciones: Sin el abstract no puede confirmarse el número de pacientes incluidos, el margen de no inferioridad preespecificado ni el tiempo de seguimiento.\nMensaje: Si confirma la no inferioridad, la SBRT se consolidaría como una alternativa no invasiva válida a la RFA en el carcinoma hepatocelular pequeño, ampliando las opciones para pacientes en quienes la ablación percutánea es técnicamente difícil o está contraindicada.\nNota: análisis sin acceso al abstract."
     },
+    "93e185419d50": {
+      "resumen": "Réplica en The New England Journal of Medicine (NEJM) dentro de un intercambio de correspondencia sobre blinatumomab (un anticuerpo biespecífico que redirige linfocitos T propios para atacar células de leucemia linfoblástica aguda, LLA) en población pediátrica. Los autores del estudio original responden a objeciones metodológicas o de interpretación planteadas por otros lectores. Vale la pena registrarlo para seguir el debate científico sobre el rol de esta terapia en chicos con LLA.",
+      "destacado": false
+    },
+    "b8b598c4643a": {
+      "resumen": "Carta a la redacción de The New England Journal of Medicine (NEJM) con comentarios o cuestionamientos metodológicos sobre un estudio previo de blinatumomab (anticuerpo biespecífico que dirige linfocitos T contra la leucemia linfoblástica aguda, LLA) en pacientes pediátricos. Es parte del intercambio de correspondencia posterior a la publicación del ensayo original; se complementa con la réplica de los autores publicada en el mismo número.",
+      "destacado": false
+    },
     "e44c8908e70c": {
       "resumen": "Vogue presenta la colección pre-otoño 2027 de la marca danesa By Malene Birger."
     },
@@ -47,17 +55,29 @@
     "3787c17a0a71": {
       "resumen": "Vogue muestra la colección resort 2027 del diseñador italiano Ermanno Scervino."
     },
-    "f7fc69277bb2": {
-      "resumen": "Vogue presenta la colección pre-otoño 2027 de la diseñadora irlandesa Maria McManus."
+    "02bb2c484f6a": {
+      "resumen": "El estampado camuflado vuelve a imponerse como tendencia en los looks de las celebridades."
+    },
+    "5f04bfe01645": {
+      "resumen": "Kate Middleton compartió su tarjeta navideña familiar, un gesto simbólico tras un 2026 marcado por grandes desafíos personales."
+    },
+    "b62c89ab66c9": {
+      "resumen": "Primera Hora propone cinco tendencias para darle estilo a los looks de esta Navidad."
+    },
+    "2e6e40c0079a": {
+      "resumen": "El Espectador anticipa qué se usará y cómo combinarlo en las fiestas de fin de año 2027."
+    },
+    "10bb4227c091": {
+      "resumen": "Vogue repasa los looks mejor vestidos de la semana en las alfombras rojas festivas."
+    },
+    "092ce4f030f8": {
+      "resumen": "El productor DJ Dahi, una de las mentes más brillantes de la música negra, lanza su álbum debut y lo define como un trabajo hecho con amor."
+    },
+    "7f29e3c754b5": {
+      "resumen": "MDZ Online adelanta tres tendencias que anticipan cómo será la moda dentro de dos años."
     },
     "e14f240e4e9c": {
       "resumen": "Cadena 3 Argentina cuenta cómo Jorge 'Corcho' Rodríguez homenajeó a su madre al donar un libro al Teatro Colón."
-    },
-    "cd96bb8f4c1a": {
-      "resumen": "SM Noticias informa que el Teatro Seminari - Cine Italia fue declarado patrimonio histórico y cultural de la provincia de Buenos Aires."
-    },
-    "ce6b66ffad08": {
-      "resumen": "Compacto Diario recomienda cinco restaurantes porteños que renuevan la cocina italiana más allá de las pastas tradicionales."
     },
     "59ae31c17edc": {
       "resumen": "Buenos Aires Secreta propone un recorrido cultural gratuito por la semana, desde el Museo Quinquela Martín hasta Colón Fábrica."
@@ -77,34 +97,14 @@
     "7fd1f12ac427": {
       "resumen": "Revista Gente anticipa una fiesta gastronómica gratuita en Buenos Aires con 55 corderos a la parrilla como plan para el fin de semana."
     },
-    "abcdd3e829f4": {
-      "resumen": "Radio Hache reúne más de 50 planes para el fin de semana del 18 al 20 de diciembre en Buenos Aires, entre recitales, teatro, cine y propuestas gratuitas."
+    "f89fc1a9b4f3": {
+      "resumen": "Revista Lagunas repasa los estrenos, fechas y teatros de la temporada de ópera 2027."
     },
-    "5f669c421879": {
-      "resumen": "Nota editorial de The Lancet Oncology sobre la fragilidad de la cadena de suministro de insumos oncológicos (drogas, equipamiento y reactivos) y su impacto en la continuidad de los tratamientos contra el cáncer. Plantea por qué fortalecer esa logística es clave para sostener la atención oncológica, sobre todo en sistemas de salud con recursos limitados.",
-      "destacado": false
+    "58e2159cb63c": {
+      "resumen": "iProfesional selecciona siete restaurantes porteños para celebrar la Navidad con menús desde 80.000 pesos."
     },
-    "975cf3db4889": {
-      "resumen": "Crónica de The Lancet Oncology sobre un foro realizado en Abuja, Nigeria, que puso bajo la lupa el estado de la atención oncológica en África: acceso al diagnóstico, al tratamiento y a la investigación. Sirve para dimensionar las brechas globales en cáncer y los desafíos de los sistemas de salud con menos recursos.",
-      "destacado": false
-    },
-    "a6d8f6d8eb6c": {
-      "resumen": "Un estudiante de 21 años fue elegido por el diseñador vietnamita Do Manh Cuong gracias a una propuesta que se animó a ir a contramano de las tendencias."
-    },
-    "f6aba53bb68b": {
-      "resumen": "Vogue México resume el final de Dune 3: qué pasa con Paul Atreides y quién se queda con la guerra."
-    },
-    "2110a41f8ea8": {
-      "resumen": "Oriana Sabatini suma una campaña de moda y marca tendencia con un look de belleza natural."
-    },
-    "2e64b04e911e": {
-      "resumen": "Stefanía Roitman lució un vestido azul zafiro como invitada a la boda de Tini Stoessel y Rodrigo De Paul."
-    },
-    "eaa869faf1eb": {
-      "resumen": "Vogue España publica la lista completa de ganadores de los Premios Forqué 2026, los galardones del cine español."
-    },
-    "2e28a4e2e94f": {
-      "resumen": "Pinterest adelanta cuáles serán las tendencias de moda y estilo de vida que van a marcar el 2027."
+    "513d84b45d1b": {
+      "resumen": "Una guía con planes y actividades para disfrutar el fin de semana en Buenos Aires."
     },
     "8faf68211e6c": {
       "resumen": "Ámbito reúne los restaurantes porteños que abren el 25 de diciembre para quienes quieran festejar la Navidad afuera."
