@@ -1,12 +1,6 @@
 {
-  "generated_at": "2026-12-23T10:09:36Z",
+  "generated_at": "2026-12-23T22:10:46Z",
   "summaries": {
-    "022e137b80e4": {
-      "resumen": "Tomás \"Toto\" Kirzner interpretará a Olaf en la versión teatral de Frozen, el musical, que se estrena en Buenos Aires."
-    },
-    "0daf234716d9": {
-      "resumen": "Vogue México adelanta la agenda de recitales de 2027 en el país: artistas, fechas y sedes confirmadas mes a mes."
-    },
     "227e02b6f264": {
       "resumen": "The ASCO Post entrevista a la hematóloga Jennifer A. Woyach sobre el uso de esquemas que incluyen ibrutinib (un inhibidor de la tirosina quinasa de Bruton, BTK) en pacientes mayores sin tratamiento previo de leucemia linfocítica crónica (LLC). Vale la pena mirarlo porque resume, de primera mano, cómo rinden estos esquemas en la población de mayor edad, la más frecuente en esta enfermedad.",
       "destacado": false,
@@ -15,9 +9,6 @@
     "2549547f2afe": {
       "resumen": "Ladevi repasa un ranking armado por turistas extranjeros sobre los restaurantes de Buenos Aires, que dejó a Puerto Madero en el último lugar."
     },
-    "2ce969dce892": {
-      "resumen": "Los brillos y las lentejuelas pierden terreno esta Navidad frente a nuevas tendencias que se imponen en la moda festiva."
-    },
     "2f16a94c5b51": {
       "resumen": "JUPITER-02 es un ensayo clínico de fase III que evaluó toripalimab (un inhibidor de PD-1, la proteína de muerte celular programada 1 que ayuda a reactivar la respuesta inmune contra el tumor) sumado a quimioterapia como primera línea en el carcinoma nasofaríngeo recurrente o metastásico. Esta publicación del Journal of Clinical Oncology (JCO) presenta el seguimiento a seis años de supervivencia y calidad de vida. Vale la pena mirarlo porque los datos de supervivencia a tan largo plazo son poco frecuentes en inmunoterapia para este tumor.",
       "destacado": true,
@@ -25,30 +16,8 @@
     },
     "316d04e57694": {
       "resumen": "El hematólogo Nirav Shah analiza el uso de terapia CAR-T (células T con receptor de antígeno quimérico) dirigida en tándem contra los antígenos CD20 y CD19 para el linfoma de células del manto recaído o refractario. Vale la pena mirarlo porque plantea una estrategia para ampliar la respuesta en pacientes que ya fallaron a otros tratamientos.",
-      "destacado": false
-    },
-    "3cd34bc51072": {
-      "resumen": "Prensa Libre Online arma una agenda de planes gratuitos en Buenos Aires para el 26 y 27 de diciembre: cine, ferias y visitas."
-    },
-    "4707f0cebc0d": {
-      "resumen": "Se dio a conocer el elenco completo de Frozen, el musical, con Tomás \"Toto\" Kirzner en el papel de Olaf."
-    },
-    "51f0d7c3ef9d": {
-      "resumen": "Heineken y Mercado Libre se unen para un unboxing sorpresa pensado como plan de festejo."
-    },
-    "5c6225c67731": {
-      "resumen": "El especialista en color Claudio Cosano señala el tono tendencia para 2027, ya lucido por la mamá de Rodrigo De Paul, Antonela Roccuzzo y Jimena Barón."
-    },
-    "5f520f9cb491": {
-      "resumen": "Un especialista explica cómo elige un inhibidor de FLT3 (una proteína que favorece el crecimiento tumoral cuando está mutada) para pacientes recién diagnosticados de leucemia mieloide aguda con la mutación FLT3-ITD. Interesa porque resume criterios prácticos para una decisión terapéutica frecuente en esta leucemia.",
-      "destacado": false
-    },
-    "62f323fb7fa6": {
-      "resumen": "El oncólogo Yucai Wang comenta el esquema combinado de pirtobrutinib (un inhibidor de BTK, la enzima tirosina quinasa de Bruton), venetoclax y rituximab como primera línea para el linfoma de células del manto sin tratamiento previo. Es relevante porque propone una alternativa sin quimioterapia convencional para esta variante de linfoma no Hodgkin.",
-      "destacado": false
-    },
-    "6ab8e1b44cdd": {
-      "resumen": "Guía de los colores y tendencias de la temporada otoño-invierno 2026 para lucir en las fiestas de fin de año."
+      "destacado": false,
+      "analisis": "Diseño: Entrevista en video de The ASCO Post al hematólogo Nirav N. Shah, probablemente comentando un estudio sobre terapia CAR-T en tándem; el título no precisa aleatorización, cegamiento, ni número de centros o pacientes.\nPoblación: Pacientes con linfoma de células del manto recaído o refractario a tratamientos previos.\nIntervención: Terapia con células T con receptor de antígeno quimérico (CAR-T) dirigida simultáneamente (en tándem) contra los antígenos CD20 y CD19; no se especifica comparador.\nResultados: No hay cifras disponibles a partir del título ni se pudo acceder a un abstract, por tratarse de una entrevista en video y no de una publicación indexada en PubMed.\nLimitaciones: Sin más detalle no puede precisarse el ensayo de origen, el tamaño de la población ni los resultados concretos de respuesta o toxicidad (por ejemplo, el síndrome de liberación de citoquinas).\nMensaje: Plantea una estrategia para ampliar la respuesta y reducir las recaídas por pérdida de antígeno en pacientes ya refractarios a terapias previas, incluido CAR-T simple.\nNota: análisis sin acceso al abstract."
     },
     "6bdaf4535b76": {
       "resumen": "Un artículo de opinión en el Journal of Clinical Oncology (JCO) discute si, tras una buena respuesta a la terapia neoadyuvante (el tratamiento sistémico previo a la cirugía), se puede directamente omitir la cirugía en cáncer de mama. Vale la pena seguirlo porque es uno de los debates más activos sobre desescalar tratamientos sin perder eficacia.",
@@ -61,17 +30,6 @@
       "resumen": "Estudio publicado en el Journal of Clinical Oncology (JCO) que evalúa cómo el ancho del margen quirúrgico se asocia con la necesidad de reoperación (re-excisión) en el carcinoma ductal in situ (una forma no invasiva de cáncer de mama). Importa porque puede ayudar a definir qué margen es suficiente para evitar cirugías repetidas.",
       "destacado": false,
       "analisis": "Diseño: Estudio retrospectivo; sin acceso al abstract no se puede precisar aleatorización, cegamiento ni número de centros o pacientes.\nPoblación: Pacientes con carcinoma ductal in situ (CDIS) tratadas con cirugía conservadora.\nIntervención: Evaluación del ancho del margen quirúrgico obtenido en la cirugía y su relación con la decisión de re-excisión.\nResultados: No disponibles sin el abstract.\nLimitaciones: Probable diseño retrospectivo y variabilidad entre centros en los criterios de margen considerado adecuado.\nMensaje: Podría aportar evidencia para ajustar el margen mínimo aceptable en CDIS y reducir reoperaciones innecesarias, a confirmar con el artículo completo.\nNota: análisis sin acceso al abstract."
-    },
-    "7ccc4b3567e3": {
-      "resumen": "OncLive interpreta el análisis final de supervivencia global (OS) del ensayo PAPILLON, que evaluó un esquema con amivantamab en cáncer de pulmón de células no pequeñas (NSCLC) con mutaciones en el exón 20 de EGFR (receptor del factor de crecimiento epidérmico). Vale la pena mirarlo porque la supervivencia global es el criterio de valoración más sólido y este es el análisis definitivo del estudio.",
-      "destacado": false,
-      "analisis": "Diseño: Ensayo clínico PAPILLON, en su análisis final de supervivencia global (OS), según el título; conocido como un estudio de fase III, aunque el título no precisa aleatorización, cegamiento, número de centros ni de pacientes.\nPoblación: Pacientes con cáncer de pulmón de células no pequeñas (NSCLC) con mutaciones de inserción en el exón 20 de EGFR (receptor del factor de crecimiento epidérmico) sin tratamiento previo.\nIntervención: Esquema con amivantamab (anticuerpo biespecífico contra EGFR y MET) sumado a quimioterapia, frente a quimioterapia sola, según el diseño conocido del estudio PAPILLON.\nResultados: El título indica que se trata del análisis final de supervivencia global (OS), pero no hay cifras (mediana de supervivencia, razón de riesgo, intervalos de confianza, valor de p) disponibles a partir del título, y no se pudo acceder al abstract completo.\nLimitaciones: Sin el artículo completo no puede precisarse la magnitud del beneficio en supervivencia global, el perfil de toxicidad acumulada ni el impacto de un eventual cruce de pacientes (crossover) entre brazos sobre la estimación final.\nMensaje: Un análisis final de supervivencia global positivo consolidaría a amivantamab más quimioterapia como estándar de primera línea en NSCLC con inserciones en el exón 20 de EGFR, un subgrupo con opciones históricamente limitadas.\nNota: análisis sin acceso al abstract."
-    },
-    "97adc2c5e6c6": {
-      "resumen": "Pampita contó cuál es su método para no excederse con las comidas y bebidas durante las fiestas de fin de año."
-    },
-    "c7a4a7f18764": {
-      "resumen": "Vogue México elige los cinco peinados para pelo rizado que se van a imponer este diciembre."
     },
     "cd42dbe364f4": {
       "resumen": "Página|12 propone una agenda de actividades con onda LGBTIQ para hacer este fin de semana en Buenos Aires."
@@ -86,15 +44,59 @@
       "resumen": "Relato narrativo publicado en el Journal of Clinical Oncology (JCO) sobre un caso en el que un paciente derivado por sospecha de cáncer terminó sin ese diagnóstico. Aporta una reflexión sobre la incertidumbre diagnóstica y el impacto psicológico de la sospecha oncológica.",
       "destacado": false
     },
-    "e178bf398e5d": {
-      "resumen": "Infobae cuenta cómo la Filarmónica de Buenos Aires festejó sus 80 años con una gala en el Teatro Colón que repasó la danza del siglo XX."
-    },
     "f0e23f9f668f": {
       "resumen": "Buenos Aires Secreta arma una lista de planes gratuitos para hacer el fin de semana después de Navidad."
     },
-    "f937fa21bdb2": {
-      "resumen": "OncLive informa que la FDA (agencia regulatoria de medicamentos de Estados Unidos) otorgó revisión prioritaria a la combinación intismeran/pembrolizumab para el melanoma. Pembrolizumab es un inhibidor de PD-1 ya conocido, e intismeran es una vacuna de ARN mensajero (ARNm) personalizada contra el tumor; la revisión prioritaria acelera el plazo de evaluación de la FDA y puede anticipar una eventual aprobación.",
+    "d1cd2fa21d37": {
+      "resumen": "OncLive repasa los resultados del estudio SAFFRON, un ensayo clínico de fase III que evalúa la combinación de savolitinib (un inhibidor del receptor MET) más osimertinib (un inhibidor de la tirosina quinasa del receptor del factor de crecimiento epidérmico, EGFR) en pacientes con cáncer de pulmón de células no pequeñas con mutación de EGFR que progresaron por amplificación de MET. Vale la pena mirarlo porque esa amplificación es una de las causas más frecuentes de resistencia a los inhibidores de EGFR de tercera generación.",
+      "destacado": false,
+      "analisis": "Diseño: Ensayo clínico de fase III (SAFFRON); el título no precisa aleatorización, cegamiento, número de centros ni de pacientes.\nPoblación: Pacientes con cáncer de pulmón de células no pequeñas (CPCNP) con mutación de EGFR y amplificación de MET, progresados a un inhibidor de EGFR previo (como osimertinib).\nIntervención: Savolitinib (inhibidor de MET) combinado con osimertinib (inhibidor de EGFR); no se especifica el comparador a partir del título.\nResultados: No se dispone de cifras de eficacia (supervivencia libre de progresión, razones de riesgo, intervalos de confianza) a partir del título; no se pudo acceder al abstract por una restricción de red en esta corrida.\nLimitaciones: Sin el artículo completo no puede confirmarse el comparador exacto, el tamaño muestral ni la magnitud del beneficio reportado.\nMensaje: Si se confirma el beneficio, esta combinación podría convertirse en una opción dirigida para la resistencia por amplificación de MET, evitando pasar directamente a quimioterapia.\nNota: análisis sin acceso al abstract."
+    },
+    "151ce186ec15": {
+      "resumen": "OncLive repasa, en formato de panel de expertos, cómo se usan en la práctica clínica las distintas técnicas para detectar alteraciones del gen MET: inmunohistoquímica (IHC), hibridación fluorescente in situ (FISH) y secuenciación de próxima generación (NGS). Vale la pena mirarlo porque elegir bien el método de testeo es clave para identificar candidatos a terapias dirigidas contra MET.",
       "destacado": false
+    },
+    "17f92fd5fdd3": {
+      "resumen": "OncLive aborda, en un panel de expertos, la tendencia a usar los inhibidores de RAS (una familia de proteínas clave en la señalización que impulsa el crecimiento tumoral) en etapas más tempranas del tratamiento oncológico, en lugar de reservarlos para líneas avanzadas. Vale la pena seguirlo porque podría cambiar el momento en que estos fármacos se incorporan al esquema terapéutico.",
+      "destacado": false
+    },
+    "36ffe5da35d0": {
+      "resumen": "The ASCO Post entrevista a la hematóloga Jennifer A. Woyach sobre los resultados del estudio Alliance A041702, un ensayo clínico cooperativo en pacientes mayores con leucemia linfocítica crónica (LLC) sin tratamiento previo. Vale la pena mirarlo porque compara esquemas de primera línea, incluidos los que incorporan inhibidores de la tirosina quinasa de Bruton (BTK), en la población de mayor edad.",
+      "destacado": false,
+      "analisis": "Diseño: Ensayo clínico cooperativo (Alliance A041702), según el título con comparación de brazos; no se precisa aleatorización, cegamiento, número de centros ni de pacientes.\nPoblación: Pacientes de edad avanzada sin tratamiento previo de leucemia linfocítica crónica (LLC).\nIntervención: Esquemas de primera línea que, en estudios de este tipo del grupo cooperativo Alliance, suelen incluir inhibidores de la tirosina quinasa de Bruton (BTK) solos o combinados frente a quimioinmunoterapia; el título no detalla los brazos exactos.\nResultados: No hay cifras disponibles a partir del título ni se pudo acceder al abstract por una restricción de red en esta corrida.\nLimitaciones: Sin el artículo no puede confirmarse el diseño exacto de los brazos, el tamaño muestral ni los resultados de eficacia o toxicidad.\nMensaje: Aporta evidencia específica para la población de edad avanzada con LLC, donde la tolerancia al tratamiento condiciona fuertemente la elección terapéutica.\nNota: análisis sin acceso al abstract."
+    },
+    "c5bc78fdeae8": {
+      "resumen": "La marca Masu presentó su colección de moda masculina para el otoño boreal 2027."
+    },
+    "c5d9ee5ec6f7": {
+      "resumen": "Lali y Miranda! contaron a Vogue qué inspiró el vestuario de su gira BOM."
+    },
+    "de68a2774736": {
+      "resumen": "La agencia Fora Travel adelantó cuáles serán los destinos de lujo más buscados en 2027."
+    },
+    "22fe1ce49a93": {
+      "resumen": "Una guía de planes para recorrer Isla Mujeres, Holbox y Bacalar sin apuro."
+    },
+    "93e1be86de6d": {
+      "resumen": "Una selección de regalos navideños pensados para quienes siguen las tendencias de moda."
+    },
+    "4a9a8f7f7b4c": {
+      "resumen": "Dior, Loewe y Fendi coinciden: el verde musgo será uno de los colores fuertes de 2027."
+    },
+    "5286ff8d3ab0": {
+      "resumen": "El diseñador Juan Avellaneda recomendó combinaciones de color poco habituales para los looks navideños."
+    },
+    "3c6b86f641e1": {
+      "resumen": "Un repaso por las películas imprescindibles de Clint Eastwood."
+    },
+    "7897cd9b5954": {
+      "resumen": "Un adelanto de las obras de teatro que se podrán ver este verano en Mar del Plata, Carlos Paz y Buenos Aires."
+    },
+    "a1a04cbe80a0": {
+      "resumen": "Julia Zenko repasó sus próximos shows y los proyectos teatrales que tiene en carpeta."
+    },
+    "663fb79881e8": {
+      "resumen": "Martín Bossi confirmó que vuelve al Teatro Astral, con un video navideño junto a Papá Noel."
     }
   }
 }
