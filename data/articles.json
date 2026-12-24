@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T09:00:22.392511+00:00",
+ "generated_at": "2026-12-24T17:21:10.456564+00:00",
  "sections": [
   {
    "id": "oncologia",
@@ -10,14 +10,14 @@
      "title": "MET Testing by IHC, FISH, and NGS in Practice",
      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5kWmR5UGN2MzdiRjljdWFoS1cxdUlPRU5IYzJUWGo2YkpmLTF3MHM1d2tmU2x5R3lFSWU3cXBCcEVMYXE0dDNfa19pd2VFbVdtY3JCNEpGWGJ5ZEhPdFhCeFVlSDRYallrYWc3SXpGbGFudGVzLTFoa1E1a28?oc=5",
      "source": "OncLive",
-     "published": "2026-12-24T08:26:15+00:00",
+     "published": "2026-12-24T08:36:51+00:00",
      "id": "151ce186ec15"
     },
     {
      "title": "Dr Callahan on HER2-CR Data and the Clinical Role of ctDNA Testing in HER2+ Metastatic Breast Cancer",
      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQbGVHZ3ZRdko2WDJaOTY5dmRNS0tmaGJzcVZuVEdJMmY5amFtcFhKRXVhc1R0Vk1NeENMUm50ZHdlUHRlNGF3Y05EWlRBclpSNjFSZGFlWnVMVVFHb2JMU0hZdUpHTEp4Z3ZsTEZDdTdIZTBRTkRMU2VLQlhxdWdUZlNPanVqUnA1M0l1TzRuNHd3LXAwTkF4S0F1QkNKQloyV3pnclA3ZTRNUERpTEEtTjZoU3B6dWJnempjTW9tV3ZUM091a2Vz?oc=5",
      "source": "OncLive",
-     "published": "2026-12-24T05:03:45+00:00",
+     "published": "2026-12-24T05:06:48+00:00",
      "id": "db54611f9b24"
     },
     {
@@ -26,13 +26,6 @@
      "source": "OncLive",
      "published": "2026-12-23T20:26:15+00:00",
      "id": "f087515113d4"
-    },
-    {
-     "title": "Jennifer A. Woyach, MD, on Ibrutinib-Containing Regimens in Previously Untreated Older Patients With CLL",
-     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOeWJUREs3N3A5TjNWNkQ0UlJkZldpWk5PNEZPcnZvVWMzdktSVjlxYnJrcWZrS2I3UUVyd2pKU1kzQlhmQXNqaVlzR0J0T25pWGpNcHlQcWNoNHQ1T21oX1Y4MGdSQW1FZ2lGSU0ta2E1N0s0bDNHVjhhTUx2LUJlZ0hLc2Iwd3psRHZQcjBLcHlLS0kxcXF2eG1PdHEtTXNZMDU5Q0FISGtjT3pIVllNSnJrSmxxX016UlBaYl9YRWJkRXp4TWtYOFQ3bGZadEotdTFVdHVWVzE?oc=5",
-     "source": "The ASCO Post",
-     "published": "2026-12-23T00:56:15+00:00",
-     "id": "227e02b6f264"
     },
     {
      "title": "Nirav N. Shah, MD, on Relapsed/Refractory Mantle Cell Lymphoma: Tandem CD20/CD19-Directed CAR T-Cell Therapy",
@@ -47,6 +40,13 @@
      "source": "The ASCO Post",
      "published": "2026-12-22T23:02:14+00:00",
      "id": "36ffe5da35d0"
+    },
+    {
+     "title": "Jennifer A. Woyach, MD, on Ibrutinib-Containing Regimens in Previously Untreated Older Patients With CLL",
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPTmI4ZHVpOTd3Y1JEYjV3NEFUX3Boc1JzMEtLTWcxZV9rd3VQNFcxRnNVWVAzS1VZQXBUVFNUU0g5NXNWTHQzRE92ZktOdUNnWGFVWEZPbWhXS2F0SEs4anpIeEI0d3dFMnVnNlp0NktjQXE3bTEwTFN5ZUpMX2hFZmFMaHlXWWVNQmM1OGktWmF3Q2NQUDlkOWNSWGhJUHkwc3JaRWpiLWJodFRlaWtudUxJa3A1dmFWamFYRXg0UW1aVWN3VEpoNHlrU0p1YkxTNUln?oc=5",
+     "source": "The ASCO Post",
+     "published": "2026-12-22T22:21:36+00:00",
+     "id": "b57d74ee68f0"
     },
     {
      "title": "From De-Escalation to Elimination: Can We Omit Surgery After Neoadjuvant Therapy?",
@@ -79,6 +79,22 @@
      "published": "2026-12-21T00:00:00+00:00",
      "copete": "Chen QY et al. · Journal of clinical oncology : official journal of the American Society of Clinical Oncology",
      "id": "2f16a94c5b51"
+    },
+    {
+     "title": "Blinatumomab in Pediatric Acute Lymphoblastic Leukemia. Reply",
+     "link": "https://pubmed.ncbi.nlm.nih.gov/43198057/",
+     "source": "NEJM Oncología",
+     "published": "2026-12-17T00:00:00+00:00",
+     "copete": "Schrappe M et al. · The New England journal of medicine",
+     "id": "93e185419d50"
+    },
+    {
+     "title": "Blinatumomab in Pediatric Acute Lymphoblastic Leukemia",
+     "link": "https://pubmed.ncbi.nlm.nih.gov/43198056/",
+     "source": "NEJM Oncología",
+     "published": "2026-12-17T00:00:00+00:00",
+     "copete": "Zhou H et al. · The New England journal of medicine",
+     "id": "b8b598c4643a"
     }
    ]
   },
@@ -88,77 +104,55 @@
    "mode": "titulares",
    "items": [
     {
+     "title": "Romeo Gigli Spring 1996 Ready-to-Wear",
+     "link": "https://www.vogue.com/fashion-shows/spring-1996-ready-to-wear/romeo-gigli",
+     "source": "Vogue",
+     "published": "2026-12-24T17:18:04+00:00",
+     "id": "177f9a1d79d4"
+    },
+    {
      "title": "Masu Fall 2027 Menswear",
      "link": "https://www.vogue.com/fashion-shows/fall-2027-menswear/masu",
      "source": "Vogue",
-     "published": "2026-12-24T08:55:10+00:00",
+     "published": "2026-12-24T17:18:04+00:00",
      "id": "c5bc78fdeae8"
     },
     {
-     "title": "La boda de Tini Stoessel y Rodrigo De Paul en Buenos Aires: un vestido de novia inspirado en Rapunzel y una celebración de cuento",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOT0dfLVF4cDB5VnV1R2RJQUVQUlRXcXNIS293dFVsV3lVVEhxZXUyUktPVVBrbHRlWkhkVjU1TkVOWVotT0hnOHVEYnV4N0daclRIS0h4MGZDRm0tRDFZRk41bUgxb2dHS05fV1lyMjBWaWRmcnhONkZ3LWVSSy12ZGlHaFNIUkJfYzlPbHdqU0tvZnNabWw4dXljQTVCdnVSRlRfc0F0WXZoM0FzTUk0OQ?oc=5",
-     "source": "Vogue España",
-     "published": "2026-12-24T07:14:12+00:00",
-     "id": "049b82be73c3"
-    },
-    {
-     "title": "‘Emily in Paris’’s Costume Designer on the Show’s Grand Finale",
-     "link": "https://www.vogue.com/article/emily-in-paris-season-six-costumes",
-     "source": "Vogue",
-     "published": "2026-12-24T06:46:21+00:00",
-     "copete": "“Emily in Paris” costume designer Marylin Fitoussi talks us through the fashion of the final season, from Emily’s unexpected final look to her all-time favorite “Emily in Paris” outfit.",
-     "id": "302171cbd019"
-    },
-    {
-     "title": "7 cortes de pelo bob elegantes y cómodos que son tendencia esta Navidad: así se se peinan",
-     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVHRrTjB0cms0MGtXcXNjYnVGeE92QXBHYV9mUk14cFRXaVV0NmVQYldSX1JOQl9iWWNWV2UyQm15MkFtWWMwZjA2YWNYNW1TSDdtTG10dVh5d2E3elE0X0dGX1dQWkh1VUdnY3o2bFZNNTBNMU4yNDN3LXFjWDdESTYyODNDT2ptLXZqbS15VDQwRkU?oc=5",
-     "source": "ELLE",
-     "published": "2026-12-24T06:40:03+00:00",
-     "id": "ea2aa48c96b1"
-    },
-    {
-     "title": "El rojo y el verde en el mantel de Navidad pasó de moda: el color tendencia para la mesa en 2026 por ser más elegante y moderno",
-     "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOcEFzV0E5azMzaVlOSFZIR0FCTUljcUNNbGtYbzc1NVhULW9MdUtXZDdvUUEyY0lJa3JxLU9BMG04ZC1sWjlpbjJ2RTBoQzFjVGtXdHlzeW5NdWdYZ2VTRW95Z3NCeWlVYUVuMGtnWEkzRnFIbXpQcm9lMXdXRDg0OVo4OGpNbXBjMDR2WF9JZG9ZX015bjJMU3p5Qlpzc1ZXc3ZPREVGY0pJaDFxUjdjMTdzZG15ODYtOXk2dkpVN3ZZMHFKTzduUXFiLTdtc1VLN2Zkb1oxZXdKei1yNkV3ZmNwdWluVDhfMHlZY3lYLUNIMGltTzZrWNIBjAJBVV95cUxPYkU1TlVpeDljX1hxajJub2dNTE1iaEQ1ZXFGR2xMNWg0cGd3RGVXcmFFZ2F6aHgtckJwSDh5QUstUFFhNkxsdXFJVFJxVWlKS3BOWXJfTzF4MktlOHRIaG9BX0FOZGV3LXdPLUdIRjMxTlR2VlBBSmM1RHdTaGhXYVhUdEI4bGlfZmo3d0tPZXUwczk5RlU0OWkwZWtLekV0ZG9XbktKeGJRUUJVSm9aTmh3aFRLV3RxS0FHOUY1UU9fb2FUd0tSS0hUa1FYbjhqUVFhNngwRVJkMjhENHVobjN0YjVqZFAxMlQ5d2RLUVNBd0ZVczVCS0V4LVEwckl2OGFIZlcxVklGVTRv?oc=5",
-     "source": "TN",
-     "published": "2026-12-24T02:44:00+00:00",
-     "id": "f21ebbffc9fe"
-    },
-    {
-     "title": "Dove convierte cuatro tendencias de moda de 2027 en una colección de productos de belleza, shampoo, desodorantes y más",
-     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPU3ZUSUJBTmFLNEduTW82MjhJX01lVUk3VWRYb2xKRFRNOENfQmJjN0NNOWcwdVY2aVM3cHhlNE1peUJWT19zYldnaXBOSFBiQ21yR3pELXMteGtZTmFESEluZGhOVDRqX2xnQ3pZQ2JPZEs1NFZzQkJzZ19oSHluUkpQRTVDZWFaRV9XTkFUNVAxQ28yQWMxWDE3OHlpZ1VvWW16LXdwNnlIcmlQUEFQaUVEdWh1VmhoSVZ4TUlyV1gzb3VCQWJaUXF5NmFaYUR6Y0MyWG1sY28?oc=5",
-     "source": "Revista Merca2.0",
-     "published": "2026-12-24T01:54:40+00:00",
-     "id": "0059c27bf955"
-    },
-    {
-     "title": "¿Qué ponerse en Navidad sin gastar de más? Ideas rápidas con las prendas de su clóset",
-     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQT3M4OWZ3TTJ4OS1UdlVzSDlvN2RSMnFGS3FSaGdENW9FNm5Wb2ZQaE8tQ21ZeTd0UXRySE1MejZnbmhwWmdacmdzcEQzYXhENHZVRFB4V2k1ZEJoRU9xRFVnLTM2eTJCclhNNmNiWkxiWGFzOEZFUHhLRFQ2eXEtZDZsOXAxd0NwTW8wMmdzaXBXblhXLWpnd0t5OEtWTWFCcTVud2pEUUpTRl9XUXlQR2Nmcng2ZXJHWXc2cDZPSmhVRDhlalpKbXV30gHeAUFVX3lxTE9weEsyVnRYR0RpUzRJS0VodW95Z1pfemJ4cGZHY01TYTdGS1Ryd3oxemgtX19NaF92SEtCQ2pTUzlPeHRpZ1R2TFBNaHJmUzFZVlcxZHR3TFpIZWxSNWxrcDhRT1F4c1E3bE1hUW50ZFhyeXVScjBIbU5xM1V4ZmtpdGJnWnhtVWZiUEtOcDN3OE9kS05zbmlraTUxdGl1NlNsUjZSOXBCeXQyZkUxMkVrWFFVWHBCb0xyM1VydkJ4OE5tSjNlQ2pBRl9Fa1hTMWRFNUdmYTRpVElOaFRaQQ?oc=5",
-     "source": "El Espectador",
-     "published": "2026-12-24T00:00:00+00:00",
-     "id": "555878bdfc47"
-    },
-    {
-     "title": "The Results Are In: These Were 2026’s Top-Shopped Handbags",
-     "link": "https://www.vogue.com/top-shopped-handbags-2026",
-     "source": "Vogue",
-     "published": "2026-12-23T22:14:04+00:00",
-     "copete": "From emerging contemporary label to luxury classics, these are the top-shopped, top-clicked, and most-wanted handbags of 2026.",
-     "id": "8b27ef7afc06"
-    },
-    {
-     "title": "Tom Ford Gucci, CBK Mania, and Archive Fatigue: The Year in Vintage",
-     "link": "https://www.vogue.com/article/a-year-in-vintage-2026",
-     "source": "Vogue",
-     "published": "2026-12-23T22:13:59+00:00",
-     "copete": "As our obsession with fashion’s past reached fever pitch in 2026, Vogue speaks to celebrity stylists, vintage dealers, and industry experts about the pleasures and pitfalls of the archive—and what we’ll be hunting for in 2027.",
-     "id": "f7fed2a132b9"
-    },
-    {
-     "title": "Cuando la moda y la tecnología se convierten en poesía: HUAWEI Pura X Max y Pura 90s Pro Max",
-     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPVXJsaFVLeGVOeHlQYlhTZk05M1dqeWhvOXNyeTBsaVVndkJuT01LbUpBaUs2OElfT1ZqRUM0RktucEpLQUU5ZGh5c08wbXNmTUdnNGY1UjhDMzdrckJuYXU0NnNGYUlONGx4YmdOV1Mwb3NmREtJREVUV0dwb3JkU0VKRHQ2cXNOVmFEQVRUZmd6QU4tbDFmSjFiRkJSN3RWZUlRSE5iTjNtRzNHWktReUFka2FjVUxDZEZ6Y0diRQ?oc=5",
+     "title": "La boda de Coco y Júlia: dos vestidos de novia y una celebración en una finca con más de 168 años de historia",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9wa3NFOWE1c1J3VnVOUGJ5eHR2YnVJWTNhQnV2Qmhka1ZfOUx4ei1HZExucENBWHdCbkdnR3VhZVhwLVhSTkZIWnlqOTNaWnRJTFQ1UlQ2bDAyVnhfY0FpeDAxVkNsYkMwdTczeTFMQ0pQVFpTaFJPdk1tZw?oc=5",
      "source": "Vogue México",
-     "published": "2026-12-23T21:08:35+00:00",
-     "id": "0e6d63661029"
+     "published": "2026-12-24T17:05:09+00:00",
+     "id": "90e241b416f7"
+    },
+    {
+     "title": "¿Cómo llevar el corte de cabello bob corto SIN ERRORES en 2027?",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRVF1aTdyQjNlV0NmZWRUSWtMczFtc1VCdHZyNXBfcWYzUl8xUkxSMjdUdVBvMzBwa29VVHZOTGZEVXhHWmRhQ3pBeHlPUzZMNjQ2MVVnbk1LWHpTMU1ZUW5iQ2MtclpsRTdMdHBGTzA1ZElIYnFKbTFuYXRoS1cwWE9nXzVkdmt6YWRBajEzaXJ4MkZILVE?oc=5",
+     "source": "Vogue México",
+     "published": "2026-12-24T16:55:30+00:00",
+     "id": "63400d31747e"
+    },
+    {
+     "title": "No solo rojo: 8 colores de uñas originales para lucir en Navidad y Año Nuevo",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNM1EyYmNTdG1MUzAxQ1I3MVFZY1c5TjE5bk1xazdMeXhTSUV3ZDdsZjZlcTZqNDFZTUZHZ0RiS3A5OC1ON0dCQU9ac3gzc2o5WGQtal95TDNiY2FWSmRkNUhpNDZ3N0tBZjZkU3RWdy1oZ3k0dEdPUUdyRGpSTjFKcUFERS1DcnNNbUNVRVp3?oc=5",
+     "source": "Vogue México",
+     "published": "2026-12-24T16:30:36+00:00",
+     "id": "22aca191385a"
+    },
+    {
+     "title": "Gourmand Nails Are Bringing a Delicious New Palette to Manicures",
+     "link": "https://www.vogue.com/article/gourmand-manicures",
+     "source": "Vogue",
+     "published": "2026-12-24T14:00:00+00:00",
+     "copete": "From rich espresso browns to creamy pistachio greens, discover dessert-inspired nail manicures to sweeten up your routine this winter.",
+     "id": "b106a5cbcfb0"
+    },
+    {
+     "title": "64 Short Haircuts for Women, As Seen on Celebrities",
+     "link": "https://www.vogue.com/slideshow/short-hairstyles-for-women-2026",
+     "source": "Vogue",
+     "published": "2026-12-24T13:00:00+00:00",
+     "copete": "From bob to wolf cut, get inspiration from the celebrities who are working excellent short haircuts.",
+     "id": "c207486bbd9a"
     }
    ]
   },
@@ -168,100 +162,100 @@
    "mode": "titulares",
    "items": [
     {
-     "title": "Luck Ra habló sobre su relación con Tuli Acosta y lanzó una indirecta para Tiago PZK",
-     "link": "https://www.infobae.com/teleshow/2026/12/24/luck-ra-hablo-sobre-su-relacion-con-tuli-acosta-y-lanzo-una-indirecta-para-tiago-pzk/",
+     "title": "Cómo será la televisión en Nochebuena: conciertos, películas y especiales para recibir la Navidad",
+     "link": "https://www.infobae.com/teleshow/2026/12/24/como-sera-la-television-en-nochebuena-conciertos-peliculas-y-especiales-para-recibir-la-navidad/",
      "source": "Teleshow (Infobae)",
-     "published": "2026-12-24T03:59:44+00:00",
-     "copete": "El cantante cordobés participó de la noche de última chance con una carrot cake y protagonizó el momento más picante de la semana",
-     "id": "3dbdd28e3076"
+     "published": "2026-12-24T16:48:51+00:00",
+     "copete": "Las señales modificarán sus grillas con la emision de material relacionado con la festividad religiosa. Todos los detalles",
+     "id": "028455448557"
     },
     {
-     "title": "Wanda Nara abandonó el estudio de MasterChef tras un cruce con el jurado y dejó un reemplazo en su lugar: “No me valoran”",
-     "link": "https://www.infobae.com/teleshow/2026/12/24/wanda-nara-abandono-el-estudio-de-masterchef-tras-un-cruce-con-el-jurado-y-dejo-un-reemplazo-en-su-lugar-no-me-valoran/",
-     "source": "Teleshow (Infobae)",
-     "published": "2026-12-24T03:45:29+00:00",
-     "copete": "Todo comenzó con una broma sobre un posible cambio en la conducción. Luego de escuchar a los expertos, la empresaria se despidió de los participantes y salió del lugar",
-     "id": "7a25b0822575"
-    },
-    {
-     "title": "La publicación de Mariana Muzlera, la madre de Tini Stoessel, tras el casamiento de la cantante: “Volvé a casa”",
-     "link": "https://www.infobae.com/teleshow/2026/12/24/la-publicacion-de-mariana-muzlera-la-madre-de-tini-stoessel-tras-el-casamiento-de-la-cantante-volve-a-casa/",
-     "source": "Teleshow (Infobae)",
-     "published": "2026-12-24T03:44:11+00:00",
-     "copete": "Cuatro días después de la boda de su hija con Rodrigo De Paul, la mamá de la artista publicó dos historias. La significativa foto que publicó",
-     "id": "c899de397824"
-    },
-    {
-     "title": "Ángel de Brito sorprendió anunciando su despedida de LAM después de diez años: “Hoy termino”",
-     "link": "https://www.infobae.com/teleshow/2026/12/24/angel-de-brito-sorprendio-anunciando-su-despedida-de-lam-despues-de-diez-anos-hoy-termino/",
-     "source": "Teleshow (Infobae)",
-     "published": "2026-12-24T02:56:46+00:00",
-     "copete": "El conductor compartió el final de su conducción del programa en América TV con un relato pormenorizado de las negociaciones que no llegaron a buen puerto. Los ofrecimiento que tuvo y cuál será su futuro",
-     "id": "e0b4e57c6230"
-    },
-    {
-     "title": "Marta Fort reveló cómo pasará la Navidad con su familia y cuál es su tradición favorita: “Le ponemos mucha garra”",
-     "link": "https://www.infobae.com/teleshow/2026/12/24/marta-fort-revelo-como-pasara-la-navidad-con-su-familia-y-cual-es-su-tradicion-favorita-le-ponemos-mucha-garra/",
-     "source": "Teleshow (Infobae)",
-     "published": "2026-12-24T02:56:37+00:00",
-     "copete": "Tras un año atravesado por nuevos desafíos personales y laborales, la joven contó cómo serán los festejos con sus seres queridos",
-     "id": "be2111bc9403"
-    },
-    {
-     "title": "La T y la M anunciaron el final del vínculo con su mánager: “No está autorizado a contratar shows”",
-     "link": "https://www.infobae.com/teleshow/2026/12/24/la-t-y-la-m-anunciaron-el-final-del-vinculo-con-su-manager-no-esta-autorizado-a-contratar-shows/",
-     "source": "Teleshow (Infobae)",
-     "published": "2026-12-24T02:32:05+00:00",
-     "copete": "El dúo de cumbia formado por Tobías Medrano y Matías Rapén difundió un comunicado en sus redes sociales para alertar al público, luego de romper con el representante Mariano Zelaya. Su palabra",
-     "id": "1231787f9924"
-    },
-    {
-     "title": "Ángel de Brito se despidió de LAM y advirtió que no sabe dónde seguirá en 2027: “No tengo contrato firmado”",
-     "link": "https://www.lanacion.com.ar/espectaculos/angel-de-brito-se-despidio-de-lam-y-advirtio-que-no-sabe-donde-seguira-en-2027-no-tengo-contrato-nid23122026/",
+     "title": "De Naomi Campbell a Valeria Mazza: Punta del Este empieza a recibir a sus famosos y crece el rumor de una visita de Leonardo DiCaprio",
+     "link": "https://www.lanacion.com.ar/espectaculos/personajes/de-naomi-campbell-a-valeria-mazza-punta-del-este-empieza-a-recibir-a-sus-famosos-y-crece-el-rumor-de-nid24122026/",
      "source": "La Nación Espectáculos",
-     "published": "2026-12-24T02:14:37+00:00",
-     "copete": "El conductor cerró su ciclo en América e hizo un racconto de lo que fueron sus últimos meses; le agradeció a Mariano Chihade y a Mariana Fabbiani",
-     "id": "0d854c96f76c"
+     "published": "2026-12-24T16:45:47+00:00",
+     "copete": "La supermodelo británica regresará al balneario uruguayo en una faceta poco conocida, la de DJ; mientras las celebridades argentinas empiezan a instalarse para pasar las fiestas, dos nombres de Hollywood alimentan las expectativas de la…",
+     "id": "3d7e40164dd0"
     },
     {
-     "title": "Lali Espósito respaldó a Pedro Rosemblat con un romántico mensaje tras la entrevista a Milei: “Te amo”",
-     "link": "https://www.lanacion.com.ar/espectaculos/lali-esposito-respaldo-a-pedro-rosemblat-tras-la-entrevista-a-milei-te-amo-nid23122026/",
+     "title": "Baby Etchecopar anunció el final de su programa y se comparó con Clint Eastwood: “Hoy se retiran los sheriffs”",
+     "link": "https://www.lanacion.com.ar/espectaculos/personajes/baby-etchecopar-anuncio-el-final-de-su-programa-y-se-comparo-con-clint-eastwood-hoy-se-retiran-los-nid24122026/",
      "source": "La Nación Espectáculos",
-     "published": "2026-12-24T00:11:12+00:00",
-     "copete": "La cantante recurrió a X para apoyar a su marido; en Instagram, subió un fragmento del videoclip de “FANÁTICO”",
-     "id": "919053838f90"
+     "published": "2026-12-24T16:17:43+00:00",
+     "copete": "El conductor le puso punto final al ciclo diario en A24; volverá en marzo con un programa que irá los domingos",
+     "id": "f1d5baa19922"
     },
     {
-     "title": "Benicio Gravier, el hijo de Valeria Mazza, se despidió de Margarita tras brillar sobre el escenario en el Campo Argentino de Polo",
-     "link": "https://www.lanacion.com.ar/espectaculos/benicio-gravier-el-hijo-de-valeria-mazza-se-despidio-de-margarita-tras-brillar-sobre-el-escenario-en-nid23122026/",
+     "title": "El emotivo mensaje navideño de Tamara Báez antes de ser mamá por segunda vez: “Con el corazón explotado”",
+     "link": "https://www.infobae.com/teleshow/2026/12/24/el-emotivo-mensaje-navideno-de-tamara-baez-antes-de-ser-mama-por-segunda-vez-con-el-corazon-explotado/",
+     "source": "Teleshow (Infobae)",
+     "published": "2026-12-24T16:04:53+00:00",
+     "copete": "La influencer compartió una producción familiar con un vestuario haciendo juego y el protagonismo especial de Jamaica, la hija que tuvo con L-Gante",
+     "id": "c465270e78f5"
+    },
+    {
+     "title": "Emily in Paris regresa hoy con nuevos personajes: quiénes se suman a la historia",
+     "link": "https://www.lanacion.com.ar/espectaculos/personajes/emily-in-paris-regresa-hoy-con-nuevos-personajes-quienes-se-suman-a-la-historia-nid24122026/",
      "source": "La Nación Espectáculos",
-     "published": "2026-12-23T23:19:08+00:00",
-     "copete": "Luego de tres funciones en el Campo Argentino de Polo, el actor agradeció al público, al elenco y a su familia, y recibió cálidos mensajes de sus compañeros de ficción",
-     "id": "17d1835628ca"
+     "published": "2026-12-24T15:48:45+00:00",
+     "copete": "La sexta y última entrega de la serie protagonizada por Lily Collins ya está disponible en Netflix",
+     "id": "996bcdefb34e"
     },
     {
-     "title": "La mamá de Tini Stoessel rompió el silencio en medio del casamiento de su hija con Rodrigo De Paul",
-     "link": "https://www.lanacion.com.ar/espectaculos/la-mama-de-tini-stoessel-rompio-el-silencio-en-medio-del-casamiento-de-su-hija-con-rodrigo-de-paul-nid19122026/",
+     "title": "Pampita disfruta con sus hijos de las Cataratas del Iguazú: excursiones, relax en bikini y una profunda reflexión",
+     "link": "https://www.infobae.com/teleshow/2026/12/24/pampita-disfruta-con-sus-hijos-de-las-cataratas-del-iguazu-excursiones-relax-en-bikini-y-una-profunda-reflexion/",
+     "source": "Teleshow (Infobae)",
+     "published": "2026-12-24T15:01:39+00:00",
+     "copete": "Entre selfies en la piscina, juegos con los chicos y paisajes de la selva misionera, la conductora sorprendió un mensaje inspirado en Bob Marley",
+     "id": "eac2c6cfcbaa"
+    },
+    {
+     "title": "La llamativa publicación de la madre de Tini Stoessel para Navidad: ¿esconde un mensaje?",
+     "link": "https://www.lanacion.com.ar/espectaculos/la-llamativa-publicacion-de-la-madre-de-tini-stoessel-para-navidad-esconde-un-mensaje-nid24122026/",
      "source": "La Nación Espectáculos",
-     "published": "2026-12-23T23:13:05+00:00",
-     "copete": "Mientras se desarrollaba la boda en Exaltación de la Cruz sin su presencia ni la de Alejandro Stoessel, Mariana Muzlera intercambió mensajes con Cora Debarbieri en Secretos Verdaderos; descubrí los detalles",
-     "id": "382c99dbcd04"
+     "published": "2026-12-24T14:24:03+00:00",
+     "copete": "Mariana Muzlera recurrió a sus redes sociales para desear felices fiestas a sus seguidores pero eligió una canción muy particular; ¿un pedido para su hija?",
+     "id": "5f2c815fa1c7"
     },
     {
-     "title": "Qué hacer en Buenos Aires y en los centros turísticos este fin de semana navideño: más de 50 planes para disfrutar del viernes 25 al domingo 27, con recitales, teatro, cine, streaming y muestras",
-     "link": "https://www.clarin.com/espectaculos/hacer-buenos-aires-centros-turisticos-fin-semana-navideno-50-planes-disfrutar-viernes-25-domingo-27-recitales-teatro-cine-streaming-muestras_0_7tGWX60reb.html",
+     "title": "La boda soñada de Cinzia Francischiello y Dylan Gissi: los looks de los ex Gran Hermano y la sorpresa del novio",
+     "link": "https://www.infobae.com/teleshow/2026/12/24/la-boda-sonada-de-cinzia-francischiello-y-dylan-gissi-los-looks-de-los-ex-gran-hermano-y-la-sorpresa-del-novio/",
+     "source": "Teleshow (Infobae)",
+     "published": "2026-12-24T13:53:11+00:00",
+     "copete": "La periodista y el exfutbolista de Nueva Chicago reunieron a familiares, amigos y antiguos compañeros del reality en una gran celebración",
+     "id": "750077aa418c"
+    },
+    {
+     "title": "Wanda Nara festejó el cumpleaños de su papá en Punta del Este: el video con sus hijos y las fotos retro de Zaira",
+     "link": "https://www.infobae.com/teleshow/2026/12/24/wanda-nara-festejo-el-cumpleanos-de-su-papa-en-punta-del-este-el-video-con-sus-hijos-y-las-fotos-retro-de-zaira/",
+     "source": "Teleshow (Infobae)",
+     "published": "2026-12-24T13:06:24+00:00",
+     "copete": "Lejos del perfil mediático, la conductora celebró el aniversario de Andrés con una ceremonía íntima. Desde Brasil, su hermana se sumó a su manera",
+     "id": "ddedadc32577"
+    },
+    {
+     "title": "Nicole Neumann llegó a Disney con sus hijos y Manu Urcera para celebrar Navidad: la tierna postal del pequeño Cruz",
+     "link": "https://www.infobae.com/teleshow/2026/12/24/nicole-neumann-llego-a-disney-con-sus-hijos-y-manu-urcera-para-celebrar-la-navidad-la-tierna-postal-de-cruz/",
+     "source": "Teleshow (Infobae)",
+     "published": "2026-12-24T12:11:51+00:00",
+     "copete": "La modelo, su marido y las chicas que tuvo con Fabián Cubero viajaron para disfrutar las atracciones y la actitud del niño se llevó todas las miradas",
+     "id": "c9239c247bab"
+    },
+    {
+     "title": "Clint Eastwood ya tiene su cruz en el cementerio Sad Hill: poncho, rifle y sombrero en un escenario emblemático de  \"El bueno, el malo y el feo\"",
+     "link": "https://www.clarin.com/espectaculos/clint-eastwood-cruz-cementerio-sad-hill-poncho-rifle-sombrero-escenario-emblematico-bueno-malo-feo_0_YdKB8rmLrO.html",
      "source": "Clarín Espectáculos",
-     "published": "2026-12-23T19:22:51+00:00",
-     "copete": "Desde teatros y estadios hasta el sillón de casa: planes para todos este finde en la ciudad. Este viernes, sábado, domingo, lunes y martes hay una gran oferta de espectáculos. Para salir o ver desde el sillón.",
-     "id": "22f87d521b9b"
+     "published": "2026-12-24T11:49:03+00:00",
+     "copete": "La Asociación Cultural Sad Hill instaló una sepultura conmemorativa en el mítico camposanto de Burgos donde se filmó el clásico de 1966. El homenaje fue ubicado junto al árbol del ahorcado que inmortalizó el desenlace de la recordada…",
+     "id": "0934dbc5dd56"
     },
     {
-     "title": "Martín Karadagian vuelve a la pantalla: harán una serie sobre su vida y una película animada de \"Titanes en el Ring\"",
-     "link": "https://www.clarin.com/espectaculos/martin-karadagian-vuelve-pantalla-haran-serie-vida-pelicula-animada-titanes-ring_0_r1vLoQHScQ.html",
+     "title": "Rudi Dolezal, videasta de Queen: la relación con la banda, su amistad con Freddie Mercury y el emotivo recuerdo del último clip de la banda",
+     "link": "https://www.clarin.com/espectaculos/rudi-dolezal-videasta-queen-relacion-banda-amistad-freddie-mercury-emotivo-recuerdo-ultimo-clip-banda_0_rMZiLC9PGj.html",
      "source": "Clarín Espectáculos",
-     "published": "2026-12-23T17:46:10+00:00",
-     "copete": "El histórico espectáculo de lucha libre que marcó a generaciones de argentinos tendrá una nueva versión destinada al público infantil. Además, una ficción recorrerá la historia personal y profesional del hombre detrás del fenómeno…",
-     "id": "03cf739348b3"
+     "published": "2026-12-24T09:00:08+00:00",
+     "copete": "Dirigió múltiples videos entre 1986 y 1991 y le contó a Clarín los pormenores de aquellos trabajos. Será parte de La Queen Celebration XP que se celebrará el 20 de marzo en Vorterix: una convención de charlas, iconografía y música, donde…",
+     "id": "311aab3f19f1"
     }
    ]
   },
@@ -270,6 +264,34 @@
    "title": "Salidas en Buenos Aires",
    "mode": "titulares",
    "items": [
+    {
+     "title": "Quién fue Ángel Cabral: Victoria López Fernández retrató al bandoneonista que da nombre al Teatro Gran Cabral",
+     "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOeVVhWTdjVTUyal9hMFlubGZSVjgxc1FoSmV4LW9DeUZMQm9ZazlLS25pTUlXQ0huRHZSSEhxaGdYcmpYWFFrWkYyUGY3bWM2cmtzcVNtQmtqUTJ1MGRkc1pFdTJNd0plQ0xyYUd5Y1NCc3R5c3pEaGxVSzJNZ2Z5N09mTUZwMHB5dDhiRG5CNzJIZDJXNW13OW94emkybm9aM2hZd1d4azcydnBSXzBDTi1ocnI2VDZvMXRnUjVveHROZXVTdE52QTdMTWl2Z2ZBaVRER2dDTTBnWDB0MWVySVl1TmpBR0d4THJ6WlYtX1FuWDhNbmFsUQ?oc=5",
+     "source": "La Opinión Austral",
+     "published": "2026-12-24T16:27:24+00:00",
+     "id": "5e13c6ef9365"
+    },
+    {
+     "title": "Claudio O'Connor y DARLOTODO presentan \"Antípodas\" en el Teatro Vorterix: cuándo y dónde comprar las entradas",
+     "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPWnhLdDU1MTV0N3EyOFZaX054ai15cGZRWHN1M1d4d1hpYTV5S21UNV8zUjEzY3lOTGduUWNCc3ZsOGc3S0JJMEJubU12YTNqYUdIamR4QlpHQlVUbm9nb3RxUnhjVzdycmZ2UnZvUjBRT3ZUaTNpQmVEYmJndl9meFFKRWpaRGExRTZuQXRoMmQzVGJINnR5WlZ6MVd3TEtoc05JczNnbmhJQkk3RDNmeG00RVE0NFd4NzhjT00yQlBjdjZiNkNtTER6NU9Ta3ZkYnNMQlBWU0Z5MExPWklDRVBwSUpVbHBDRU9Ibm10MWpUQQ?oc=5",
+     "source": "Crónica",
+     "published": "2026-12-24T11:41:00+00:00",
+     "id": "4e29a4b92c12"
+    },
+    {
+     "title": "Teatro 2027: cuánto salen las entradas en Carlos Paz, Mar del Plata y Buenos Aires",
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNTF9zVUhRZkhCSmptWUFiNThkZlhCZTJUYV9haVF1c3hkSUk2TmFYX0RERHRFeEwyQ2Y0cTNDT2lfQzRXX241R2F1REpwX0JFMjNZYVF2Tndoc0xVc00xV3FfREpycHJhMGZIMkpNQWdpb0kyeUhaUFJITG5IbjlyOWNmM0U5Zmc2MnM3Wm45ckZ4NzMtMUVOakhQbW0yZDFweXI1Y3hzSFdtUHhHdm1OVldreFNLQnBCMUtJR2F1NTBfVFJUeU1Z?oc=5",
+     "source": "NewsDigitales",
+     "published": "2026-12-24T10:33:00+00:00",
+     "id": "b61b46d46d89"
+    },
+    {
+     "title": "Tarja Turunen regresará a la Argentina en 2027 y ofrecerá un concierto en Rosario",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRWswcDlzbW5OSlhZa1lsWFREZ1ZhWnM4RVFsZWZwS1M0a2txeXhtdElyMVlPRlluc05kbXNaTEdPckRYWUkyM252dFJTdXVYckd4X0Zqb2tBNmk3OXRmelhUSi1aMVFXY05kS1hGS2wzTFpwT2xzYTRCUWFJa1hXOFp5LW1aZ2hnaXdieE13?oc=5",
+     "source": "Opinando San Nicolás",
+     "published": "2026-12-24T09:19:00+00:00",
+     "id": "8609acd9c78e"
+    },
     {
      "title": "Qué hacer en Buenos Aires y en los centros turísticos este fin de semana navideño: más de 50 planes para disfrutar del viernes 25 al domingo 27, con recitales, teatro, cine, streaming y muestras",
      "link": "https://news.google.com/rss/articles/CBMizwJBVV95cUxPTUdSbkdtZ0FzZGhXai1vOUhoR012bElUZE02NklBb0lIY1lGM3pWbjlLbGF3ZUV1TUJEX2k5QWhVZ2NyYVYwSFB2TEFKODIyWHRFZDNCMmJTRnJxOHoxZGEtejFKOHNsb0lsNkl6RHBoRUJGTnFSSWZhSXlCN0paY240Zmg1QXJ1WmFOcXM2bV9VVzJzYlk5VHFUUWw5OGZIRkdoZ2dZYnhBZlUya05EUF9vQ0tOWnpZa1VlRUY0MXB3SjJPZ2FCaXp1NWM1LVBNbmFBV2xqbnhTZ2VZYTA5dTJRLUl3RWx5RmliaXRuUW1QNFRYbmdiTFdsdzU2VjZJWWM2LWRORWlMeV9DOVlzWDlTTmRfa2I3Q1NFV0hYVGlrX3ZUdzV2enBFdk4yd3Z3c01YbzdYdVdTWDktMXlwd2RNLUZVSGFaN2gwbnp4Yw?oc=5",
@@ -283,20 +305,6 @@
      "source": "iProfesional",
      "published": "2026-12-24T02:27:32+00:00",
      "id": "58e2159cb63c"
-    },
-    {
-     "title": "Verano 2027: qué obras de teatro llegan a Mar del Plata, Carlos Paz y Buenos Aires",
-     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNN0JQWkRvbzlGamxjWVlEZHJDc1Bhci1keFRlTF9Qdk5BaVRLdGZvV0RreUpnOXo2SThmSHhfTGk5YWRZYWxocXg0VjRLczZpQ1huQjhCekYzaEtKNzRzeEpxTlJYUFZrU2VNZnBtZXZnSS0zWHpJVmJudVhITjA2QnM0VmRRTzRVcERxX0RtQ0I1MkxWbVFXLS1jZEdXQ2dVNGl3LUZENTI3N0FMZFdOTWx6ZFExSF9xT0RyeTJzVlBsd1NWaXFWRFdOa9IB3wFBVV95cUxPWDBOcExoemJuaWdmRHFETnBuSXRweFBNZ01RdktaSl9zS3RFZ0xtel9pTlduc2NSYnIzRmdzSDkybUhJbEZ5QTlpNlg3MVJMb0I5ck1vcUNfNTlkWFJJVjZ3YW9fbHd3Wkl3ZkZnaEJlc3drWmc2Y2kyZ3c0QWJ0RjFxSHFxQUw4Q3RDRnh4OHRYTDFSMkVvRHFjVlZiZVYwTElhek9MaWYxYkhGNlFrRHhJQ1JFUWtYd1VFQmdHOVozcl9qNlhhLVBXUzhpNGlPc1BrY0lJX3Y5MGd6UzFF?oc=5",
-     "source": "Ciudad Magazine",
-     "published": "2026-12-23T18:35:04+00:00",
-     "id": "7897cd9b5954"
-    },
-    {
-     "title": "Julia Zenko detalla su agenda de shows y nuevos proyectos de teatro",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOWDFidUE4d2ZfOV8wNTVuSFhVV3B0bmtnYl85OEhVY3RrQWtIQnJqWVh5Q2hqdXJwNWZOY2lpWDdkUGw0U3hYTHE0Y2Z2eVdqSjBiMUlRMy1obDk5aVFkd1FveEhsYnAtWEo5ODR1ZHdmTGdaM1JTWXJhY29IYzh3T3VlZ1A1ajdoVm9iaG0yQzNrNGU1X3dwdFk2WGpPVjdu?oc=5",
-     "source": "Radio Buenos Aires AM 1350",
-     "published": "2026-12-23T17:19:12+00:00",
-     "id": "a1a04cbe80a0"
     },
     {
      "title": "Dónde comer el 25 de diciembre y el 1 de enero: diez restaurantes abiertos en Buenos Aires los feriados de las fiestas",
@@ -325,13 +333,6 @@
      "source": "Buenos Aires Secreta",
      "published": "2026-12-22T17:03:36+00:00",
      "id": "f0e23f9f668f"
-    },
-    {
-     "title": "Recitales de verano 2027: una temporada a todo volumen en Buenos Aires y Mar del Plata",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNM3p6YW42elY2R2hKbEZMTXRvR1pBdHFvX0pXd2NNOTM1djhpdDBlcjA1VmJWdFRVcHlzN1FHX1VKZTJraXR1d2ZDUW5BR216VkxGSUJHbk1PQ2FSWGNDTjgzNDd0RVJxcVNRMG0tLXpoc2pDa2ZjamhjRFpCSDE5ZTFSRENXclFi?oc=5",
-     "source": "Time Out Worldwide",
-     "published": "2026-12-22T03:00:00+00:00",
-     "id": "cdea31dea251"
     }
    ]
   },
@@ -341,84 +342,84 @@
    "mode": "titulares",
    "items": [
     {
-     "title": "Alerta invernal en Navidad: el NWS confirma a cuánto llegarían las temperaturas y dónde caerá nieve en EE.UU.",
-     "link": "https://www.lanacion.com.ar/estados-unidos/alerta-invernal-en-navidad-el-nws-confirma-a-cuanto-llegarian-las-temperaturas-y-donde-caera-nieve-nid24122026/",
+     "title": "Los depósitos en dólares subieron en más de US$2200 millones en poco más de un mes",
+     "link": "https://www.lanacion.com.ar/economia/los-depositos-en-dolares-subieron-en-mas-de-us2200-millones-en-poco-mas-de-un-mes-nid24122026/",
      "source": "La Nación",
-     "published": "2026-12-24T08:45:00+00:00",
-     "copete": "Alerta invernal en EE.UU. para Navidad: el NWS anticipa nieve, bajas temperaturas y riesgo de tormentas severas. Conoce las zonas afectadas y el pronóstico",
-     "id": "32989ffb6b19"
+     "published": "2026-12-24T17:17:23+00:00",
+     "copete": "Superaron la barrera de los US$45.000 millones y están en niveles similares a los de finales del 2001",
+     "id": "6711d615e328"
     },
     {
-     "title": "Por qué Jesús tuvo éxito, mientras que otros mesías de su época se quedaron en el camino",
-     "link": "https://www.lanacion.com.ar/el-mundo/por-que-jesus-tuvo-exito-mientras-que-otros-mesias-de-su-epoca-se-quedaron-en-el-camino-nid24122026/",
-     "source": "La Nación",
-     "published": "2026-12-24T08:42:00+00:00",
-     "copete": "La Judea bajo dominio romano resultó un escenario fértil para diversos líderes espirituales; sin embargo, solo el mensaje de Cristo logró trascender las fronteras regionales para transformarse en una religión global",
-     "id": "190cb5559766"
-    },
-    {
-     "title": "Un adolescente de 13 años robó una moto y lo atraparon tiempo después en un descampado de La Plata",
-     "link": "https://www.infobae.com/sociedad/policiales/2026/12/24/un-adolescente-de-13-anos-robo-una-moto-y-lo-atraparon-tiempo-despues-en-un-descampado-de-la-plata/",
+     "title": "OpenAI prepara espacios para probar y comprar el dispositivo que diseña junto a Jony Ive, exApple",
+     "link": "https://www.infobae.com/tecno/2026/12/24/openai-prepara-espacios-para-probar-y-comprar-el-dispositivo-que-disena-junto-a-jony-ive-exapple/",
      "source": "Infobae",
-     "published": "2026-12-24T08:23:15+00:00",
-     "copete": "Una cámara registró la sustracción de una motocicleta en Arturo Seguí. El procedimiento se inició tras la denuncia de una vecina de 26 años",
-     "id": "60f4ec0b7976"
+     "published": "2026-12-24T17:17:12+00:00",
+     "copete": "Las ofertas de empleo no aclaran si serán tiendas propias o módulos en comercios ajenos, mientras la compañía enfrenta una demanda de Apple y la ventaja de Meta",
+     "id": "530e3f0c9fc5"
     },
     {
-     "title": "Se percibe sismo de magnitud 4 en la ciudad de Cuya este jueves 24 de diciembre",
-     "link": "https://www.infobae.com/noticias/2026/12/24/se-percibe-sismo-de-magnitud-4-en-la-ciudad-de-cuya-este-jueves-24-de-diciembre/",
+     "title": "Subsidios al transporte: 24 empresas de colectivos deberán devolver $6.096 millones que cobraron de más",
+     "link": "https://www.infobae.com/economia/2026/12/24/subsidios-al-transporte-24-empresas-de-colectivos-deberan-devolver-6096-millones-que-cobraron-de-mas/",
      "source": "Infobae",
-     "published": "2026-12-24T08:16:06+00:00",
-     "copete": "Chile es uno de los países con más actividad sísmica del mundo, por lo que es importante estar preparado ante cualquier movimiento telúrico",
-     "id": "1ddf8b781967"
+     "published": "2026-12-24T17:16:17+00:00",
+     "copete": "Dos resoluciones publicadas en el Boletín Oficial identifican a las empresas con rendiciones rechazadas o parcialmente aprobadas; actualizado por IPC, el reclamo superaría los $28.000 millones",
+     "id": "7058684c52e1"
     },
     {
-     "title": "Las mejores 200 frases para desear Feliz Navidad por WhatsApp e Instagram",
-     "link": "https://www.lanacion.com.ar/lifestyle/las-mejores-200-frases-para-desear-feliz-navidad-por-whatsapp-e-instagram-nid24122026/",
-     "source": "La Nación",
-     "published": "2026-12-24T08:01:00+00:00",
-     "copete": "Stories, publicaciones, memes o mensajes por aplicación son algunos de los formatos disponibles para saludar a los seres queridos durante las Fiestas",
-     "id": "cacc35ca5cd0"
-    },
-    {
-     "title": "Síndrome del Grinch: por qué algunas personas rechazan la Navidad y cuáles son los síntomas más comunes",
-     "link": "https://www.lanacion.com.ar/sociedad/sindrome-del-grinch-por-que-algunas-personas-rechazan-la-navidad-y-cuales-son-los-sintomas-mas-nid24122026/",
-     "source": "La Nación",
-     "published": "2026-12-24T08:00:00+00:00",
-     "copete": "La psicóloga Beatriz Goldberg analizó en LN+ las causas detrás del malestar emocional y el rechazo a los festejos de fin de año; propuso herramientas para enfrentar esa melancolía y saber gestionar el “peso de los balances” de diciembre",
-     "id": "40b98c9c0a3a"
-    },
-    {
-     "title": "La investigación por una brutal golpiza a un adolescente en Córdoba derivó en la detención de una mujer por narcotráfico",
-     "link": "https://www.infobae.com/sociedad/policiales/2026/12/24/la-investigacion-por-una-brutal-golpiza-a-un-adolescente-en-cordoba-derivo-en-la-detencion-de-una-mujer-por-narcotrafico/",
+     "title": "Control de PS6 anticiparía las acciones del jugador antes de que oprima un botón",
+     "link": "https://www.infobae.com/tecno/2026/12/24/control-de-ps6-anticiparia-las-acciones-del-jugador-antes-de-que-oprima-un-boton/",
      "source": "Infobae",
-     "published": "2026-12-24T07:45:25+00:00",
-     "copete": "Santiago Herrero recibió un botellazo que lo dejó doce días en coma. Durante la pesquisa se abrió una causa por narcotráfico contra una mujer, tía de uno de los acusados por el ataque",
-     "id": "f211f1324541"
+     "published": "2026-12-24T17:15:00+00:00",
+     "copete": "El mecanismo combina un imán en la tecla, un sensor magnético en la placa y un modelo de aprendizaje automático",
+     "id": "9ebd8eed314a"
     },
     {
-     "title": "A los 22 años creó una empresa de alquiler de cabras y transformó el pastoreo en un lucrativo negocio para prevenir incendios forestales",
-     "link": "https://www.clarin.com/estados-unidos/22-anos-creo-empresa-alquiler-cabras-transformo-pastoreo-lucrativo-negocio-prevenir-incendios-forestales_0_axVNFyH7ha.html",
+     "title": "El costo real del Tesla Cybercab: cuánto terminas pagando en 5 años con la suscripción de 299 dólares al mes",
+     "link": "https://www.infobae.com/tecno/2026/12/24/el-costo-real-del-tesla-cybercab-cuanto-terminas-pagando-en-5-anos-con-la-suscripcion-de-299-dolares-al-mes/",
+     "source": "Infobae",
+     "published": "2026-12-24T17:13:58+00:00",
+     "copete": "Este carro solo mestá habilitado para circular como robotaxi en las zonas que Tesla autoriza para ese servicio, ya que el modelo carece de volante y pedales",
+     "id": "bbd6a30c03e4"
+    },
+    {
+     "title": "Por dónde está Papá Noel EN VIVO: horarios, cuándo llega y el camino en Nochebuena según Santa Tracker",
+     "link": "https://www.lanacion.com.ar/sociedad/por-donde-esta-papa-noel-en-vivo-horarios-cuando-llega-y-el-camino-en-nochebuena-segun-santa-tracker-nid24122026/",
+     "source": "La Nación",
+     "published": "2026-12-24T17:12:59+00:00",
+     "copete": "La iniciativa comenzó en 2004 y acaparó la atención de grandes y chicos; seguí en directo su recorrido",
+     "id": "f974af464173"
+    },
+    {
+     "title": "Un vuelo de United quedó demorado 21 horas en Tel Aviv porque un pasajero se negó a poner el celular en modo avión",
+     "link": "https://www.lanacion.com.ar/el-mundo/un-vuelo-de-united-quedo-demorado-21-horas-en-tel-aviv-porque-un-pasajero-se-nego-a-poner-el-celular-nid24122026/",
+     "source": "La Nación",
+     "published": "2026-12-24T17:06:27+00:00",
+     "copete": "El Boeing 787-9, que estaba completo y ya había comenzado a carretear hacia la pista, tuvo que regresar a la puerta de embarque para retirar al pasajero",
+     "id": "b171355becdc"
+    },
+    {
+     "title": "Javier Milei y sus medidas, en vivo: “El realineamiento con EE.UU. va a provocar que recuperemos las Malvinas”, dijo el Presidente",
+     "link": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-las-repercusiones-de-todo-el-arco-politico-sobre-la-entrevista-nid24122026/",
+     "source": "La Nación",
+     "published": "2026-12-24T17:02:40+00:00",
+     "copete": "El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios",
+     "id": "cedde790378f"
+    },
+    {
+     "title": "Lubrax factura 517 millones de dólares gracias a alianzas con montadoras en Latinoamérica",
+     "link": "https://www.clarin.com/informacion-general/lubrax-factura-517-millones-dolares-gracias-alianzas-montadoras-latinoamerica_0_BGSR7UA7zq.html",
      "source": "Clarín",
-     "published": "2026-12-24T07:44:03+00:00",
-     "copete": "Aunque la compañía no consiguió inversores en el programa \"Shark Tank\", amplió sus operaciones y llegó a trabajar con municipios, empresas y organismos públicos.",
-     "id": "7c19f21aa7ba"
+     "published": "2026-12-24T16:50:26+00:00",
+     "copete": "La marca de lubricantes tuvo un 14,5% más de ingresos que en 2025. Fue clave el volumen comercializado a las automotrices.",
+     "id": "8b9d7bce3cf6"
     },
     {
-     "title": "Atacó con una maza a su compañero de trabajo en Mendoza tras una discusión y fue detenido",
-     "link": "https://www.infobae.com/sociedad/policiales/2026/12/24/ataco-con-una-maza-a-su-companero-de-trabajo-en-mendoza-tras-una-discusion-y-fue-detenido/",
-     "source": "Infobae",
-     "published": "2026-12-24T07:38:25+00:00",
-     "copete": "El episodio ocurrió cerca de las 15:30 en General Paz y Paunero de la localidad de San Rafael, donde la Policía secuestró un objeto contundente y otros elementos vinculados al caso",
-     "id": "285aaa3f91d9"
-    },
-    {
-     "title": "Norma Duval, vedette de 70 años, revela sus tradiciones navideñas: \"Cada Navidad preparo el caldo que me enseñaron mi madre y mi abuela\"",
-     "link": "https://www.clarin.com/internacional/norma-duval-vedette-70-anos-revela-tradiciones-navidenas-navidad-preparo-caldo-ensenaron-madre-abuela_0_i59KGjSIGN.html",
+     "title": "Insólito accidente en Palermo: una pileta cayó desde un tercer piso de un edificio e hirió en la cabeza a un vecino",
+     "link": "https://www.clarin.com/ciudades/insolito-accidente-palermo-pileta-cayo-tercer-piso-edificio-hirio-cabeza-vecino_0_qsqO2tQKNN.html",
      "source": "Clarín",
-     "published": "2026-12-24T07:38:03+00:00",
-     "copete": "La artista mantiene una costumbre familiar heredada y prepara un menú clásico para compartir durante las fiestas. Aunque no come carne, cocina solomillo para sus seres queridos y acompaña la mesa con mariscos, salmón y otros aperitivos.",
-     "id": "3ef4377dd424"
+     "published": "2026-12-24T16:48:06+00:00",
+     "copete": "La estructura de fibra de vidrio se desprendió de un sistema de sogas y roldanas mientras la bajaban en Costa Rica y Dorrego. La víctima, de 60 años, recibió el impacto directo en la cabeza desde más de seis metros de altura y el SAME la…",
+     "id": "ccc7d54d2835"
     }
    ]
   },
@@ -428,68 +429,68 @@
    "mode": "titulares",
    "items": [
     {
-     "title": "La primera renovación en 600 años de la Gruta de la Natividad, el lugar donde se cree que nació Jesús",
-     "link": "https://www.bbc.com/mundo/articles/cj2006kgvg1qo?at_medium=RSS&at_campaign=rss",
+     "title": "El \"detective\" Dumbledore y lugares nunca antes vistos de Hogwarts: qué sorpresas trae la nueva serie de Harry Potter",
+     "link": "https://www.bbc.com/mundo/articles/c615ejvw1x05o?at_medium=RSS&at_campaign=rss",
      "source": "BBC Mundo",
-     "published": "2026-12-24T08:33:33+00:00",
-     "copete": "Se prevé que las obras de restauración en uno de los lugares más sagrados del cristianismo finalicen a mediados de 2027.",
-     "id": "bc6f607fae7e"
+     "published": "2026-12-24T15:43:56+00:00",
+     "copete": "Los dos primeros capítulos de la nueva versión de la saga se estrenarán el día de Navidad.",
+     "id": "3ae1278b0506"
     },
     {
-     "title": "Qué es la Cámara de los Lores y por qué el gobierno de Reino Unido quiere abolirla tras casi 7 siglos de historia",
-     "link": "https://www.bbc.com/mundo/articles/cm4ggd4wll0go?at_medium=RSS&at_campaign=rss",
+     "title": "Al menos 27 muertos y medio centenar de heridos en un atentado suicida durante un funeral en Pakistán",
+     "link": "https://elpais.com/internacional/2026-12-24/varios-muertos-en-un-atentado-suicida-durante-un-funeral-en-pakistan.html",
+     "source": "El País Internacional",
+     "published": "2026-12-24T14:50:42+00:00",
+     "copete": "La explosión se ha producido en la zona fronteriza con Afganistán, escenario de una escalada entre ambos países en los últimos meses",
+     "id": "1934a5ea58e2"
+    },
+    {
+     "title": "La tregua avanza en Ucrania pese a las violaciones denunciadas por Kiev y Moscú",
+     "link": "https://elpais.com/internacional/2026-12-24/la-tregua-avanza-en-ucrania-pese-a-las-violaciones-denunciadas-por-kiev-y-moscu.html",
+     "source": "El País Internacional",
+     "published": "2026-12-24T13:46:59+00:00",
+     "copete": "Zelenski acusa a Moscú de causar varios muertos y del uso de drones, artillería y armas ligeras, aunque no considera que se haya roto el alto el fuego. Moscú habla de 346 infracciones por parte ucrania",
+     "id": "c32aa9a98ce4"
+    },
+    {
+     "title": "\"Quizá celebremos que estamos vivos\": la Navidad en La Guaira, la zona devastada por dos terremotos en Venezuela",
+     "link": "https://www.bbc.com/mundo/articles/cqp833lknnkmo?at_medium=RSS&at_campaign=rss",
      "source": "BBC Mundo",
-     "published": "2026-12-24T04:43:24+00:00",
-     "copete": "Sobrevivió a una revolución y vio salir a sus aristócratas hereditarios. Ahora, la pregunta de quién debe hacer las leyes en una democracia la pone otra vez contra las cuerdas",
-     "id": "ae81b2daf724"
+     "published": "2026-12-24T13:06:52+00:00",
+     "copete": "BBC Mundo visita La Guaira seis meses después de los devastadores terremotos que dejaron miles de muertos. En algunas zonas, todavía se recuperan cuerpos de los escombros.",
+     "id": "c35deafd87fb"
     },
     {
-     "title": "La creciente amenaza rusa plantea a Polonia el dilema de cómo responder",
-     "link": "https://elpais.com/internacional/2026-12-24/la-creciente-amenaza-rusa-plantea-a-polonia-el-dilema-de-como-responder.html",
+     "title": "La alemana AfD coloca en un alto cargo a un condenado por atropellar a un manifestante de izquierdas",
+     "link": "https://elpais.com/internacional/2026-12-24/la-alemana-afd-coloca-en-un-alto-cargo-a-un-condenado-por-atropellar-a-un-manifestante-de-izquierdas.html",
      "source": "El País Internacional",
-     "published": "2026-12-24T04:30:01+00:00",
-     "copete": "El temor a que se produzcan víctimas mortales aviva el debate sobre las medidas disuasorias y los límites de la defensa antiaérea de la OTAN",
-     "id": "feed687d133e"
+     "published": "2026-12-24T12:44:51+00:00",
+     "copete": "El nuevo Gobierno de Sajonia-Anhalt anuncia que revisará la calificación del partido como “extrema derecha” y quiere devolver el permiso de armas a sus militantes",
+     "id": "cbd6203126ae"
     },
     {
-     "title": "Explosión en la fábrica de TNT en Serbia: qué se sabe hasta ahora",
-     "link": "https://elpais.com/internacional/2026-12-24/explosion-en-la-fabrica-de-tnt-en-serbia-que-se-sabe-hasta-ahora.html",
-     "source": "El País Internacional",
-     "published": "2026-12-24T04:30:01+00:00",
-     "copete": "Los servicios de inteligencia de EE UU apuntan a una operación de Rusia, según ‘The New York Times’, pero la Fiscalía serbia todavía no descarta que se trate de una negligencia industrial",
-     "id": "c15384e7eb3b"
-    },
-    {
-     "title": "Gabriel Romanelli, párroco de Gaza: “No hay horizonte de esperanza en la Franja”",
-     "link": "https://elpais.com/internacional/2026-12-24/gabriel-romanelli-parroco-de-gaza-no-hay-horizonte-de-esperanza-en-gaza.html",
-     "source": "El País Internacional",
-     "published": "2026-12-24T04:30:01+00:00",
-     "copete": "Los 500 cristianos que quedan en la Franja se preparan para celebrar su cuarta Navidad en medio de las ruinas y la incertidumbre",
-     "id": "e48cae696b1a"
-    },
-    {
-     "title": "El 75% de los países del mundo permite que se hable más de una lengua oficial en el Parlamento",
-     "link": "https://elpais.com/internacional/2026-12-24/el-75-de-los-paises-en-mundo-permite-que-se-hable-mas-de-una-lengua-oficial-en-el-parlamento.html",
-     "source": "El País Internacional",
-     "published": "2026-12-24T04:30:01+00:00",
-     "copete": "En la Cámara baja de la India se traducen simultáneamente 22 idiomas y en Nueva Zelanda se utilizan el inglés y el maorí",
-     "id": "e20fea266d43"
-    },
-    {
-     "title": "Quién es Catherine Pollard, nombrada líder interina de la ONU ante el insólito bloqueo para elegir el cargo al que aspira América Latina",
-     "link": "https://www.bbc.com/mundo/articles/cm4ggxw0n3gko?at_medium=RSS&at_campaign=rss",
+     "title": "El \"divorcio del siglo\" en Corea del Sur llega a su fin tras la confirmación judicial de un acuerdo de US$700 millones",
+     "link": "https://www.bbc.com/mundo/articles/cqz00m8npv77o?at_medium=RSS&at_campaign=rss",
      "source": "BBC Mundo",
-     "published": "2026-12-24T01:01:49+00:00",
-     "copete": "Por primera vez una mujer es nombrada secretaria general (si bien interina) de Naciones Unidas, mientras sigue el pulso por elegir un sucesor pleno de António Guterres.",
-     "id": "288608074b7b"
+     "published": "2026-12-24T12:28:58+00:00",
+     "copete": "El fallo pone fin a la batalla legal de nueve años que el presidente del Grupo SK mantenía con su exesposa.",
+     "id": "7fd2d6f09d09"
     },
     {
-     "title": "\"Es una catástrofe ambiental sin precedentes en Chile\": la dimensión de la crisis por el vertido de metales en el río Mapocho",
-     "link": "https://www.bbc.com/mundo/articles/c65yy5nexkxpo?at_medium=RSS&at_campaign=rss",
+     "title": "Francisco de Asís, el santo que quiso recrear la primera Navidad y terminó inventando el pesebre",
+     "link": "https://www.bbc.com/mundo/articles/crgqq2d7k7edo?at_medium=RSS&at_campaign=rss",
      "source": "BBC Mundo",
-     "published": "2026-12-24T00:21:41+00:00",
-     "copete": "Para Eduardo Leiva, profesor de la Pontificia Universidad Católica de Chile, la restauración ecológica en el cauce del río puede tardar años",
-     "id": "5890a448400d"
+     "published": "2026-12-24T11:08:33+00:00",
+     "copete": "Según los expertos, la intención del santo no era crear un adorno, sino celebrar la misa de Nochebuena de una forma distinta.",
+     "id": "0c35ce11acc5"
+    },
+    {
+     "title": "La cifra oficial de muertos por las inundaciones de agosto en Nepal asciende a 4.568, tras declarar fallecidos a cientos de desaparecidos",
+     "link": "https://elpais.com/internacional/2026-12-24/la-cifra-oficial-de-muertos-por-las-inundaciones-de-agosto-en-nepal-supera-los-4500-tras-declarar-fallecidos-a-cientos-de-desaparecidos.html",
+     "source": "El País Internacional",
+     "published": "2026-12-24T11:03:48+00:00",
+     "copete": "El certificado de defunción es esencial para que las familias accedan a las ayudas gubernamentales e indemnizaciones por la mayor catástrofe del país en una década",
+     "id": "9d5232ca8f95"
     }
    ]
   }
@@ -506,8 +507,8 @@
    "error": "HTTP Error 429: Too Many Requests"
   },
   {
-   "section": "oncologia",
-   "feed": "NEJM Oncología (PubMed)",
+   "section": "moda",
+   "feed": "Moda (Google News)",
    "error": "HTTP Error 429: Too Many Requests"
   }
  ]
