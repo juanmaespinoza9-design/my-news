@@ -1,93 +1,71 @@
 {
-  "generated_at": "2026-12-23T22:10:46Z",
+  "generated_at": "2026-12-24T10:09:05Z",
   "summaries": {
+    "151ce186ec15": {
+      "resumen": "OncLive repasa, en formato de panel de expertos, cómo se usan en la práctica clínica las distintas técnicas para detectar alteraciones del gen MET: inmunohistoquímica (IHC), hibridación fluorescente in situ (FISH) y secuenciación de próxima generación (NGS). Vale la pena mirarlo porque elegir bien el método de testeo es clave para identificar candidatos a terapias dirigidas contra MET.",
+      "destacado": false
+    },
+    "db54611f9b24": {
+      "resumen": "OncLive entrevista a un especialista sobre los datos de HER2-CR (respuesta completa en tumores con sobreexpresión de HER2, el receptor 2 del factor de crecimiento epidérmico humano) y el rol clínico del ctDNA (ADN tumoral circulante) en el cáncer de mama metastásico HER2 positivo. Vale la pena mirarlo porque el ctDNA se perfila como herramienta para monitorear respuesta y resistencia sin biopsias repetidas.",
+      "destacado": false
+    },
+    "f087515113d4": {
+      "resumen": "Panel de expertos de OncLive sobre informes integrados de biomarcadores moleculares, las limitaciones de los distintos ensayos diagnósticos y la frecuencia de variante alélica (VAF, la proporción de copias de ADN con una mutación respecto del total). Vale la pena mirarlo porque interpretar bien estos datos es central para decidir terapias dirigidas.",
+      "destacado": false
+    },
     "227e02b6f264": {
       "resumen": "The ASCO Post entrevista a la hematóloga Jennifer A. Woyach sobre el uso de esquemas que incluyen ibrutinib (un inhibidor de la tirosina quinasa de Bruton, BTK) en pacientes mayores sin tratamiento previo de leucemia linfocítica crónica (LLC). Vale la pena mirarlo porque resume, de primera mano, cómo rinden estos esquemas en la población de mayor edad, la más frecuente en esta enfermedad.",
       "destacado": false,
       "analisis": "Diseño: Entrevista en video de The ASCO Post a la Dra. Jennifer A. Woyach, probablemente comentando resultados de un ensayo clínico sobre esquemas con ibrutinib; el título no precisa el nombre del estudio, su aleatorización, cegamiento ni número de centros o pacientes.\nPoblación: Pacientes de edad avanzada sin tratamiento previo de leucemia linfocítica crónica (LLC).\nIntervención: Esquemas que incluyen ibrutinib (inhibidor de la tirosina quinasa de Bruton, BTK), posiblemente combinado con otros agentes; no se especifica el comparador.\nResultados: No hay cifras disponibles a partir del título ni se pudo acceder a un abstract, por tratarse de una entrevista en video y no de una publicación indexada en PubMed.\nLimitaciones: Sin más detalle no puede precisarse el ensayo de origen, el tamaño de la población ni los resultados concretos de eficacia o seguridad.\nMensaje: Refuerza el rol de los esquemas con ibrutinib como opción de primera línea en pacientes mayores con LLC, un grupo etario donde la tolerancia al tratamiento es un factor central de la decisión terapéutica.\nNota: análisis sin acceso al abstract."
-    },
-    "2549547f2afe": {
-      "resumen": "Ladevi repasa un ranking armado por turistas extranjeros sobre los restaurantes de Buenos Aires, que dejó a Puerto Madero en el último lugar."
-    },
-    "2f16a94c5b51": {
-      "resumen": "JUPITER-02 es un ensayo clínico de fase III que evaluó toripalimab (un inhibidor de PD-1, la proteína de muerte celular programada 1 que ayuda a reactivar la respuesta inmune contra el tumor) sumado a quimioterapia como primera línea en el carcinoma nasofaríngeo recurrente o metastásico. Esta publicación del Journal of Clinical Oncology (JCO) presenta el seguimiento a seis años de supervivencia y calidad de vida. Vale la pena mirarlo porque los datos de supervivencia a tan largo plazo son poco frecuentes en inmunoterapia para este tumor.",
-      "destacado": true,
-      "analisis": "Diseño: Ensayo clínico fase III, aleatorizado (JUPITER-02), con un nuevo reporte de seguimiento a seis años centrado en supervivencia y calidad de vida; el título no precisa el cegamiento ni el número de centros o de pacientes de este análisis de seguimiento.\nPoblación: Pacientes con carcinoma nasofaríngeo recurrente o metastásico tratados en primera línea.\nIntervención: Toripalimab (inhibidor de PD-1, la proteína de muerte celular programada 1) sumado a quimioterapia, frente al comparador original del estudio (quimioterapia más placebo).\nResultados: No se dispone de cifras (supervivencia global, razón de riesgo, intervalos de confianza) a partir del título; no se pudo acceder al abstract por una restricción de red en esta corrida.\nLimitaciones: Sin el abstract no puede precisarse la magnitud del beneficio a largo plazo, la proporción de pacientes con seguimiento completo a los seis años ni los resultados específicos de calidad de vida.\nMensaje: Un seguimiento a seis años en carcinoma nasofaríngeo avanzado aporta datos de durabilidad poco habituales en inmunoterapia para este tumor, relevantes para sostener a toripalimab más quimioterapia como estándar de primera línea.\nNota: análisis sin acceso al abstract."
     },
     "316d04e57694": {
       "resumen": "El hematólogo Nirav Shah analiza el uso de terapia CAR-T (células T con receptor de antígeno quimérico) dirigida en tándem contra los antígenos CD20 y CD19 para el linfoma de células del manto recaído o refractario. Vale la pena mirarlo porque plantea una estrategia para ampliar la respuesta en pacientes que ya fallaron a otros tratamientos.",
       "destacado": false,
       "analisis": "Diseño: Entrevista en video de The ASCO Post al hematólogo Nirav N. Shah, probablemente comentando un estudio sobre terapia CAR-T en tándem; el título no precisa aleatorización, cegamiento, ni número de centros o pacientes.\nPoblación: Pacientes con linfoma de células del manto recaído o refractario a tratamientos previos.\nIntervención: Terapia con células T con receptor de antígeno quimérico (CAR-T) dirigida simultáneamente (en tándem) contra los antígenos CD20 y CD19; no se especifica comparador.\nResultados: No hay cifras disponibles a partir del título ni se pudo acceder a un abstract, por tratarse de una entrevista en video y no de una publicación indexada en PubMed.\nLimitaciones: Sin más detalle no puede precisarse el ensayo de origen, el tamaño de la población ni los resultados concretos de respuesta o toxicidad (por ejemplo, el síndrome de liberación de citoquinas).\nMensaje: Plantea una estrategia para ampliar la respuesta y reducir las recaídas por pérdida de antígeno en pacientes ya refractarios a terapias previas, incluido CAR-T simple.\nNota: análisis sin acceso al abstract."
     },
+    "36ffe5da35d0": {
+      "resumen": "The ASCO Post entrevista a la hematóloga Jennifer A. Woyach sobre los resultados del estudio Alliance A041702, un ensayo clínico cooperativo en pacientes mayores con leucemia linfocítica crónica (LLC) sin tratamiento previo. Vale la pena mirarlo porque compara esquemas de primera línea, incluidos los que incorporan inhibidores de la tirosina quinasa de Bruton (BTK), en la población de mayor edad.",
+      "destacado": false,
+      "analisis": "Diseño: Ensayo clínico cooperativo (Alliance A041702), según el título con comparación de brazos; no se precisa aleatorización, cegamiento, número de centros ni de pacientes.\nPoblación: Pacientes de edad avanzada sin tratamiento previo de leucemia linfocítica crónica (LLC).\nIntervención: Esquemas de primera línea que, en estudios de este tipo del grupo cooperativo Alliance, suelen incluir inhibidores de la tirosina quinasa de Bruton (BTK) solos o combinados frente a quimioinmunoterapia; el título no detalla los brazos exactos.\nResultados: No hay cifras disponibles a partir del título ni se pudo acceder al abstract por una restricción de red en esta corrida.\nLimitaciones: Sin el artículo no puede confirmarse el diseño exacto de los brazos, el tamaño muestral ni los resultados de eficacia o toxicidad.\nMensaje: Aporta evidencia específica para la población de edad avanzada con LLC, donde la tolerancia al tratamiento condiciona fuertemente la elección terapéutica.\nNota: análisis sin acceso al abstract."
+    },
     "6bdaf4535b76": {
       "resumen": "Un artículo de opinión en el Journal of Clinical Oncology (JCO) discute si, tras una buena respuesta a la terapia neoadyuvante (el tratamiento sistémico previo a la cirugía), se puede directamente omitir la cirugía en cáncer de mama. Vale la pena seguirlo porque es uno de los debates más activos sobre desescalar tratamientos sin perder eficacia.",
       "destacado": false
     },
-    "6e464298643f": {
-      "resumen": "Un recorrido por los restaurantes italianos que están renovando la escena gastronómica porteña."
+    "d587dbb8db9b": {
+      "resumen": "Relato narrativo publicado en el Journal of Clinical Oncology (JCO) sobre un caso en el que un paciente derivado por sospecha de cáncer terminó sin ese diagnóstico. Aporta una reflexión sobre la incertidumbre diagnóstica y el impacto psicológico de la sospecha oncológica.",
+      "destacado": false
     },
     "75ab06d57d11": {
       "resumen": "Estudio publicado en el Journal of Clinical Oncology (JCO) que evalúa cómo el ancho del margen quirúrgico se asocia con la necesidad de reoperación (re-excisión) en el carcinoma ductal in situ (una forma no invasiva de cáncer de mama). Importa porque puede ayudar a definir qué margen es suficiente para evitar cirugías repetidas.",
       "destacado": false,
       "analisis": "Diseño: Estudio retrospectivo; sin acceso al abstract no se puede precisar aleatorización, cegamiento ni número de centros o pacientes.\nPoblación: Pacientes con carcinoma ductal in situ (CDIS) tratadas con cirugía conservadora.\nIntervención: Evaluación del ancho del margen quirúrgico obtenido en la cirugía y su relación con la decisión de re-excisión.\nResultados: No disponibles sin el abstract.\nLimitaciones: Probable diseño retrospectivo y variabilidad entre centros en los criterios de margen considerado adecuado.\nMensaje: Podría aportar evidencia para ajustar el margen mínimo aceptable en CDIS y reducir reoperaciones innecesarias, a confirmar con el artículo completo.\nNota: análisis sin acceso al abstract."
     },
-    "cd42dbe364f4": {
-      "resumen": "Página|12 propone una agenda de actividades con onda LGBTIQ para hacer este fin de semana en Buenos Aires."
-    },
-    "cdea31dea251": {
-      "resumen": "Time Out repasa la agenda de recitales del verano 2027 en Buenos Aires y Mar del Plata, con una temporada a pura música."
-    },
-    "d1fbc0eb8a4f": {
-      "resumen": "La Nación recomienda diez restaurantes porteños abiertos el 25 de diciembre y el 1 de enero para salir a comer en los feriados de las fiestas."
-    },
-    "d587dbb8db9b": {
-      "resumen": "Relato narrativo publicado en el Journal of Clinical Oncology (JCO) sobre un caso en el que un paciente derivado por sospecha de cáncer terminó sin ese diagnóstico. Aporta una reflexión sobre la incertidumbre diagnóstica y el impacto psicológico de la sospecha oncológica.",
-      "destacado": false
-    },
-    "f0e23f9f668f": {
-      "resumen": "Buenos Aires Secreta arma una lista de planes gratuitos para hacer el fin de semana después de Navidad."
-    },
-    "d1cd2fa21d37": {
-      "resumen": "OncLive repasa los resultados del estudio SAFFRON, un ensayo clínico de fase III que evalúa la combinación de savolitinib (un inhibidor del receptor MET) más osimertinib (un inhibidor de la tirosina quinasa del receptor del factor de crecimiento epidérmico, EGFR) en pacientes con cáncer de pulmón de células no pequeñas con mutación de EGFR que progresaron por amplificación de MET. Vale la pena mirarlo porque esa amplificación es una de las causas más frecuentes de resistencia a los inhibidores de EGFR de tercera generación.",
-      "destacado": false,
-      "analisis": "Diseño: Ensayo clínico de fase III (SAFFRON); el título no precisa aleatorización, cegamiento, número de centros ni de pacientes.\nPoblación: Pacientes con cáncer de pulmón de células no pequeñas (CPCNP) con mutación de EGFR y amplificación de MET, progresados a un inhibidor de EGFR previo (como osimertinib).\nIntervención: Savolitinib (inhibidor de MET) combinado con osimertinib (inhibidor de EGFR); no se especifica el comparador a partir del título.\nResultados: No se dispone de cifras de eficacia (supervivencia libre de progresión, razones de riesgo, intervalos de confianza) a partir del título; no se pudo acceder al abstract por una restricción de red en esta corrida.\nLimitaciones: Sin el artículo completo no puede confirmarse el comparador exacto, el tamaño muestral ni la magnitud del beneficio reportado.\nMensaje: Si se confirma el beneficio, esta combinación podría convertirse en una opción dirigida para la resistencia por amplificación de MET, evitando pasar directamente a quimioterapia.\nNota: análisis sin acceso al abstract."
-    },
-    "151ce186ec15": {
-      "resumen": "OncLive repasa, en formato de panel de expertos, cómo se usan en la práctica clínica las distintas técnicas para detectar alteraciones del gen MET: inmunohistoquímica (IHC), hibridación fluorescente in situ (FISH) y secuenciación de próxima generación (NGS). Vale la pena mirarlo porque elegir bien el método de testeo es clave para identificar candidatos a terapias dirigidas contra MET.",
-      "destacado": false
-    },
-    "17f92fd5fdd3": {
-      "resumen": "OncLive aborda, en un panel de expertos, la tendencia a usar los inhibidores de RAS (una familia de proteínas clave en la señalización que impulsa el crecimiento tumoral) en etapas más tempranas del tratamiento oncológico, en lugar de reservarlos para líneas avanzadas. Vale la pena seguirlo porque podría cambiar el momento en que estos fármacos se incorporan al esquema terapéutico.",
-      "destacado": false
-    },
-    "36ffe5da35d0": {
-      "resumen": "The ASCO Post entrevista a la hematóloga Jennifer A. Woyach sobre los resultados del estudio Alliance A041702, un ensayo clínico cooperativo en pacientes mayores con leucemia linfocítica crónica (LLC) sin tratamiento previo. Vale la pena mirarlo porque compara esquemas de primera línea, incluidos los que incorporan inhibidores de la tirosina quinasa de Bruton (BTK), en la población de mayor edad.",
-      "destacado": false,
-      "analisis": "Diseño: Ensayo clínico cooperativo (Alliance A041702), según el título con comparación de brazos; no se precisa aleatorización, cegamiento, número de centros ni de pacientes.\nPoblación: Pacientes de edad avanzada sin tratamiento previo de leucemia linfocítica crónica (LLC).\nIntervención: Esquemas de primera línea que, en estudios de este tipo del grupo cooperativo Alliance, suelen incluir inhibidores de la tirosina quinasa de Bruton (BTK) solos o combinados frente a quimioinmunoterapia; el título no detalla los brazos exactos.\nResultados: No hay cifras disponibles a partir del título ni se pudo acceder al abstract por una restricción de red en esta corrida.\nLimitaciones: Sin el artículo no puede confirmarse el diseño exacto de los brazos, el tamaño muestral ni los resultados de eficacia o toxicidad.\nMensaje: Aporta evidencia específica para la población de edad avanzada con LLC, donde la tolerancia al tratamiento condiciona fuertemente la elección terapéutica.\nNota: análisis sin acceso al abstract."
+    "2f16a94c5b51": {
+      "resumen": "JUPITER-02 es un ensayo clínico de fase III que evaluó toripalimab (un inhibidor de PD-1, la proteína de muerte celular programada 1 que ayuda a reactivar la respuesta inmune contra el tumor) sumado a quimioterapia como primera línea en el carcinoma nasofaríngeo recurrente o metastásico. Esta publicación del Journal of Clinical Oncology (JCO) presenta el seguimiento a seis años de supervivencia y calidad de vida. Vale la pena mirarlo porque los datos de supervivencia a tan largo plazo son poco frecuentes en inmunoterapia para este tumor.",
+      "destacado": true,
+      "analisis": "Diseño: Ensayo clínico fase III, aleatorizado (JUPITER-02), con un nuevo reporte de seguimiento a seis años centrado en supervivencia y calidad de vida; el título no precisa el cegamiento ni el número de centros o de pacientes de este análisis de seguimiento.\nPoblación: Pacientes con carcinoma nasofaríngeo recurrente o metastásico tratados en primera línea.\nIntervención: Toripalimab (inhibidor de PD-1, la proteína de muerte celular programada 1) sumado a quimioterapia, frente al comparador original del estudio (quimioterapia más placebo).\nResultados: No se dispone de cifras (supervivencia global, razón de riesgo, intervalos de confianza) a partir del título; no se pudo acceder al abstract por una restricción de red en esta corrida.\nLimitaciones: Sin el abstract no puede precisarse la magnitud del beneficio a largo plazo, la proporción de pacientes con seguimiento completo a los seis años ni los resultados específicos de calidad de vida.\nMensaje: Un seguimiento a seis años en carcinoma nasofaríngeo avanzado aporta datos de durabilidad poco habituales en inmunoterapia para este tumor, relevantes para sostener a toripalimab más quimioterapia como estándar de primera línea.\nNota: análisis sin acceso al abstract."
     },
     "c5bc78fdeae8": {
       "resumen": "La marca Masu presentó su colección de moda masculina para el otoño boreal 2027."
     },
-    "c5d9ee5ec6f7": {
-      "resumen": "Lali y Miranda! contaron a Vogue qué inspiró el vestuario de su gira BOM."
+    "049b82be73c3": {
+      "resumen": "Vogue España repasa los detalles del casamiento de Tini Stoessel y Rodrigo De Paul en Buenos Aires, con un vestido de novia inspirado en Rapunzel y una puesta de cuento de hadas."
     },
-    "de68a2774736": {
-      "resumen": "La agencia Fora Travel adelantó cuáles serán los destinos de lujo más buscados en 2027."
+    "ea2aa48c96b1": {
+      "resumen": "ELLE selecciona siete versiones del corte bob que se imponen esta Navidad, con trucos para peinarlos fácil."
     },
-    "22fe1ce49a93": {
-      "resumen": "Una guía de planes para recorrer Isla Mujeres, Holbox y Bacalar sin apuro."
+    "f21ebbffc9fe": {
+      "resumen": "TN cuenta cuál es el color que reemplaza al clásico rojo y verde en la mesa navideña de este año, por ofrecer una estética más elegante y moderna."
     },
-    "93e1be86de6d": {
-      "resumen": "Una selección de regalos navideños pensados para quienes siguen las tendencias de moda."
+    "0059c27bf955": {
+      "resumen": "Dove lanzó una línea de belleza -con shampoo, desodorantes y más- inspirada en cuatro tendencias de moda que se vienen en 2027."
     },
-    "4a9a8f7f7b4c": {
-      "resumen": "Dior, Loewe y Fendi coinciden: el verde musgo será uno de los colores fuertes de 2027."
+    "555878bdfc47": {
+      "resumen": "El Espectador propone ideas rápidas y económicas para armar el look navideño reutilizando prendas que ya están en el placard."
     },
-    "5286ff8d3ab0": {
-      "resumen": "El diseñador Juan Avellaneda recomendó combinaciones de color poco habituales para los looks navideños."
-    },
-    "3c6b86f641e1": {
-      "resumen": "Un repaso por las películas imprescindibles de Clint Eastwood."
+    "0e6d63661029": {
+      "resumen": "Vogue México presenta los nuevos celulares HUAWEI Pura X Max y Pura 90s Pro Max, donde la moda y la tecnología se cruzan en el diseño."
     },
     "7897cd9b5954": {
       "resumen": "Un adelanto de las obras de teatro que se podrán ver este verano en Mar del Plata, Carlos Paz y Buenos Aires."
@@ -95,8 +73,26 @@
     "a1a04cbe80a0": {
       "resumen": "Julia Zenko repasó sus próximos shows y los proyectos teatrales que tiene en carpeta."
     },
-    "663fb79881e8": {
-      "resumen": "Martín Bossi confirmó que vuelve al Teatro Astral, con un video navideño junto a Papá Noel."
+    "d1fbc0eb8a4f": {
+      "resumen": "La Nación recomienda diez restaurantes porteños abiertos el 25 de diciembre y el 1 de enero para salir a comer en los feriados de las fiestas."
+    },
+    "cd42dbe364f4": {
+      "resumen": "Página|12 propone una agenda de actividades con onda LGBTIQ para hacer este fin de semana en Buenos Aires."
+    },
+    "2549547f2afe": {
+      "resumen": "Ladevi repasa un ranking armado por turistas extranjeros sobre los restaurantes de Buenos Aires, que dejó a Puerto Madero en el último lugar."
+    },
+    "f0e23f9f668f": {
+      "resumen": "Buenos Aires Secreta arma una lista de planes gratuitos para hacer el fin de semana después de Navidad."
+    },
+    "cdea31dea251": {
+      "resumen": "Time Out repasa la agenda de recitales del verano 2027 en Buenos Aires y Mar del Plata, con una temporada a pura música."
+    },
+    "b06ff671eae6": {
+      "resumen": "FM Alpina arma una agenda con más de 50 planes para el finde largo de Navidad en Buenos Aires y los centros turísticos, entre recitales, teatro, cine y muestras."
+    },
+    "58e2159cb63c": {
+      "resumen": "iProfesional selecciona siete restaurantes porteños para festejar Navidad, con propuestas desde los 80.000 pesos por persona."
     }
   }
 }
