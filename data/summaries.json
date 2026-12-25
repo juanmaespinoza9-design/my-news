@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-24T22:11:19Z",
+  "generated_at": "2026-12-25T10:09:41Z",
   "summaries": {
-    "151ce186ec15": {
-      "resumen": "OncLive repasa, en formato de panel de expertos, cómo se usan en la práctica clínica las distintas técnicas para detectar alteraciones del gen MET: inmunohistoquímica (IHC), hibridación fluorescente in situ (FISH) y secuenciación de próxima generación (NGS). Vale la pena mirarlo porque elegir bien el método de testeo es clave para identificar candidatos a terapias dirigidas contra MET.",
+    "44d0cfddada4": {
+      "resumen": "OncLive repasa por qué la anhidrasa carbónica IX (CA IX), una enzima que se sobreexpresa en tumores con baja oxigenación como el cáncer renal de células claras, es un blanco atractivo para el desarrollo de técnicas de imagen molecular. Vale la pena mirarlo porque este tipo de marcadores podría mejorar la detección y el seguimiento de tumores con hipoxia.",
       "destacado": false
     },
-    "db54611f9b24": {
-      "resumen": "OncLive entrevista a un especialista sobre los datos de HER2-CR (respuesta completa en tumores con sobreexpresión de HER2, el receptor 2 del factor de crecimiento epidérmico humano) y el rol clínico del ctDNA (ADN tumoral circulante) en el cáncer de mama metastásico HER2 positivo. Vale la pena mirarlo porque el ctDNA se perfila como herramienta para monitorear respuesta y resistencia sin biopsias repetidas.",
+    "1e21ac6f6f30": {
+      "resumen": "Cierre de un panel de OncLive centrado en la disponibilidad global del ctDNA (ADN tumoral circulante), la prueba de sangre que detecta fragmentos de ADN liberados por el tumor. Vale la pena mirarlo porque el acceso desigual a esta tecnología entre países condiciona su uso en la práctica oncológica cotidiana.",
       "destacado": false
     },
-    "f087515113d4": {
-      "resumen": "Panel de expertos de OncLive sobre informes integrados de biomarcadores moleculares, las limitaciones de los distintos ensayos diagnósticos y la frecuencia de variante alélica (VAF, la proporción de copias de ADN con una mutación respecto del total). Vale la pena mirarlo porque interpretar bien estos datos es central para decidir terapias dirigidas.",
+    "39d9c943d7d0": {
+      "resumen": "Segmento de OncLive con la oncóloga Kristina Fanucci, MD, MHS, quien comparte su mirada sobre un tema de la práctica clínica oncológica; el título no precisa el contenido puntual de la entrevista. Vale la pena mirarlo si te interesa escuchar la perspectiva de primera mano de quien trata pacientes día a día.",
       "destacado": false
     },
     "316d04e57694": {
@@ -25,7 +25,8 @@
     },
     "6bdaf4535b76": {
       "resumen": "Un artículo de opinión en el Journal of Clinical Oncology (JCO) discute si, tras una buena respuesta a la terapia neoadyuvante (el tratamiento sistémico previo a la cirugía), se puede directamente omitir la cirugía en cáncer de mama. Vale la pena seguirlo porque es uno de los debates más activos sobre desescalar tratamientos sin perder eficacia.",
-      "destacado": false
+      "destacado": false,
+      "analisis": "Diseño: Artículo de opinión/perspectiva publicado en el Journal of Clinical Oncology (JCO) que discute, a partir de la evidencia disponible, la posibilidad de omitir la cirugía tras una respuesta completa a la terapia neoadyuvante; no se trata de un ensayo clínico original con diseño, aleatorización ni número de pacientes propios.\nPoblación: Pacientes con cáncer de mama que logran una respuesta patológica completa (desaparición del tumor) tras el tratamiento sistémico previo a la cirugía.\nIntervención: Discute la estrategia de vigilancia activa o eliminación de la cirugía en quienes responden completamente al tratamiento neoadyuvante, frente al abordaje quirúrgico estándar.\nResultados: No aplica, por tratarse de un artículo de discusión y no haber podido acceder al abstract completo.\nLimitaciones: La dificultad para confirmar con certeza una respuesta patológica completa sin operar (riesgo de falsos negativos en biopsias de control), la falta de seguimiento a largo plazo de las estrategias de omisión quirúrgica y la variabilidad entre centros en los criterios usados.\nMensaje: Plantea un debate activo sobre hasta dónde se puede desescalar el tratamiento local sin perder control oncológico, en línea con la tendencia actual hacia abordajes menos invasivos.\nNota: análisis sin acceso al abstract."
     },
     "d587dbb8db9b": {
       "resumen": "Relato narrativo publicado en el Journal of Clinical Oncology (JCO) sobre un caso en el que un paciente derivado por sospecha de cáncer terminó sin ese diagnóstico. Aporta una reflexión sobre la incertidumbre diagnóstica y el impacto psicológico de la sospecha oncológica.",
@@ -41,159 +42,55 @@
       "destacado": true,
       "analisis": "Diseño: Ensayo clínico fase III, aleatorizado (JUPITER-02), con un nuevo reporte de seguimiento a seis años centrado en supervivencia y calidad de vida; el título no precisa el cegamiento ni el número de centros o de pacientes de este análisis de seguimiento.\nPoblación: Pacientes con carcinoma nasofaríngeo recurrente o metastásico tratados en primera línea.\nIntervención: Toripalimab (inhibidor de PD-1, la proteína de muerte celular programada 1) sumado a quimioterapia, frente al comparador original del estudio (quimioterapia más placebo).\nResultados: No se dispone de cifras (supervivencia global, razón de riesgo, intervalos de confianza) a partir del título; no se pudo acceder al abstract por una restricción de red en esta corrida.\nLimitaciones: Sin el abstract no puede precisarse la magnitud del beneficio a largo plazo, la proporción de pacientes con seguimiento completo a los seis años ni los resultados específicos de calidad de vida.\nMensaje: Un seguimiento a seis años en carcinoma nasofaríngeo avanzado aporta datos de durabilidad poco habituales en inmunoterapia para este tumor, relevantes para sostener a toripalimab más quimioterapia como estándar de primera línea.\nNota: análisis sin acceso al abstract."
     },
+    "177f9a1d79d4": {
+      "resumen": "Un repaso por la colección prêt-à-porter primavera 1996 de Romeo Gigli, diseñador italiano referente del romanticismo en la moda de los años 90."
+    },
     "c5bc78fdeae8": {
       "resumen": "La marca Masu presentó su colección de moda masculina para el otoño boreal 2027."
+    },
+    "b71b5c8e5158": {
+      "resumen": "Un repaso por la historia de amor de Penélope Cruz y Javier Bardem, la pareja de actores españoles que se convirtió en referente de relación duradera dentro del mundo del espectáculo."
+    },
+    "cb4c05cbd3dd": {
+      "resumen": "Vogue México explica por qué los labios pueden seguir resecos a pesar de usar bálsamo labial todo el tiempo, y qué errores comunes impiden que el tratamiento funcione."
+    },
+    "33139089e5be": {
+      "resumen": "Una guía de Vogue México con consejos para combinar un cárdigan con falda midi y lograr un look elegante en los eventos de las fiestas."
+    },
+    "58e2159cb63c": {
+      "resumen": "iProfesional selecciona siete restaurantes porteños para festejar Navidad, con propuestas desde los 80.000 pesos por persona."
+    },
+    "99d4253b9ef4": {
+      "resumen": "Perfil arma una guía con mercados navideños, descuentos y espectáculos para disfrutar en Buenos Aires durante las fiestas."
+    },
+    "620fa5b7fa02": {
+      "resumen": "Una selección de planes imperdibles para celebrar la Navidad y el Fin de Año en la ciudad de Buenos Aires."
+    },
+    "32d58a7cc61d": {
+      "resumen": "TN cuenta la trayectoria de la bailarina argentina Marianela Núñez, primera figura del Royal Ballet de Londres, con motivo de su presencia en un evento junto al Obelisco porteño."
+    },
+    "5e13c6ef9365": {
+      "resumen": "Quién fue Ángel Cabral, el bandoneonista homenajeado en el nombre del Teatro Gran Cabral, retratado por Victoria López Fernández."
     },
     "d1fbc0eb8a4f": {
       "resumen": "La Nación recomienda diez restaurantes porteños abiertos el 25 de diciembre y el 1 de enero para salir a comer en los feriados de las fiestas."
     },
-    "cd42dbe364f4": {
-      "resumen": "Página|12 propone una agenda de actividades con onda LGBTIQ para hacer este fin de semana en Buenos Aires."
-    },
     "2549547f2afe": {
       "resumen": "Ladevi repasa un ranking armado por turistas extranjeros sobre los restaurantes de Buenos Aires, que dejó a Puerto Madero en el último lugar."
-    },
-    "f0e23f9f668f": {
-      "resumen": "Buenos Aires Secreta arma una lista de planes gratuitos para hacer el fin de semana después de Navidad."
-    },
-    "b06ff671eae6": {
-      "resumen": "FM Alpina arma una agenda con más de 50 planes para el finde largo de Navidad en Buenos Aires y los centros turísticos, entre recitales, teatro, cine y muestras."
-    },
-    "58e2159cb63c": {
-      "resumen": "iProfesional selecciona siete restaurantes porteños para festejar Navidad, con propuestas desde los 80.000 pesos por persona."
     },
     "b57d74ee68f0": {
       "resumen": "The ASCO Post entrevista a la hematóloga Jennifer A. Woyach sobre esquemas que incluyen ibrutinib (un inhibidor de la tirosina quinasa de Bruton, BTK) en pacientes mayores sin tratamiento previo de leucemia linfocítica crónica (LLC). Vale la pena mirarlo porque compara combinaciones de primera línea en una población donde la tolerancia condiciona fuertemente la elección terapéutica.",
       "destacado": false,
       "analisis": "Diseño: Entrevista en video de The ASCO Post a la hematóloga Jennifer A. Woyach, probablemente comentando resultados de un ensayo cooperativo (posiblemente Alliance A041702 u otro estudio relacionado); el título no precisa aleatorización, cegamiento ni número de centros o pacientes.\nPoblación: Pacientes de edad avanzada sin tratamiento previo de leucemia linfocítica crónica (LLC).\nIntervención: Esquemas que incluyen ibrutinib (inhibidor de la tirosina quinasa de Bruton, BTK), posiblemente combinado con otros agentes; el título no detalla el comparador exacto.\nResultados: No hay cifras disponibles a partir del título ni se pudo acceder a un abstract, por tratarse de una entrevista en video y no de una publicación indexada en PubMed.\nLimitaciones: Sin más detalle no puede precisarse el ensayo de origen, el tamaño de la población ni los resultados concretos de eficacia o toxicidad.\nMensaje: Aporta evidencia sobre tolerancia y eficacia de esquemas con ibrutinib en pacientes mayores con LLC, población en la que la toxicidad condiciona fuertemente la elección terapéutica.\nNota: análisis sin acceso al abstract."
     },
-    "93e185419d50": {
-      "resumen": "Carta de respuesta publicada en The New England Journal of Medicine (NEJM) dentro de un intercambio de correspondencia sobre blinatumomab (un anticuerpo biespecífico que dirige células T contra células leucémicas con el marcador CD19) en la leucemia linfoblástica aguda (LLA) pediátrica. Vale la pena mirarlo porque suma matices al debate sobre el uso de esta terapia en chicos.",
-      "destacado": false
-    },
-    "b8b598c4643a": {
-      "resumen": "Carta a la redacción de The New England Journal of Medicine (NEJM) que plantea objeciones o preguntas sobre un estudio de blinatumomab (anticuerpo biespecífico que dirige células T contra células leucémicas con el marcador CD19) en la leucemia linfoblástica aguda (LLA) pediátrica. Conviene leerla junto con la respuesta de los autores para entender los puntos en discusión.",
-      "destacado": false
-    },
-    "177f9a1d79d4": {
-      "resumen": "Un repaso por la colección prêt-à-porter primavera 1996 de Romeo Gigli, diseñador italiano referente del romanticismo en la moda de los años 90."
-    },
-    "90e241b416f7": {
-      "resumen": "Coco y Júlia se casaron con dos vestidos de novia distintos en una finca con más de 168 años de historia: así fue la celebración."
-    },
-    "63400d31747e": {
-      "resumen": "Consejos para lucir el corte de pelo bob corto sin errores, según las tendencias de 2027."
-    },
-    "22aca191385a": {
-      "resumen": "Ocho alternativas de color de uñas, más allá del rojo clásico, para lucir en Navidad y Año Nuevo."
-    },
-    "b106a5cbcfb0": {
-      "resumen": "Las \"gourmand nails\", la nueva tendencia de manicura con tonos que recuerdan a postres y dulces."
-    },
-    "c207486bbd9a": {
-      "resumen": "Una selección de 64 cortes de pelo corto para mujeres, inspirados en looks de celebridades."
-    },
-    "028455448557": {
-      "resumen": "La grilla de televisión para Nochebuena: conciertos, películas y especiales pensados para recibir la Navidad."
-    },
-    "3d7e40164dd0": {
-      "resumen": "Arranca la temporada de famosos en Punta del Este, con Naomi Campbell y Valeria Mazza ya instaladas y el rumor de que Leonardo DiCaprio podría sumarse."
-    },
-    "f1d5baa19922": {
-      "resumen": "Baby Etchecopar anunció que termina su programa de televisión y se comparó con Clint Eastwood al hablar del cierre de una era."
-    },
-    "c465270e78f5": {
-      "resumen": "Tamara Báez, a días de ser mamá por segunda vez, compartió un mensaje navideño cargado de emoción."
-    },
-    "996bcdefb34e": {
-      "resumen": "Vuelve la serie Emily in Paris, con nuevos personajes que se suman a la trama."
-    },
-    "eac2c6cfcbaa": {
-      "resumen": "Pampita está de vacaciones con sus hijos en las Cataratas del Iguazú, entre excursiones, momentos de relax y una reflexión personal."
-    },
-    "5f2c815fa1c7": {
-      "resumen": "El posteo navideño de la madre de Tini Stoessel que generó especulación sobre un posible mensaje oculto."
-    },
-    "750077aa418c": {
-      "resumen": "Cinzia Francischiello y Dylan Gissi, ex participantes de Gran Hermano, se casaron: los looks del casamiento y la sorpresa que preparó el novio."
-    },
-    "ddedadc32577": {
-      "resumen": "Wanda Nara celebró el cumpleaños de su papá en Punta del Este junto a sus hijos, y Zaira sumó fotos retro de la familia."
-    },
-    "c9239c247bab": {
-      "resumen": "Nicole Neumann pasó la Navidad en Disney junto a sus hijos y Manu Urcera, con una postal tierna de su hijo Cruz."
-    },
     "0934dbc5dd56": {
       "resumen": "Clint Eastwood recibió un homenaje con una cruz en el cementerio Sad Hill, escenario emblemático de la película \"El bueno, el malo y el feo\"."
-    },
-    "311aab3f19f1": {
-      "resumen": "Rudi Dolezal, el videasta que trabajó con Queen, recordó su amistad con Freddie Mercury y el rodaje del último videoclip de la banda."
-    },
-    "5e13c6ef9365": {
-      "resumen": "Quién fue Ángel Cabral, el bandoneonista homenajeado en el nombre del Teatro Gran Cabral, retratado por Victoria López Fernández."
-    },
-    "4e29a4b92c12": {
-      "resumen": "Claudio O'Connor y DARLOTODO presentan su espectáculo \"Antípodas\" en el Teatro Vorterix: fechas y venta de entradas."
-    },
-    "b61b46d46d89": {
-      "resumen": "Cuánto cuestan las entradas de teatro en la temporada 2027 en Carlos Paz, Mar del Plata y Buenos Aires."
-    },
-    "8609acd9c78e": {
-      "resumen": "La cantante finlandesa Tarja Turunen, ex Nightwish, vuelve a la Argentina en 2027 para dar un concierto en Rosario."
-    },
-    "6711d615e328": {
-      "resumen": "Los depósitos en dólares en los bancos crecieron más de US$2200 millones en poco más de un mes."
-    },
-    "530e3f0c9fc5": {
-      "resumen": "OpenAI avanza con espacios para probar y comprar el dispositivo que desarrolla junto al exdiseñador de Apple Jony Ive."
-    },
-    "7058684c52e1": {
-      "resumen": "24 empresas de colectivos deberán devolver $6.096 millones que cobraron de más en subsidios al transporte."
-    },
-    "9ebd8eed314a": {
-      "resumen": "El control de la PS6 podría anticipar las acciones del jugador antes de que apriete un botón, según trascendidos."
-    },
-    "bbd6a30c03e4": {
-      "resumen": "Cuánto se termina pagando en cinco años por el Tesla Cybercab con la suscripción mensual de 299 dólares."
-    },
-    "f974af464173": {
-      "resumen": "Santa Tracker en vivo: por dónde anda Papá Noel, los horarios y cuándo llega en la Nochebuena."
-    },
-    "b171355becdc": {
-      "resumen": "Un vuelo de United quedó varado 21 horas en Tel Aviv después de que un pasajero se negara a poner el celular en modo avión."
-    },
-    "cedde790378f": {
-      "resumen": "Milei afirmó que el realineamiento con Estados Unidos permitirá recuperar las Malvinas, en el marco del seguimiento en vivo de sus medidas."
-    },
-    "8b9d7bce3cf6": {
-      "resumen": "La empresa de lubricantes Lubrax factura 517 millones de dólares gracias a alianzas con automotrices en Latinoamérica."
-    },
-    "ccc7d54d2835": {
-      "resumen": "Una pileta se desplomó desde un tercer piso en Palermo e hirió en la cabeza a un vecino, en un insólito accidente."
-    },
-    "3ae1278b0506": {
-      "resumen": "Un Dumbledore con aire de detective y rincones inéditos de Hogwarts: los adelantos de la nueva serie de Harry Potter."
     },
     "1934a5ea58e2": {
       "resumen": "Un atentado suicida durante un funeral en Pakistán dejó al menos 27 muertos y medio centenar de heridos."
     },
     "c32aa9a98ce4": {
       "resumen": "La tregua en Ucrania sigue en pie, aunque Kiev y Moscú se acusan mutuamente de violarla."
-    },
-    "c35deafd87fb": {
-      "resumen": "Cómo se vive la Navidad en La Guaira, Venezuela, la zona devastada por dos terremotos."
-    },
-    "cbd6203126ae": {
-      "resumen": "El partido alemán AfD designó en un cargo importante a una persona condenada por atropellar a un manifestante de izquierda."
-    },
-    "7fd2d6f09d09": {
-      "resumen": "La Justicia surcoreana confirmó el acuerdo de 700 millones de dólares que pone fin al llamado \"divorcio del siglo\"."
-    },
-    "0c35ce11acc5": {
-      "resumen": "La historia de Francisco de Asís, el santo que al recrear la primera Navidad terminó creando el pesebre."
-    },
-    "9d5232ca8f95": {
-      "resumen": "El número oficial de muertos por las inundaciones de agosto en Nepal subió a 4.568, tras declarar fallecidos a cientos de desaparecidos."
     }
   }
 }
