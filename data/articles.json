@@ -1,53 +1,11 @@
 {
- "generated_at": "2026-12-27T09:01:00.890677+00:00",
+ "generated_at": "2026-12-27T17:00:20.998074+00:00",
  "sections": [
   {
    "id": "oncologia",
    "title": "Oncología",
    "mode": "resumen",
    "items": [
-    {
-     "title": "HER2-Mutant NSCLC: Key Clinical Takeaways and the Role of Clinical Trials",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSEFzakw2MExpNVdMcTB3RjdjLUo3ZHEtX0otN0VXY2RjVmdZUVlvZWcyeTNFY1NacEVCQTZrbDU5aHBBZHRmZHdBRXR3emJhSi1IWUFNZmpXZ0NyU2w5Uk1YV05RWXI4NWx1VDVINzA5Y09PZ255clFNY3JoMFlPNUo0RkpmVFZpM2NnZl9GbDJFNUxUOW5tck5fckdlZ2x0a2Vj?oc=5",
-     "source": "OncLive",
-     "published": "2026-12-26T09:36:54+00:00",
-     "id": "7efb7d3c377a"
-    },
-    {
-     "title": "OncLive Weekly News Quiz (12/25/2026): Did You Miss Crucial Myeloma, Melanoma, CNS Lymphoma, and Head and Neck Cancer Updates?",
-     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQaTJiZXJyR3hQNjFNZGJzeVNfaDJsakwyTTRHOWd6UEMyVThOZGwtbGExM1Nub0E1cjJPWThSWnZ1OHZFMDYyNzlzaDNuc2hsYkt5TDM0a3pZdnRNRHF3aTZpRVBXVERZdk9mbjJyanQ0M24tVDQ3Z2JlM21lMEd3cWhlX1BqUUhLZ3FQZklUVnh3VC1UbDYxMmk2eU43MjEzWlRabmsyeXphZjZmelRkZFZBWUM4djl5VUlSbVpFaXd5UXFNOFFWbVBWbFY5Q1MxNUc1cC1tcG4zS3lpanBpbEhR?oc=5",
-     "source": "OncLive",
-     "published": "2026-12-26T09:36:54+00:00",
-     "id": "ae545aab58c8"
-    },
-    {
-     "title": "Explaining and Scheduling MRD Testing for Patients",
-     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPdkNfajhQRkcyV2tGcnlaVnpxMkQ3WmtIZS11MFNkZjZya2NxVndwTlh3ZVAzNFZhQ2FfTTM3cGxlT1FhSF9VbGNJdUprelcyZmEtazhnTnRkeTM4RzZua2RCUGZUQnZEc1YwNXBPZFg4VkJUT2dCdDFkM3B6WmNPemFUVFpwZw?oc=5",
-     "source": "OncLive",
-     "published": "2026-12-26T09:36:54+00:00",
-     "id": "5b8d3a7fb82b"
-    },
-    {
-     "title": "Nirav N. Shah, MD, on Relapsed/Refractory Mantle Cell Lymphoma: Tandem CD20/CD19-Directed CAR T-Cell Therapy",
-     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNRHNiZXg5Z0lrc1ZDSzc1ZzdDaEZWYjRDSElpbUloeHRGYy1QUlYwLVVWSzdMekRHbmFmY1BLdVVkem1LUnZrMzFCZGhXYzBjNDdkMGo4UFQ5REM1ZmxUZlFBd2xqd0VWa1R5NVhhRmhrMFNUbHlSckt1eHRlaE44eTNySzZMU2VqME8yT3ppcjJ0Ukw0S1NmRlJiRURVNFU5SDZCMkE0ZEN1UVRHSDduRHJCc1AyeWVfdUc5bDVRWDBSQ21UWUtCRElmcW9nb09wdUk2QTQtbHN6LVU?oc=5",
-     "source": "The ASCO Post",
-     "published": "2026-12-22T23:07:42+00:00",
-     "id": "316d04e57694"
-    },
-    {
-     "title": "Jennifer A. Woyach, MD, on Untreated Older Patients With CLL: Results of Alliance A041702",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNYVU2OFYtUnc4bFRIeG40bE0zc3JVNkk3ZlY0Z0l3dXF3S0pXUzhITmk1Z3NVbmxGVDM0R1Z5akNCOThpTmhrdU5EZEQxcVZwb3BPaXM0ZVY4VUN1dHdDa3dCVHUtQ2V0bWZNUlJ4QXN4dWxyX0ZqX3lBSXdMYVlKRmVpdlNJWFF3QjVQazR6LWxhUVdvbENHYWpSMW5XTWM5WFdTbFJma05aeW9KR0NDY044ejQ0b2xWbFBQdFFB?oc=5",
-     "source": "The ASCO Post",
-     "published": "2026-12-22T23:02:14+00:00",
-     "id": "36ffe5da35d0"
-    },
-    {
-     "title": "Jennifer A. Woyach, MD, on Ibrutinib-Containing Regimens in Previously Untreated Older Patients With CLL",
-     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPTmI4ZHVpOTd3Y1JEYjV3NEFUX3Boc1JzMEtLTWcxZV9rd3VQNFcxRnNVWVAzS1VZQXBUVFNUU0g5NXNWTHQzRE92ZktOdUNnWGFVWEZPbWhXS2F0SEs4anpIeEI0d3dFMnVnNlp0NktjQXE3bTEwTFN5ZUpMX2hFZmFMaHlXWWVNQmM1OGktWmF3Q2NQUDlkOWNSWGhJUHkwc3JaRWpiLWJodFRlaWtudUxJa3A1dmFWamFYRXg0UW1aVWN3VEpoNHlrU0p1YkxTNUln?oc=5",
-     "source": "The ASCO Post",
-     "published": "2026-12-22T22:21:36+00:00",
-     "id": "b57d74ee68f0"
-    },
     {
      "title": "From De-Escalation to Elimination: Can We Omit Surgery After Neoadjuvant Therapy?",
      "link": "https://pubmed.ncbi.nlm.nih.gov/43227388/",
@@ -88,62 +46,76 @@
    "mode": "titulares",
    "items": [
     {
+     "title": "Gucci Spring 1997 Ready-to-Wear",
+     "link": "https://www.vogue.com/fashion-shows/spring-1997-ready-to-wear/gucci",
+     "source": "Vogue",
+     "published": "2026-12-27T16:58:37+00:00",
+     "id": "9643215af207"
+    },
+    {
      "title": "Atelier Versace Fall 1995 Couture",
      "link": "https://www.vogue.com/fashion-shows/fall-1995-couture/atelier-versace",
      "source": "Vogue",
-     "published": "2026-12-27T08:58:10+00:00",
+     "published": "2026-12-27T16:58:37+00:00",
      "id": "898c2660bf4e"
     },
     {
-     "title": "Romeo Gigli Spring 1999 Ready-to-Wear",
-     "link": "https://www.vogue.com/fashion-shows/spring-1999-ready-to-wear/romeo-gigli",
+     "title": "Aqua Splash y las nuevas tendencias que marcarán la moda en 2027",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPaW0zMk5XQUdkTXN4eHV2Uk9VZl80bTZuM2FhV0NVVHIwb2lDcmhqZmhTT2NuazM1Q3NOeTRIbS10MklKc2pSSDJwc3k4dDl5U2tuTlZuNnB5OXd6NlNQek9aTGpIS2NGeHZYWVhhTlVsOS1lc2JMTWktM29wM04tc0F2REpObHB3R2N2RlNIclRuZ3NRazJCcWU2eHBzQVVJT1E?oc=5",
+     "source": "Amexi",
+     "published": "2026-12-27T16:38:33+00:00",
+     "id": "8622b46e0731"
+    },
+    {
+     "title": "Violeta Mangriñán recupera los botines Timberland de nuestra adolescencia que volverán a ser tendencia en 2027",
+     "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPNk9SdzJvYXpHbk5PX0lNcFV5dXhJSUp3aVkwbGtHNGRoVUNpUkt3azdQSG12RXJiSTVUSlZsemc5bUFjTGRhc3ZyVk9GZEJVa1BIbHNNS0JadnNVcmxvTFpIbVNUNmtjQ2gxUk1xWS1laTRscEVaWEFTaTFZMzlWSlVlQmdNVUhXRlZhVlotVEF2Y1lydGF3RWc1Z2hQSTZJUWw0clFJUFp3eXFxU09mbmNHWTF0am9SS2gyUDRYUVhKSU41N1ZGTDlNRzF4OEEtY3Z0MVVsVUItaURDbE95bGpWNm5RSjN5ZTNOTmVSQnRIVHBXNGttMlJFdktsU0tOYTBoVtIBmAJBVV95cUxQdVhlOXNZZ1pTS2tVb2lPdVJuSXJfS0RxMnJULWZHM0FBYS1tb1RMdGdXZ0I4ajV2ak9GXzZzWjAtVGdISUZ0NFR2NVlEQU0yTm03OVBCMUF6X3VGTmFNT3JMOEN6NUZkQkdOa2pqWWE2Nk5tWnN3V01NSWZTYVlJeWVHUkQtUGlMTnk4ZXoyQmQwVk1JZFZXRHZvdjRtc1lzc1NBSWZKMS04VHM0YWlKMHJnX0RwRElyWThMbzNNUl9mZ0FSSmJnaG1PYkZrdjVKWWxpR0V0NmgyaTRTTmlLUEY4RW5ZcWtidmIzcHo5T3lBX3huTUpxSlJ2ZHBNZm8xWDh4UGg4WHpwSExzWHpNZ1YtSTVON3FZ?oc=5",
+     "source": "La Razón",
+     "published": "2026-12-27T15:01:24+00:00",
+     "id": "20cb57c7b9b8"
+    },
+    {
+     "title": "Tendencias de moda que sí vale la pena llevar a 2027; ¿qué prendas de ropa dejar en tu clóset?",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPeFZHSHhuckdGdldNbndQXzE0MXV0a3lDUkNFb1E5TldmcXJfNnpJOVI1RDFDVnlBdmVSQzJfZGlfZ1ZWNGkzbWQ1amxEZFozNmppN1ZOVXJlVFFsUmNkMnRVOGlGd3Y3Y2hXU3d3Zk9OVWRnRjdZS2JRdTNKN3RteXRCWG41eWNmRlFhNG9IVzZtWVdtSEg1SmV30gGuAUFVX3lxTE1ZNmZMTURCcWxwWlRxNGpsSGc4c3JtbUJOckRhYmdreWpWa1ZIUmhTVEFXeHBEV3FWZnBhdUpwRkg5N2lKaXI3UnZJMVlZaE5XeVl1ZjZfbGc1Z2k1eG90Vm00djcwUzQ2aVVRRVQxTVdnOW1OUGZpekc1bHRYdjFPU29Ga0NxUWhnM2ZYb3FpUXZWQkpVajhSYlBMeGV5YWpYZkVHd3J6R0pqa1pNQQ?oc=5",
+     "source": "El Universal",
+     "published": "2026-12-27T14:00:00+00:00",
+     "id": "bb220af732cc"
+    },
+    {
+     "title": "Pampita marca tendencia con la bikini leopardo que dominará el verano 2027",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQaVg4UXNpeHlrdVZpZklYZVB2WnBVQk93WG5pZWdaRUpnb0hfcVRBNEU4TFNpUzduNkRMWWZjbzhPZ1J4XzdrdmpYMlFrUWZOX254cDhNVkIwTXVqNTYtRTFrcWVGUE9uMDNkSkEtQUcwR21ET1ZXTFFsZDBQUTg4SWp6TTh2S1Blc1M2Y20wRjVrQWw5bWxQYUhMM3h6TWp6LUZGNUFzbWlIMkR1R3RzRFpJQmhwTHpWRlhj0gHAAUFVX3lxTE1HSGFDMHF4aEVVVHl0Y1RBWXUwd3RFenlCQTFtTEVDWWROR2luelZtWjlBbW50OTZXb3FTdEJVM3VBTVl5QVFwQ2Y0WklhMzlURGwyLWRaOER2YnNXUUoyMTQ0cWVyMFFMYnV6dEs4a3JrNmdWSndEczJJckl6RnhQdjRUX0RZbnFabGZwSVZkcXo4cm1ncUlVdnBpS2hpUnhsUE4yZHIxRjI0Uno4bEJNaU5IaXQ4ZlJrS0twT25yVg?oc=5",
+     "source": "Caras",
+     "published": "2026-12-27T13:43:01+00:00",
+     "id": "810b925668ff"
+    },
+    {
+     "title": "Kim Kardashian se convierte en la Reina de las Nieves con su look (vintage) navideño",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxON2pXaFZNOUtaLXF3aWZhdzdqX1RPZGxnbmowR3YyYThDczJNR0RlREN2Qi1IMnlUZVhoVnEwdk5GSnEtLWEtUHE0Q0wyT0JJZnlFd2VtODd5dXRhOUR3RUpaQ3NpWFBZcE9XSEE2TVNnQVVDVnZ3d0pGZE8wdVVHN0ZIVjBIWlh3T2Jydg?oc=5",
+     "source": "Vogue España",
+     "published": "2026-12-27T13:06:54+00:00",
+     "id": "cfdf1645c839"
+    },
+    {
+     "title": "Discover the Best Dresses for Every December Occasion",
+     "link": "https://www.vogue.com/article/dresses",
      "source": "Vogue",
-     "published": "2026-12-27T08:58:10+00:00",
-     "id": "01136c42dc80"
+     "published": "2026-12-27T13:00:00+00:00",
+     "copete": "Explore the best dresses of the month, from slip dresses to practical everyday knit styles. Shop a wide selection of handpicked Vogue dresses.",
+     "id": "b8698d0de05a"
     },
     {
-     "title": "La semana en 5 looks: ideas cómodas, estilosas y versátiles para despedir 2026 con las tendencias de invierno",
-     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPZjRHeW5OclRDQ0pVZFVYZEdrSFc0aVNmaHlCdC1keks0eGxLb2sxdTZoN0ZnYndGNVd2WlhVYzRNQUFFNzV4WmlfZHhLM1FFcHJaWUhFYTlwOUp4V2hhWUNCdzd6NTVlY3RXX1hKOW9UTmV5aW1PVFhLWm5SaWcwcmdmLVlyQ1dtWHFvT1VpRHktdEJUQUpURGZXdDc5aGR2S0E0OHgwNy1na1lLS0FaTlZkN3A5cGJJcmd2WHZINTd2LURGNGRuLXpLUzA5T1NFRFRBcFVubHFTZw?oc=5",
-     "source": "ELLE",
-     "published": "2026-12-27T08:02:28+00:00",
-     "id": "f260a6f0b22e"
-    },
-    {
-     "title": "Faldas, tacones, colores con carácter... Las nuevas tendencias que vestirán el futuro",
-     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRDNmTHhpT1pCa2JldHMwc3JtZHc4OUM2ZFV4cURDampibVl0YzBGcWRXeHA4bkltajNvSTN4enp0YTRKTmVQR3dHQnJ2dlFpNTFRd0pwTFJXVTZXU1NfWGdyWkMtS0pvSzZBWHhYVGs5UnFVQlBWQmRiSU1ZZHoxMm41c1lGTEE3OWFmOGNBUWxOQ0ZGYzFQeXhmbmJQUklGaVVzUEtUN2xZWmY2Z1ZpZnJsV2E2bThvcmhxMUlRdlBqeGxNa202cFJmVdIB0AFBVV95cUxQOGtLVEJ5TzZSZENpLXNGZEk4M3JXQmZoSk56anNlQWM0aUdla0tOa1hfSHAxc0dDN0llLWxWUTFRS3Y1Qm5OVU9UbkdfaHdLemUzVHl1eGtIWXJTbkVsS0F1YUIyVnN6YUdYZDJrUDFHMW1SRjI2dWxKUmtvU2xDUXAxa1dkckNvYVdab08tMlJxa3dNTTZ2TjFFakRuTHVlQXhPVmYydkVhT05teXhKN0hTRDdZd3hXTkw2Nnh4cV9fM3JLSDh0bzF3VHFKd09i?oc=5",
-     "source": "La Vanguardia",
-     "published": "2026-12-27T06:00:13+00:00",
-     "id": "6361a3c25508"
-    },
-    {
-     "title": "Ni denim ni cuero: esta es la original tendencia que ha conquistado las pasarelas y que ya puedes encontrar en las nuevas colecciones de Primark, Zara y Mango",
-     "link": "https://news.google.com/rss/articles/CBMisgJBVV95cUxNYnJVMi1Ga3o4dVlNYlYyclFGdTNjRWZlQmY1cUljMzBsRnpkYktMMjdmcnJXaER6Ym5FazloclgzdzVsSU13NmJtbzlYQ0RFX1VBRU5QWURqVzlJc2RSWnR4RWt5X1diUGlKNGd6amFGYmhmU0ZpZ0lnZzZKMTBKaTBaTzZLTk0zX2wyQWoxYjdPRl9zZVUyWXV5bWxuNXZNQ1lsSGJCemNiUHdqVGxRVGYxLVlab3hYS201N0xzaUEyZzl3eEFuWmlCUkRWbVp2WHVfSlJZU1RIVkhXbkRHTjBodXRWTy0wRUJyLUg1aHhFc0FDOUxsLUNoQW9odGFSd2VKdFF3MWFOdndoSkFvVUNXQmRxXzJMSVJUQ2kyei1wTnFuYVRHZ2VER014Y2ZYb1HSAbcCQVVfeXFMUGxWNWdaeVpXNkl3ZWlhMnZZdXpPUElZdWVXYzFqbGJkN09tX0ZZdUZFYUI3RVFKQ3JyZ3VndFFlMUZwSHpMSjJyUkZYRmwxSzI3QUFqUVF2cEpJZURUdWI0dUFjbzhiOGdrcHBZd3pLSEE1bHl5SXpHYkQzWDZRRDRUVUtkUHpKWUgxQnA1SGttV194QXIwWHpPLXhiVG1mSzNTd0ZfQkJfaURTV3hNRHhNbUhXeC11VzdfSUg2Z2ZRRUE3d01Wd1lqWHlZRHV1TEd1a3NPbURJeG5wRHNpTW1jQzdjT2RHVG13Z2NOUnBPMkFKNU9FMGpaNjRiVEQxMWs5ZHY5d1pJZ2FxUmFpd1J3OGFzclpBMDd4aXZRQXYxMXdULXU0MmlDcmNHcmZ3VjZSbkhlM1E?oc=5",
-     "source": "The Objective",
-     "published": "2026-12-27T04:25:00+00:00",
-     "id": "033524df5ac4"
-    },
-    {
-     "title": "10 hitos de la moda colombiana de 2026",
-     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQek1menRxa3ZtX1p4N0xUT1ZkU3YzTzRwTkpVUWRyWmNIdHdSR1otSDltdFBvd3RzTDBldmdkMkhPSTUxMGZONUxoR2JsV2x1UTJuUlR4MDk0aXl4SV91RnMwQTlUZ1VKUWFkcTJQampDWVhJdGJaSmVrd01yZjVaQncybEppeFBzVUHSAY8BQVVfeXFMTkQtQ1VLdlZId2hQZDZxUHVsdUlxTWFRQkl3M0VKSHRXSTRuV0RneWsxSFVDMm0zbnVNUkViVXc5aTEya1AyMXFuRF9EZWJwSjhmMTh2NmFOaFVINHBOdjRhN1RDV1NvOFZscXlsY28xaXgxcHhQVXIxNVRxSmVPMGM3bkpiRV9pdGJyc3YtWWc?oc=5",
-     "source": "El Tiempo",
-     "published": "2026-12-27T04:05:30+00:00",
-     "id": "a6c7db3a8646"
-    },
-    {
-     "title": "Beauty Marks: The Best Beauty Looks of the Week",
-     "link": "https://www.vogue.com/slideshow/best-beauty-looks-of-the-week-december-26",
+     "title": "Why Drinking Water First Thing in the Morning Is Good for You",
+     "link": "https://www.vogue.com/article/water-first-thing",
      "source": "Vogue",
-     "published": "2026-12-26T21:07:34+00:00",
-     "copete": "Frosted eyelids, Hitchcock heroine hair, and a sprinkling of Christmas sparkle: The festive season has yielded plenty of beauty inspiration for New Year’s Eve.",
-     "id": "7b1a10f68283"
+     "published": "2026-12-27T13:00:00+00:00",
+     "copete": "Drinking water first thing in the morning is a simple habit with a ton of benefits. Here's how it may support energy, focus, and hydration.",
+     "id": "56bff3b77b48"
     },
     {
-     "title": "Ring In 2027 With A Champagne Manicure",
-     "link": "https://www.vogue.com/article/champagne-manicure",
-     "source": "Vogue",
-     "published": "2026-12-26T13:30:00+00:00",
-     "copete": "For your final manicure of 2026, take inspiration from the drink that symbolizes celebration.",
-     "id": "9211cc7110aa"
+     "title": "Boas, la tendencia especial (e inesperada) que nos conquistará la próxima primavera 2027",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQY0MzOHlMZGtZWTViMFY2Q1BESWN2ank1dUdrczFhU0d3Qm85QXdvdTY2UEJ6RFpPeG1fdkJKbEk2UlhYa3lYTUhhSjc2c3B1UnJKRWc4b3FWcFdpaEFKUDRKcEVCR0I5T1llZW9TeXhGdFl0T0FYUGh0dDZzVXpYdzc3MzVQQQ?oc=5",
+     "source": "Vogue España",
+     "published": "2026-12-27T11:22:47+00:00",
+     "id": "09f0e236cfdc"
     }
    ]
   },
@@ -153,28 +125,68 @@
    "mode": "titulares",
    "items": [
     {
-     "title": "Cuando Frank conoció a Carlitos en números: las cifras del musical que se prepara para hacer historia en Miami",
-     "link": "https://www.infobae.com/teleshow/2026/12/27/cuando-frank-conocio-a-carlitos-en-numeros-las-cifras-del-musical-que-se-prepara-para-hacer-historia-en-miami/",
+     "title": "Wanda Nara, Pampita y los primeros famosos que ya coparon las playas de Punta del Este: las imágenes de la temporada",
+     "link": "https://www.infobae.com/teleshow/2026/12/27/wanda-nara-pampita-y-los-primeros-famosos-que-ya-coparon-las-playas-de-punta-del-este-las-imagenes-de-la-temporada/",
      "source": "Teleshow (Infobae)",
-     "published": "2026-12-27T05:00:00+00:00",
-     "copete": "El encuentro imaginario de Gardel y Sinatra debutará en uno de los teatros más importantes de la ciudad. Una muestra cualitativa de una obra que superó sus propios sueños y tiene ganas de seguir escribiendo su leyenda",
-     "id": "8ff8107c56e5"
+     "published": "2026-12-27T16:41:04+00:00",
+     "copete": "En los últimos días del año, las figuras del espectáculo comenzaron a instalarse en el balneario uruguayo. Las postales de sus jornadas entre familia, amigos, arena y mar",
+     "id": "134677c5813b"
     },
     {
-     "title": "Las 17 bodas de famosos que marcaron el 2026: glamour, sorpresas y muchas emociones",
-     "link": "https://www.infobae.com/teleshow/2026/12/27/las-17-bodas-de-famosos-que-marcaron-el-2026-glamour-sorpresas-y-muchas-emociones/",
-     "source": "Teleshow (Infobae)",
-     "published": "2026-12-27T05:00:00+00:00",
-     "copete": "Del castillo de Tini Stoessel en Exaltación de la Cruz al Ave María de Nahuel Pennisi en Tucumán, pasando por el pogo de Mauricio Macri y un matrimonio que duró 27 días. Los casamientos del 2026",
-     "id": "47cbb21ed895"
+     "title": "Cuándo se estrena Avenida Brasil 2: se conoció el primer tráiler oficial",
+     "link": "https://www.lanacion.com.ar/espectaculos/cuando-se-estrena-avenida-brasil-2-se-conocio-el-primer-trailer-oficial-nid27122026/",
+     "source": "La Nación Espectáculos",
+     "published": "2026-12-27T16:19:31+00:00",
+     "copete": "La exitosa telenovela brasileña vuelve a la pantalla chica en 2027 con el mismo elenco que en la primera temporada; después de 14 años se reveló la trama principal",
+     "id": "c99390b8e08c"
     },
     {
-     "title": "El año en que las familias volvieron a empezar: los nacimientos de las celebridades que emocionaron en el 2026",
-     "link": "https://www.infobae.com/teleshow/2026/12/27/el-ano-en-que-las-familias-volvieron-a-empezar-los-nacimientos-de-las-celebridades-que-emocionaron-en-el-2026/",
+     "title": "Flavio Mendoza, Lizy Tagliani y Nicolás Cabré estrenaron sus grandes apuestas para el verano en Mar del Plata",
+     "link": "https://www.infobae.com/teleshow/2026/12/27/flavio-mendoza-lizy-tagliani-y-nicolas-cabre-levantaron-el-telon-en-mar-del-plata/",
      "source": "Teleshow (Infobae)",
-     "published": "2026-12-27T05:00:00+00:00",
-     "copete": "Actrices, músicos, influencers, periodistas y deportistas recibieron a sus hijos durante una etapa marcada por primeras veces, abuelos debutantes y nuevas historias familiares",
-     "id": "c013862e7d29"
+     "published": "2026-12-27T15:42:14+00:00",
+     "copete": "Los artistas debutaron el 25 de diciembre con “7 Auras”, “La Revista del Cervantes” y “Ni media palabra”, tres propuestas que abrieron la cartelera de verano antes de la llegada de 2027",
+     "id": "bf783c637b24"
+    },
+    {
+     "title": "Niña actriz: triunfó con una publicidad y Hollywood se rindió a sus pies, pero decidió alejarse de todo y ahora se dedica a ayudar a otras personas",
+     "link": "https://www.lanacion.com.ar/espectaculos/nina-actriz-triunfo-con-una-publicidad-y-hollywood-se-rindio-a-sus-pies-pero-decidio-alejarse-de-nid27122026/",
+     "source": "La Nación Espectáculos",
+     "published": "2026-12-27T15:39:04+00:00",
+     "copete": "Saltó a la fama en 1999 por su actuación en el Super Bowl y se convirtió en una estrella infantil de Hollywood; hoy, a los 34 años, es psicóloga y escritora",
+     "id": "556fafc495c4"
+    },
+    {
+     "title": "El romántico viaje al sur de Esteban Lamothe y Débora Nishimoto después de su boda: intimidad entre lagos y montañas",
+     "link": "https://www.infobae.com/teleshow/2026/12/27/el-romantico-viaje-al-sur-de-esteban-lamothe-y-debora-nishimoto-despues-de-su-boda-intimidad-entre-lagos-y-montanas/",
+     "source": "Teleshow (Infobae)",
+     "published": "2026-12-27T14:08:43+00:00",
+     "copete": "A tres semanas de dar el “sí”, la pareja de actores compartió postales de su escapada entre la naturaleza y escenas de descanso",
+     "id": "7fe40eef63d8"
+    },
+    {
+     "title": "Quién toca hoy en el Movistar Arena: todos los recitales y shows de 2027",
+     "link": "https://www.lanacion.com.ar/espectaculos/quien-toca-hoy-en-el-movistar-arena-todos-los-recitales-y-shows-de-2027-nid16122026/",
+     "source": "La Nación Espectáculos",
+     "published": "2026-12-27T12:18:35+00:00",
+     "copete": "Artistas nacionales e internacionales confirmaron su presencia en el recinto ubicado en el barrio porteño de Villa Crespo",
+     "id": "d2eb9d949d53"
+    },
+    {
+     "title": "Eva Anderson cruzó las versiones de filtraciones desde el entorno de Wanda Nara: “Mis hijos no son una fuente de información”",
+     "link": "https://www.lanacion.com.ar/espectaculos/eva-anderson-cruzo-las-versiones-de-filtraciones-desde-el-entorno-de-wanda-nara-mis-hijos-no-son-una-nid27122026/",
+     "source": "La Nación Espectáculos",
+     "published": "2026-12-27T12:16:09+00:00",
+     "copete": "Tras las acusaciones que la vinculan con Mauro Icardi, la modelo rechazó que involucren a los menores y aclaró cuál es su relación con la mediática",
+     "id": "dc06e39908c0"
+    },
+    {
+     "title": "Harry Potter por dentro: cómo es la fábrica de criaturas en Londres donde expertos convierten la magia en realidad",
+     "link": "https://www.clarin.com/espectaculos/harry-potter-dentro-fabrica-criaturas-londres-expertos-convierten-magia-realidad_0_Us92pm9VHf.html",
+     "source": "Clarín Espectáculos",
+     "published": "2026-12-27T09:00:50+00:00",
+     "copete": "• Clarín entró al departamento de efectos de criaturas de la serie que se estrena el 25 de diciembre. • Del traje de Hagrid, que ahora se coloca en siete minutos, a la cicatriz de Harry: cómo trabaja el equipo que combina oficio artesanal…",
+     "id": "5fd44e0f2d29"
     },
     {
      "title": "Carlos Baute vuelve a sus 19 años con una versión moderna de uno de sus clásicos: “Es un tema muy especial”",
@@ -193,44 +205,12 @@
      "id": "7160a94e31a3"
     },
     {
-     "title": "La divertida reacción de Rodrigo de Paul a su foto navideña con Tini Stoessel: “Cómo me voltearon”",
-     "link": "https://www.infobae.com/teleshow/2026/12/27/la-divertida-reaccion-de-rodrigo-de-paul-a-su-foto-navidena-con-tini-stoessel-como-me-voltearon/",
+     "title": "Cuando Frank conoció a Carlitos en números: las cifras del musical que se prepara para hacer historia en Miami",
+     "link": "https://www.infobae.com/teleshow/2026/12/27/cuando-frank-conocio-a-carlitos-en-numeros-las-cifras-del-musical-que-se-prepara-para-hacer-historia-en-miami/",
      "source": "Teleshow (Infobae)",
-     "published": "2026-12-27T03:53:19+00:00",
-     "copete": "Una postal de la celebración de la pareja se volvió viral por la expresión del mediocampista, quien respondió a las bromas de sus seguidores en Instagram",
-     "id": "c68fd648dc98"
-    },
-    {
-     "title": "Por qué hoy sería imposible que surgiera un Clint Eastwood",
-     "link": "https://www.lanacion.com.ar/espectaculos/por-que-hoy-seria-imposible-que-surgiera-un-clint-eastwood-nid27122026/",
-     "source": "La Nación Espectáculos",
-     "published": "2026-12-27T03:45:00+00:00",
-     "copete": "Su forma de arte, visión y crítica dentro del sistema perteneció a una forma de interpretar el cine muy distinta a los cánones actuales",
-     "id": "b223ec70785b"
-    },
-    {
-     "title": "Esteban Meloni: de su insólita primera experiencia en cine a su paso por España y las lecciones que le dejó Norma Aleandro",
-     "link": "https://www.lanacion.com.ar/espectaculos/personajes/esteban-meloni-de-su-insolita-primera-experiencia-en-cine-a-su-paso-por-espana-y-las-lecciones-que-nid27122026/",
-     "source": "La Nación Espectáculos",
-     "published": "2026-12-27T03:00:00+00:00",
-     "copete": "El actor conversó con LA NACION sobre su nuevo desafío en el teatro, pero también repasó su carrera; además explicó por qué la ternura le parece un asunto serio",
-     "id": "32d369d032a4"
-    },
-    {
-     "title": "Los anuncios de embarazo más originales de los famosos: de un recital de rock a un fotomontaje retro",
-     "link": "https://www.lanacion.com.ar/espectaculos/personajes/los-anuncios-de-embarazo-mas-originales-de-los-famosos-de-un-recital-de-rock-a-un-fotomontaje-retro-nid27122026/",
-     "source": "La Nación Espectáculos",
-     "published": "2026-12-27T03:00:00+00:00",
-     "copete": "Seis celebridades que apelaron a toda su creatividad a la hora de comunicar que estaban esperando un bebé",
-     "id": "b5c6014a932a"
-    },
-    {
-     "title": "A pura playa y relax: las fotos de Silvia Pérez en Brasil que revolucionaron las redes",
-     "link": "https://www.lanacion.com.ar/espectaculos/a-pura-playa-y-relax-las-fotos-de-silvia-perez-en-brasil-que-revolucionaron-las-redes-nid26122026/",
-     "source": "La Nación Espectáculos",
-     "published": "2026-12-27T00:06:00+00:00",
-     "copete": "En medio del receso de la obra de teatro 8 Mujeres, la actriz de 71 años compartió en sus redes sociales el álbum de fotos de sus vacaciones",
-     "id": "5694cca6f47b"
+     "published": "2026-12-27T05:00:00+00:00",
+     "copete": "El encuentro imaginario de Gardel y Sinatra debutará en uno de los teatros más importantes de la ciudad. Una muestra cualitativa de una obra que superó sus propios sueños y tiene ganas de seguir escribiendo su leyenda",
+     "id": "8ff8107c56e5"
     },
     {
      "title": "Bruce Willis ya no puede decir su frase más famosa de Duro de matar: cómo avanza su enfermedad",
@@ -239,14 +219,6 @@
      "published": "2026-12-26T17:50:26+00:00",
      "copete": "El actor padece demencia frontotemporal desde 2023. Su esposa contó que la enfermedad afectó la capacidad Willis para encontrar y formar palabras.",
      "id": "b59564b82a78"
-    },
-    {
-     "title": "MasterChef Celebrity prepara el repechaje: quiénes buscan una segunda oportunidad y qué famosos se suman",
-     "link": "https://www.clarin.com/espectaculos/masterchef-celebrity-prepara-repechaje-buscan-segunda-oportunidad-famosos-suman_0_DIHhTNFowh.html",
-     "source": "Clarín Espectáculos",
-     "published": "2026-12-26T15:45:34+00:00",
-     "copete": "Cinco participantes eliminados volverán a las cocinas de Telefe para intentar recuperar su lugar en la competencia. La instancia también tendrá tres incorporaciones.",
-     "id": "998d66756c73"
     }
    ]
   },
@@ -255,6 +227,13 @@
    "title": "Salidas en Buenos Aires",
    "mode": "titulares",
    "items": [
+    {
+     "title": "Geoff Tate tocará Operation: Mindcrime completo por última vez en Buenos Aires: 14 de enero de 2027",
+     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNN2dpY3lRa28tdVRacF9FWmZOOWZNQWtRSTFCUGdaZ1c3a3g0bjFlUVJSellPS1o2NmYwMnl2OXliRUtjOGdLb3R1Zm1SS21aWnBEcEwwdWlIcW0yN09rZy01eG12dDFtdzZhTEE2Q29NYU5vYy1SMjVIUjlZV3RwWjlzRWJ0Y0xSb08ycXlabDJNc0swbWVIY1VmcW9GMHNLbFFfNHBsdmgyd1Jlb29vQkgtM1prdjNfVzZzS3l3Und0M2JiMWNzTFVfbGhDWVVwZzUxQWZjTHNKd04wdUE?oc=5",
+     "source": "El Club Del Rock",
+     "published": "2026-12-27T12:47:17+00:00",
+     "id": "105495b629dd"
+    },
     {
      "title": "Cartelera de Espectáculos y Eventos",
      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZGstRjdDZ094N24wejlwcEVoV1k2QmVReGRkX2tlbFZMTkZjYVhxWnRSdlpRZjZEbjJKM1VXT3F4Nlp3NG1XRHUzcURmZ2RUaE1lYjZKcHRCTGM1SmxlR3ViZXI1R000cXltM1hVUUJXZHdqS2k5Ri1QX2VVc1FlTi1ydjA?oc=5",
@@ -282,13 +261,6 @@
      "source": "Indie Hoy",
      "published": "2026-12-26T13:47:39+00:00",
      "id": "43611e3fd5d0"
-    },
-    {
-     "title": "Balance del teatro en 2026: qué dijeron las artes escénicas sobre el ánimo y las grietas de estos tiempos",
-     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOWnJYNG93V1hfRzVNM1dUZV9FN255TnNsTGM4YjdaTTQ2a0h2X0d6R3liWUpOTkt4WllhZUJVYW0zUnM3SGVWTmpSMDhEOGdNVnlybXlKYWRtUG5TQ2lUaG1JNDJJVTBKQTVuZERsRnRpZFpBczhudjdEcW1Bem1FVVh1aUVxT2VpN0M1MHc3WDZZQnc2NlZNNmpCaC1vd1o3THFyYXVyaHVkQXpONjh3RHJ3Z2dZaXdGbUFz0gHAAUFVX3lxTE5wQ3hQUjdrMi1tUmt3dXFrN0NtS09KMFZJYm4wMEw4cnVxbk42cXRILXZ3UG9DN3JQZ1R5QXdUS1pKcWJlM0g5bTZmT0dsdE1nN2ZhdjQ3eVBFXzM5MThnU3l1RnFVZnQyM3RiTnhEbzhQaHJqMDR1Z1Q3dVV2cTN4Nmk3Z1FmS29OTnZMOFZ3VUFfQjdhbV9TU1dHWWtIS2lkZTVxQ05DYnVRSk81NGJrNmZlcEVkS0FVQmpIdUlzZQ?oc=5",
-     "source": "Clarin",
-     "published": "2026-12-26T09:00:34+00:00",
-     "id": "9d5bf3c7e1f8"
     },
     {
      "title": "Agenda cultural bonaerense",
@@ -333,84 +305,84 @@
    "mode": "titulares",
    "items": [
     {
-     "title": "Una familia dejó su ciudad en EE.UU. y se mudó a 800 km para poder comprar una casa: “No lo cambiaría”",
-     "link": "https://www.lanacion.com.ar/estados-unidos/una-familia-dejo-su-ciudad-en-eeuu-y-se-mudo-a-800-km-para-poder-comprar-una-casa-no-lo-cambiaria-nid23122026/",
+     "title": "Qué hacer después de una comida abundante para aliviar hinchazón y pesadez digestiva",
+     "link": "https://www.infobae.com/salud/2026/12/27/que-hacer-despues-de-una-comida-abundante-para-aliviar-hinchazon-y-pesadez-digestiva/",
+     "source": "Infobae",
+     "published": "2026-12-27T16:47:33+00:00",
+     "copete": "Hidratación, fibra y movimiento moderado conforman tres pautas que especialistas recomiendan frente al malestar posterior a celebraciones, sin recurrir a restricciones extremas",
+     "id": "dd4d4d898d3c"
+    },
+    {
+     "title": "Autos 0 km sin vender: cuántos son y qué podría pasar con los fabricados en 2025",
+     "link": "https://www.infobae.com/economia/2026/12/27/autos-2025-sin-vender-cuantos-son-y-que-podria-pasar-con-vehiculos-que-en-pocos-dias-dejaran-de-ser-0-km/",
+     "source": "Infobae",
+     "published": "2026-12-27T16:46:10+00:00",
+     "copete": "Hay unos 140.000 autos nuevos estacionados esperando comprador. Menos del 10% son del año pasado. Oportunidad para usuarios y pérdida para marcas y concesionarios",
+     "id": "ab37f356d627"
+    },
+    {
+     "title": "Los hijos de Gwyneth Paltrow y Chris Martin aparecen juntos en unas fotos navideñas",
+     "link": "https://www.infobae.com/entretenimiento/2026/12/27/los-hijos-de-gwyneth-paltrow-y-chris-martin-aparecen-juntos-en-unas-fotos-navidenas/",
+     "source": "Infobae",
+     "published": "2026-12-27T16:44:08+00:00",
+     "copete": "La modelo de 22 años compartió las imágenes en Instagram con su hermano, músico de 20, y con las galletas que decoró ella misma",
+     "id": "020fa18e72f6"
+    },
+    {
+     "title": "Gustavo Quinteros, ilusionado como DT de Vélez: “Quiero ganar la Sudamericana; hay que pensar en grande”",
+     "link": "https://www.lanacion.com.ar/deportes/futbol/velez/gustavo-quinteros-ilusionado-como-dt-de-velez-quiero-ganar-la-sudamericana-hay-que-pensar-en-grande-nid27122026/",
      "source": "La Nación",
-     "published": "2026-12-27T08:38:00+00:00",
-     "copete": "Dejó Maryland para comprar una casa en Indiana, a unos 800 km: paga solo US$250 más por mes que su alquiler y cuenta cómo fue el cambio de vida allí.",
-     "id": "42e0069c4b44"
+     "published": "2026-12-27T16:41:08+00:00",
+     "copete": "Tras un paso por Gremio e Independiente, el técnico regresó al club de Liniers, donde ganó la Liga Profesional 2024",
+     "id": "5cb3a3a30915"
     },
     {
-     "title": "Asesinaron a disparos a un joven en La Plata y hay dos detenidos",
-     "link": "https://www.infobae.com/sociedad/policiales/2026/12/27/asesinaron-a-disparos-a-un-joven-en-la-plata-y-hay-dos-detenidos/",
+     "title": "Guía de Las Guerreras K-Pop en Netflix: películas, spin-offs y música de HUNTR/X",
+     "link": "https://www.infobae.com/tecno/2026/12/27/guia-de-las-guerreras-k-pop-en-netflix-peliculas-spin-offs-y-musica-de-huntrx/",
      "source": "Infobae",
-     "published": "2026-12-27T08:12:17+00:00",
-     "copete": "La víctima tenía 21 años y murió en el Hospital San Roque tras haber participado en una pelea. Según trascendió, los sospechosos se trasladaban en una moto",
-     "id": "59ed5ebccc58"
+     "published": "2026-12-27T16:39:10+00:00",
+     "copete": "La versión especial Canta con nosotros incorpora letras en pantalla con subtítulos y audio en español latino e inglés",
+     "id": "6c02cfa01be2"
     },
     {
-     "title": "Raphael y Ana Belén, dos veteranos de la canción española conmovieron con su interpretación del Himno al Amor",
-     "link": "https://www.infobae.com/generacion-silver/2026/12/27/raphael-y-ana-belen-dos-veteranos-de-la-cancion-espanola-dejan-una-inolvidable-interpretacion-del-himno-al-amor/",
-     "source": "Infobae",
-     "published": "2026-12-27T08:07:02+00:00",
-     "copete": "83 y 75 años respectivamente, y en el escenario una envidiable vitalidad y voces todavía jóvenes para entonar a dúo una de las canciones emblema de Edith Piaf haciendo vibrar los corazones en la gala de Navidad de RTVE",
-     "id": "87eb59a620be"
-    },
-    {
-     "title": "Horóscopo de la última semana de diciembre: qué esperar signo por signo",
-     "link": "https://www.clarin.com/astrologia/horoscopo-ultima-semana-diciembre-esperar-signo-signo_0_Pi17wCBHyh.html",
-     "source": "Clarín",
-     "published": "2026-12-27T08:00:47+00:00",
-     "copete": "Balances, decisiones pendientes y expectativas por lo que viene. Las predicciones de la astróloga Rocío Sabatini para los últimos días del 2026 y los primeros del 2027.",
-     "id": "e2d1249b0f5e"
-    },
-    {
-     "title": "Montesquieu, filósofo y jurista francés: \"La democracia debe guardarse de dos excesos: el espíritu de desigualdad y el espíritu de igualdad extrema\"",
-     "link": "https://www.clarin.com/internacional/montesquieu-filosofo-jurista-frances-democracia-debe-guardarse-excesos-espiritu-desigualdad-espiritu-igualdad-extrema_0_Qv6TNzPQzf.html",
-     "source": "Clarín",
-     "published": "2026-12-27T08:00:46+00:00",
-     "copete": "Montesquieu advirtió que la democracia puede corromperse tanto por la desigualdad como por la igualdad extrema. En El espíritu de las leyes , explicó cómo esos excesos debilitan la libertad y pueden conducir al despotismo.",
-     "id": "8e671acfa363"
-    },
-    {
-     "title": "Conrado Estol, neurólogo, señala qué riesgos trae la pasividad en una etapa de cambios para la vejez",
-     "link": "https://www.lanacion.com.ar/sociedad/conrado-estol-neurologo-senala-que-riesgos-trae-la-pasividad-en-una-etapa-de-cambios-para-la-vejez-nid27122026/",
+     "title": "Karina Milei visitó Corrientes: se complica la situación en las provincias del Litoral con las inundaciones que no dan tregua",
+     "link": "https://www.lanacion.com.ar/sociedad/karina-milei-visito-corrientes-se-complica-la-situacion-en-las-provincias-del-litoral-con-las-nid27122026/",
      "source": "La Nación",
-     "published": "2026-12-27T08:00:00+00:00",
-     "copete": "En una entrevista exclusiva para LA NACION, el especialista profundizó en la necesidad de abandonar la noción tradicional de tercera edad e incorporar los pilares fundamentales para alcanzar una longevidad saludable",
-     "id": "375961cbcaf7"
+     "published": "2026-12-27T16:27:06+00:00",
+     "copete": "En Paso de la Patria la crecida del Paraná afecta a casi el 80% de la localidad y más de 400 familias se fueron por sus propios medios; la funcionaria llegó a la zona con una comitiva de ministros",
+     "id": "d97f9ed179ff"
     },
     {
-     "title": "El cine, el teatro, el amor y cuando un presidente lo convocó a su gobierno porque era “insobornable”: las mil vidas de Oscar Martínez",
-     "link": "https://www.infobae.com/reportajes/2026/12/27/el-cine-el-teatro-el-amor-y-cuando-un-presidente-lo-convoco-a-su-gobierno-porque-era-insobornable-las-mil-vidas-de-oscar-martinez/",
-     "source": "Infobae",
-     "published": "2026-12-27T07:49:07+00:00",
-     "copete": "El actor y dramaturgo argentino regresa al teatro después de catorce años con \"Madame Bovary soy yo\", una obra que escribió, dirige y protagoniza. Cómo es dirigirse a uno mismo, cómo fueron sus transiciones del cine al teatro y viceversa…",
-     "id": "b9694f5fe634"
+     "title": "Cuándo se estrena Avenida Brasil 2: se conoció el primer tráiler oficial",
+     "link": "https://www.lanacion.com.ar/espectaculos/cuando-se-estrena-avenida-brasil-2-se-conocio-el-primer-trailer-oficial-nid27122026/",
+     "source": "La Nación",
+     "published": "2026-12-27T16:19:31+00:00",
+     "copete": "La exitosa telenovela brasileña vuelve a la pantalla chica en 2027 con el mismo elenco que en la primera temporada; después de 14 años se reveló la trama principal",
+     "id": "c99390b8e08c"
     },
     {
-     "title": "“No quise matarlo”: declaró el acusado por el crimen ocurrido durante un asado en Mar del Plata",
-     "link": "https://www.infobae.com/sociedad/policiales/2026/12/27/no-quise-matarlo-declaro-el-acusado-por-el-crimen-ocurrido-durante-un-asado-en-mar-del-plata/",
-     "source": "Infobae",
-     "published": "2026-12-27T07:43:38+00:00",
-     "copete": "El sospechoso aportó una nueva versión a la Justicia, en donde se dio a conocer que los involucrados habrían mantenido una discusión previa",
-     "id": "b2e9a76ffb34"
+     "title": "Dibu Martínez y un manotazo salvador para Chelsea en el triunfo ante Coventry City en la Premier League",
+     "link": "https://www.lanacion.com.ar/deportes/futbol/dibu-martinez-y-un-manotazo-salvador-para-chelsea-frente-a-coventry-city-en-la-premier-league-nid27122026/",
+     "source": "La Nación",
+     "published": "2026-12-27T16:10:21+00:00",
+     "copete": "El arquero argentino fue el protagonista de una atajada espectacular y evitó el empate momentáneo; Valentín Barco ingresó pocos minutos",
+     "id": "b5abee1d6599"
     },
     {
-     "title": "¿Contribuyente en EE.UU.? Estas son los límites y deducciones del IRS que conviene revisar antes de terminar el 2026",
-     "link": "https://www.clarin.com/estados-unidos/contribuyente-eeuu-limites-deducciones-irs-conviene-revisar-terminar-2026_0_vITpZWbRu4.html",
+     "title": "El mensaje de Silvio Rodríguez que se viralizó ante una posible invasión de Estados Unidos a Cuba: “Mucha gente prefiere morir antes que rendirse”",
+     "link": "https://www.clarin.com/mundo/mensaje-silvio-rodriguez-viralizo-posible-invasion-estados-unidos-cuba-mucha-gente-prefiere-morir-rendirse_0_hsCXb6H3EC.html",
      "source": "Clarín",
-     "published": "2026-12-27T07:12:46+00:00",
-     "copete": "La reforma fiscal aprobada en 2025 impacta de lleno en la próxima declaración. La próxima temporada de impuestos comienza en abril de 2027.",
-     "id": "ae90945cfe51"
+     "published": "2026-12-27T16:02:28+00:00",
+     "copete": "El músico cubano describió el deterioro económico y social de la isla y reconoció que nunca había visto a su país en una situación tan crítica. “Quieren exterminarnos como pueblo”, advirtió ante las amenazas de Washington.",
+     "id": "0e75904ca7a3"
     },
     {
-     "title": "Elenor Mak, empresaria de ascendencia china: \"Mi muñeca se hizo viral, pero las ventas apenas aumentaron. Luego, Amazon la incluyó en su catálogo navideño y se agotó\"",
-     "link": "https://www.clarin.com/estados-unidos/elenor-mak-empresaria-ascendencia-china-muneca-hizo-viral-ventas-apenas-aumentaron-luego-amazon-incluyo-catalogo-navideno-agoto_0_1uUCIjPess.html",
+     "title": "Sin rejas ni muros: la curiosa cárcel alemana donde los presos conviven con familias",
+     "link": "https://www.clarin.com/internacional/rejas-muros-curiosa-carcel-alemana-presos-conviven-familias_0_7Rl3WDYwhF.html",
      "source": "Clarín",
-     "published": "2026-12-27T07:02:46+00:00",
-     "copete": "Encontró una oportunidad de negocio en el mundo de los juguetes, creó su propia muñeca y llamó la atención de Amazon.",
-     "id": "388a415c97a8"
+     "published": "2026-12-27T15:53:24+00:00",
+     "copete": "Ubicada en el sur del país, esta institución rompe con el modelo tradicional de castigo para los delincuentes. Los testimonios de una familia que es parte de ella y de un presidiario.",
+     "id": "8f4c5e1552ba"
     }
    ]
   },
@@ -420,20 +392,44 @@
    "mode": "titulares",
    "items": [
     {
+     "title": "Israel mata al jefe militar de Hezbolá en un ataque aéreo cerca de Beirut",
+     "link": "https://www.bbc.com/mundo/articles/ck2003991qd9o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Mundo",
+     "published": "2026-12-27T15:54:58+00:00",
+     "copete": "Desde que iniciaron los ataques al Líbano por parte de Israel han muerto más de 4.000 personas entre civiles y militantes del grupo radical islamista.",
+     "id": "bead71c0cd46"
+    },
+    {
+     "title": "Ola de calor asociada al Niño deja 13 muertos en dos regiones en Bolivia mientras que en La Paz las lluvias causan la muerte de 9 personas",
+     "link": "https://www.bbc.com/mundo/articles/cq3dd58lex2go?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Mundo",
+     "published": "2026-12-27T14:12:31+00:00",
+     "copete": "Varios países sudamericanos están sufriendo las consecuencias mortales de fenómenos meteorológicos vinculados a El Niño, entre ellos Bolivia.",
+     "id": "6ce7d0df1d8a"
+    },
+    {
+     "title": "\"Mi padre me robó mi buen nombre y me dejó sólo la fama vacía de ser su hijo\": la verdadera historia de Christopher Robin, el niño que inspiró los libros de Winnie the Pooh",
+     "link": "https://www.bbc.com/mundo/articles/cm4gn21kpyd9o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Mundo",
+     "published": "2026-12-27T13:01:29+00:00",
+     "copete": "El primer libro de Winnie the Pooh de A.A. Milne se publicó hace un siglo y, desde entonces, generaciones de niños lo aman. Pero su inspiración, el propio hijo del autor, le dijo a la BBC que \"huía cuando la gente abordaba el tema\".",
+     "id": "bcde62b0e8ee"
+    },
+    {
+     "title": "La curiosa prisión en Alemania sin rejas ni muros donde una familia convive con jóvenes delincuentes",
+     "link": "https://www.bbc.com/mundo/articles/crlyy30n5zyvo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Mundo",
+     "published": "2026-12-27T10:47:53+00:00",
+     "copete": "Un proyecto familiar que apuesta por dar una segunda oportunidad y creer en el prójimo. Pero que también tiene sus desafíos.",
+     "id": "f068b552dcfc"
+    },
+    {
      "title": "Israel pugna por cambiar de rumbo",
      "link": "https://elpais.com/internacional/2026-12-27/israel-pugna-por-cambiar-de-rumbo.html",
      "source": "El País Internacional",
      "published": "2026-12-27T07:37:38+00:00",
      "copete": "Nadie promueve tan intensamente la idea de que se trata de un viraje radical como Netanyahu, mientras Eisenkot se mueve con pies de plomo",
      "id": "9da5e80897ca"
-    },
-    {
-     "title": "Por qué las superpotencias del mundo son más frágiles de lo que parecen",
-     "link": "https://www.bbc.com/mundo/articles/cw1llnn0jyqzo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Mundo",
-     "published": "2026-12-27T05:02:38+00:00",
-     "copete": "¿Podría un cambio repentino producirse más rápidamente de lo que nadie piensa?, pregunta el editor de asuntos internacionales de la BBC.",
-     "id": "bf129b319890"
     },
     {
      "title": "Palizas a los presos palestinos, violaciones y sarna, el atroz legado penitenciario de Netanyahu: “Ojalá hubiese muerto antes de entrar”",
@@ -458,30 +454,6 @@
      "published": "2026-12-27T04:45:01+00:00",
      "copete": "La idea de una operación para cambiar el régimen en La Habana abre un frente interno en Estados Unidos. Los demócratas, que controlarán el Congreso, han prometido obstaculizarla, pero el presidente aún tendría margen",
      "id": "47f2596ca74f"
-    },
-    {
-     "title": "Un buque de guerra de EE.UU. es visto frente a las costas de Cuba en medio de tensiones con el gobierno de la isla",
-     "link": "https://www.bbc.com/mundo/articles/cke88e7l3572o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Mundo",
-     "published": "2026-12-26T22:44:01+00:00",
-     "copete": "El USS Hershel \"Woody\" Williams llevaba en su cubierta cuatro helicópteros de la unidad que participó en la captura de Nicolás Maduro en Venezuela hace casi un año.",
-     "id": "c943083bcac3"
-    },
-    {
-     "title": "\"¡Qué bello es vivir!\": por qué esta clásica película navideña estuvo en la mira del FBI",
-     "link": "https://www.bbc.com/mundo/articles/cqy0e6z64ln6o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Mundo",
-     "published": "2026-12-26T18:41:51+00:00",
-     "copete": "Lo que hoy es un clásico navideño tuvo una recepción decepcionante en la taquilla y hasta estuvo en la mira de las autoridades por su supuesto mensaje \"antiamericano\" y \"comunista\".",
-     "id": "533cd3fcc127"
-    },
-    {
-     "title": "La rareza evolutiva del hoacín, el \"pájaro apestoso\" amazónico que come como una vaca",
-     "link": "https://www.bbc.com/mundo/articles/cv988dnlr1ywo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Mundo",
-     "published": "2026-12-26T17:01:53+00:00",
-     "copete": "El hoatzin nace con garras en las alas, trepa a los árboles, nada antes de poder volar y digiere la comida como una vaca. Su evolución sigue siendo un enigma para los científicos.",
-     "id": "4668dce5701a"
     }
    ]
   }
@@ -503,8 +475,13 @@
    "error": "HTTP Error 429: Too Many Requests"
   },
   {
-   "section": "moda",
-   "feed": "Vogue en español (Google News)",
+   "section": "oncologia",
+   "feed": "OncLive",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "section": "oncologia",
+   "feed": "ASCO Post",
    "error": "HTTP Error 429: Too Many Requests"
   }
  ]
