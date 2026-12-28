@@ -1,6 +1,34 @@
 {
-  "generated_at": "2026-12-27T22:09:03Z",
+  "generated_at": "2026-12-28T10:15:00Z",
   "summaries": {
+    "620d96562692": {
+      "resumen": "Idecabtagene vicleucel (ide-cel) es una terapia CAR-T (células T con receptor de antígeno quimérico) dirigida contra BCMA (antígeno de maduración de células B), aprobada para el mieloma múltiple recaída o refractario. OncLive resume datos sobre neurotoxicidad que no cumple los criterios de ICANS (síndrome de neurotoxicidad asociado a células efectoras inmunes): sería poco frecuente pero potencialmente grave. Vale la pena mirarlo porque esta toxicidad atípica es una preocupación creciente con las terapias CAR-T anti-BCMA.",
+      "destacado": false,
+      "analisis": "Diseño: Análisis descriptivo/retrospectivo reportado por OncLive sobre la frecuencia y gravedad de neurotoxicidad no-ICANS asociada a ide-cel; sin acceso al abstract no se pueden precisar el tipo exacto de estudio (registro o cohorte institucional) ni el número de centros o pacientes.\nPoblación: Pacientes con mieloma múltiple recaída o refractario tratados con ide-cel (terapia CAR-T dirigida contra BCMA).\nIntervención: Ide-cel como terapia CAR-T; el artículo se centra en la toxicidad observada y no describe un comparador.\nResultados: No se dispone de cifras de incidencia ni de gravedad por no haber podido acceder al abstract.\nLimitaciones: Probable sesgo de reporte retrospectivo, posible subregistro de casos leves y dificultad para distinguir la causalidad de esta neurotoxicidad atípica de otras complicaciones neurológicas.\nMensaje: Alerta sobre una toxicidad neurológica infrecuente pero potencialmente grave tras CAR-T anti-BCMA que no se captura con los criterios estándar de ICANS, relevante para el monitoreo clínico de estos pacientes.\nNota: análisis sin acceso al abstract."
+    },
+    "7efb7d3c377a": {
+      "resumen": "OncLive repasa puntos clave del manejo clínico del cáncer de pulmón de células no pequeñas (CPCNP) con mutación en HER2 (receptor 2 del factor de crecimiento epidérmico humano) y el rol de los ensayos clínicos en esta población. Interesa porque HER2 es una diana terapéutica emergente en CPCNP con opciones de tratamiento en expansión.",
+      "destacado": false
+    },
+    "ae545aab58c8": {
+      "resumen": "Cuestionario semanal de OncLive para repasar las noticias recientes en mieloma, melanoma, linfoma del sistema nervioso central y cáncer de cabeza y cuello. Es un repaso de actualidad en formato de quiz, no un estudio.",
+      "destacado": false
+    },
+    "316d04e57694": {
+      "resumen": "El doctor Nirav Shah comenta en The ASCO Post sobre una terapia CAR-T (células T con receptor de antígeno quimérico) en tándem, dirigida simultáneamente contra CD20 y CD19, para el linfoma de células del manto (LCM) recaída o refractario. Interesa porque busca superar la resistencia que aparece con las terapias CAR-T dirigidas a un solo antígeno.",
+      "destacado": false,
+      "analisis": "Diseño: Comentario/entrevista en video de un experto (The ASCO Post) sobre una terapia CAR-T en tándem; no corresponde a un reporte primario de ensayo clínico con diseño, aleatorización ni número de pacientes propios detallados en la nota.\nPoblación: Pacientes con linfoma de células del manto (LCM) recaída o refractario.\nIntervención: Terapia CAR-T dirigida simultáneamente contra dos antígenos (CD20 y CD19), en comparación con el estándar de CAR-T dirigido a un solo antígeno (como CD19).\nResultados: No se dispone de cifras de eficacia o seguridad por tratarse de un comentario de experto sin datos cuantitativos ni acceso a un abstract.\nLimitaciones: Al ser una opinión/entrevista, no permite evaluar el rigor metodológico, el tamaño muestral ni la significancia estadística de los resultados que menciona.\nMensaje: Plantea el doble blanco (CD20/CD19) como estrategia para evitar la pérdida de antígeno, una de las principales causas de recaída tras CAR-T en LCM; su impacto real en la práctica dependerá de los datos formales del estudio que sustenta este abordaje.\nNota: análisis sin acceso al abstract."
+    },
+    "36ffe5da35d0": {
+      "resumen": "La doctora Jennifer Woyach comenta en The ASCO Post los resultados del estudio Alliance A041702, un ensayo clínico cooperativo en pacientes mayores sin tratamiento previo con leucemia linfocítica crónica (LLC). Vale la pena mirarlo porque compara esquemas de primera línea en una población de edad avanzada, habitualmente subrepresentada en los ensayos pivotales.",
+      "destacado": false,
+      "analisis": "Diseño: Ensayo clínico cooperativo del grupo Alliance for Clinical Trials in Oncology, identificado como A041702; el comentario en video no detalla aleatorización, cegamiento ni el número de centros o pacientes del estudio.\nPoblación: Pacientes de edad avanzada con leucemia linfocítica crónica (LLC), sin tratamiento previo.\nIntervención: Esquemas de primera línea basados en ibrutinib (inhibidor de la tirosina quinasa de Bruton), comparados con otro brazo de tratamiento del estudio; la nota no precisa el comparador exacto.\nResultados: No se dispone de cifras de supervivencia libre de progresión ni de supervivencia global, por tratarse de un comentario de experto sin acceso al abstract completo del estudio.\nLimitaciones: Sin el artículo original no puede evaluarse el tamaño muestral, la duración del seguimiento ni la significancia estadística de las diferencias reportadas.\nMensaje: Aporta evidencia específica para la población de adultos mayores con LLC, un grupo etario clave en esta enfermedad y habitualmente subrepresentado en los ensayos pivotales.\nNota: análisis sin acceso al abstract."
+    },
+    "b57d74ee68f0": {
+      "resumen": "En otro segmento de The ASCO Post, la doctora Jennifer Woyach profundiza sobre los esquemas con ibrutinib (inhibidor de la tirosina quinasa de Bruton) evaluados en pacientes mayores con leucemia linfocítica crónica (LLC) sin tratamiento previo, en el marco del estudio Alliance A041702. Interesa por su relevancia directa en la elección del tratamiento de primera línea en adultos mayores.",
+      "destacado": false,
+      "analisis": "Diseño: Comentario de experto (The ASCO Post) sobre los esquemas con ibrutinib del ensayo cooperativo Alliance A041702 en LLC; el video no detalla aleatorización, cegamiento ni tamaño muestral.\nPoblación: Pacientes de edad avanzada con leucemia linfocítica crónica (LLC), sin tratamiento previo.\nIntervención: Esquemas de primera línea que incluyen ibrutinib, comparados con el otro brazo del estudio Alliance A041702 (probablemente un régimen sin ibrutinib u otra combinación).\nResultados: No se dispone de cifras de eficacia ni de seguridad por falta de acceso al abstract del estudio original.\nLimitaciones: La ausencia del artículo completo impide valorar la magnitud del beneficio, la toxicidad relativa entre brazos y la robustez estadística.\nMensaje: Refuerza el rol de los inhibidores de BTK (tirosina quinasa de Bruton) como pilar del tratamiento de primera línea en LLC en adultos mayores, población con necesidades terapéuticas particulares por sus comorbilidades.\nNota: análisis sin acceso al abstract."
+    },
     "6bdaf4535b76": {
       "resumen": "Un artículo de opinión en el Journal of Clinical Oncology (JCO) discute si, tras una buena respuesta a la terapia neoadyuvante (el tratamiento sistémico previo a la cirugía), se puede directamente omitir la cirugía en cáncer de mama. Vale la pena seguirlo porque es uno de los debates más activos sobre desescalar tratamientos sin perder eficacia.",
       "destacado": false,
@@ -19,6 +47,24 @@
       "resumen": "JUPITER-02 es un ensayo clínico de fase III que evaluó toripalimab (un inhibidor de PD-1, la proteína de muerte celular programada 1 que ayuda a reactivar la respuesta inmune contra el tumor) sumado a quimioterapia como primera línea en el carcinoma nasofaríngeo recurrente o metastásico. Esta publicación del Journal of Clinical Oncology (JCO) presenta el seguimiento a seis años de supervivencia y calidad de vida. Vale la pena mirarlo porque los datos de supervivencia a tan largo plazo son poco frecuentes en inmunoterapia para este tumor.",
       "destacado": true,
       "analisis": "Diseño: Ensayo clínico fase III, aleatorizado (JUPITER-02), con un nuevo reporte de seguimiento a seis años centrado en supervivencia y calidad de vida; el título no precisa el cegamiento ni el número de centros o de pacientes de este análisis de seguimiento.\nPoblación: Pacientes con carcinoma nasofaríngeo recurrente o metastásico tratados en primera línea.\nIntervención: Toripalimab (inhibidor de PD-1, la proteína de muerte celular programada 1) sumado a quimioterapia, frente al comparador original del estudio (quimioterapia más placebo).\nResultados: No se dispone de cifras (supervivencia global, razón de riesgo, intervalos de confianza) a partir del título; no se pudo acceder al abstract por una restricción de red en esta corrida.\nLimitaciones: Sin el abstract no puede precisarse la magnitud del beneficio a largo plazo, la proporción de pacientes con seguimiento completo a los seis años ni los resultados específicos de calidad de vida.\nMensaje: Un seguimiento a seis años en carcinoma nasofaríngeo avanzado aporta datos de durabilidad poco habituales en inmunoterapia para este tumor, relevantes para sostener a toripalimab más quimioterapia como estándar de primera línea.\nNota: análisis sin acceso al abstract."
+    },
+    "5442a505f7cf": {
+      "resumen": "Vietnam.vn repasa las tendencias clave que marcan la temporada de moda de fin de año."
+    },
+    "87b55cc25157": {
+      "resumen": "Vogue México explica, de la mano de una microbióloga y una dermatóloga, por qué tender la ropa al aire libre es un hábito nórdico con beneficios para la piel."
+    },
+    "98b94b0181b1": {
+      "resumen": "El Espectador repasa en fotos los colores que marcarán las tendencias de moda en 2027."
+    },
+    "d7a8fdfdc35c": {
+      "resumen": "El maquillador David Deibis adelanta a Lecturas la tendencia en iluminadores de maquillaje para 2027: un efecto de brillo natural y difuminado, sin que se note dónde empieza el producto."
+    },
+    "c6f844f78492": {
+      "resumen": "MinutoUno repasa los estrenos teatrales que ya conquistaron al público en Mar del Plata de cara al verano."
+    },
+    "9d5bf3c7e1f8": {
+      "resumen": "Clarín hace un balance del teatro en 2026 y repasa qué dijeron las artes escénicas sobre el ánimo social y las grietas de la actualidad."
     },
     "b572f93dc1ff": {
       "resumen": "Página|12 repasa la agenda cultural de la provincia de Buenos Aires, con propuestas para disfrutar en estos días."
@@ -41,14 +87,8 @@
     "ced72493947f": {
       "resumen": "El Destape propone cinco planes para disfrutar en la Ciudad antes de que termine 2026, en el último fin de semana del año."
     },
-    "65321db838b4": {
-      "resumen": "Cadena 3 Argentina conversa con el dramaturgo Javier Daulte sobre el vínculo entre el teatro y la sociedad, a propósito del estreno de su obra en Buenos Aires."
-    },
     "43611e3fd5d0": {
       "resumen": "Indie Hoy repasa la presentación de Andrés Calamaro en el Movistar Arena."
-    },
-    "0cf37403e76d": {
-      "resumen": "NecocheaNet presenta la cartelera de espectáculos y eventos de la zona."
     },
     "9643215af207": {
       "resumen": "Vogue recupera el desfile prêt-à-porter de Gucci de la primavera 1997, un clásico de los archivos de la casa italiana."
@@ -56,20 +96,8 @@
     "8622b46e0731": {
       "resumen": "Amexi adelanta las tendencias que marcarán la moda en 2027, con el color \"Aqua Splash\" como protagonista."
     },
-    "20cb57c7b9b8": {
-      "resumen": "La influencer española Violeta Mangriñán reflota los botines Timberland, un clásico noventoso que, según La Razón, volverá a imponerse en 2027."
-    },
-    "bb220af732cc": {
-      "resumen": "El Universal repasa qué tendencias de moda vale la pena llevar a 2027 y qué prendas conviene dejar atrás."
-    },
-    "810b925668ff": {
-      "resumen": "La modelo argentina Pampita luce una bikini con estampado de leopardo que, según Caras, será tendencia este verano."
-    },
     "cfdf1645c839": {
       "resumen": "La empresaria estadounidense Kim Kardashian lució un look navideño de estilo vintage inspirado en la Reina de las Nieves."
-    },
-    "09f0e236cfdc": {
-      "resumen": "Vogue España anticipa el regreso de las boas de plumas como tendencia inesperada para la primavera 2027."
     },
     "105495b629dd": {
       "resumen": "El cantante Geoff Tate, ex Queensrÿche, tocará por última vez en Buenos Aires el álbum completo \"Operation: Mindcrime\", el 14 de enero de 2027."
