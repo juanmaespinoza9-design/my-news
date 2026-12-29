@@ -1,14 +1,10 @@
 {
-  "generated_at": "2026-12-28T22:07:40Z",
+  "generated_at": "2026-12-29T10:09:09Z",
   "summaries": {
     "620d96562692": {
       "resumen": "Idecabtagene vicleucel (ide-cel) es una terapia CAR-T (células T con receptor de antígeno quimérico) dirigida contra BCMA (antígeno de maduración de células B), aprobada para el mieloma múltiple recaída o refractario. OncLive resume datos sobre neurotoxicidad que no cumple los criterios de ICANS (síndrome de neurotoxicidad asociado a células efectoras inmunes): sería poco frecuente pero potencialmente grave. Vale la pena mirarlo porque esta toxicidad atípica es una preocupación creciente con las terapias CAR-T anti-BCMA.",
       "destacado": false,
       "analisis": "Diseño: Análisis descriptivo/retrospectivo reportado por OncLive sobre la frecuencia y gravedad de neurotoxicidad no-ICANS asociada a ide-cel; sin acceso al abstract no se pueden precisar el tipo exacto de estudio (registro o cohorte institucional) ni el número de centros o pacientes.\nPoblación: Pacientes con mieloma múltiple recaída o refractario tratados con ide-cel (terapia CAR-T dirigida contra BCMA).\nIntervención: Ide-cel como terapia CAR-T; el artículo se centra en la toxicidad observada y no describe un comparador.\nResultados: No se dispone de cifras de incidencia ni de gravedad por no haber podido acceder al abstract.\nLimitaciones: Probable sesgo de reporte retrospectivo, posible subregistro de casos leves y dificultad para distinguir la causalidad de esta neurotoxicidad atípica de otras complicaciones neurológicas.\nMensaje: Alerta sobre una toxicidad neurológica infrecuente pero potencialmente grave tras CAR-T anti-BCMA que no se captura con los criterios estándar de ICANS, relevante para el monitoreo clínico de estos pacientes.\nNota: análisis sin acceso al abstract."
-    },
-    "7efb7d3c377a": {
-      "resumen": "OncLive repasa puntos clave del manejo clínico del cáncer de pulmón de células no pequeñas (CPCNP) con mutación en HER2 (receptor 2 del factor de crecimiento epidérmico humano) y el rol de los ensayos clínicos en esta población. Interesa porque HER2 es una diana terapéutica emergente en CPCNP con opciones de tratamiento en expansión.",
-      "destacado": false
     },
     "316d04e57694": {
       "resumen": "El doctor Nirav Shah comenta en The ASCO Post sobre una terapia CAR-T (células T con receptor de antígeno quimérico) en tándem, dirigida simultáneamente contra CD20 y CD19, para el linfoma de células del manto (LCM) recaída o refractario. Interesa porque busca superar la resistencia que aparece con las terapias CAR-T dirigidas a un solo antígeno.",
@@ -44,20 +40,11 @@
       "destacado": true,
       "analisis": "Diseño: Ensayo clínico fase III, aleatorizado (JUPITER-02), con un nuevo reporte de seguimiento a seis años centrado en supervivencia y calidad de vida; el título no precisa el cegamiento ni el número de centros o de pacientes de este análisis de seguimiento.\nPoblación: Pacientes con carcinoma nasofaríngeo recurrente o metastásico tratados en primera línea.\nIntervención: Toripalimab (inhibidor de PD-1, la proteína de muerte celular programada 1) sumado a quimioterapia, frente al comparador original del estudio (quimioterapia más placebo).\nResultados: No se dispone de cifras (supervivencia global, razón de riesgo, intervalos de confianza) a partir del título; no se pudo acceder al abstract por una restricción de red en esta corrida.\nLimitaciones: Sin el abstract no puede precisarse la magnitud del beneficio a largo plazo, la proporción de pacientes con seguimiento completo a los seis años ni los resultados específicos de calidad de vida.\nMensaje: Un seguimiento a seis años en carcinoma nasofaríngeo avanzado aporta datos de durabilidad poco habituales en inmunoterapia para este tumor, relevantes para sostener a toripalimab más quimioterapia como estándar de primera línea.\nNota: análisis sin acceso al abstract."
     },
-    "c6f844f78492": {
-      "resumen": "MinutoUno repasa los estrenos teatrales que ya conquistaron al público en Mar del Plata de cara al verano."
-    },
     "b572f93dc1ff": {
       "resumen": "Página|12 repasa la agenda cultural de la provincia de Buenos Aires, con propuestas para disfrutar en estos días."
     },
     "f5f9539ba494": {
       "resumen": "El Destape propone planes gratuitos para hacer en la Ciudad de Buenos Aires el fin de semana del 26 y 27 de diciembre, tras los festejos de Navidad."
-    },
-    "01de557e5ad4": {
-      "resumen": "Una selección de ocho propuestas de take away de restaurantes porteños para celebrar Navidad y Año Nuevo en casa."
-    },
-    "f8be9f4f7b25": {
-      "resumen": "Siete planes imperdibles para disfrutar en Buenos Aires durante el último fin de semana de 2026."
     },
     "ced72493947f": {
       "resumen": "El Destape propone cinco planes para disfrutar en la Ciudad antes de que termine 2026, en el último fin de semana del año."
@@ -65,45 +52,18 @@
     "9643215af207": {
       "resumen": "Vogue recupera el desfile prêt-à-porter de Gucci de la primavera 1997, un clásico de los archivos de la casa italiana."
     },
-    "105495b629dd": {
-      "resumen": "El cantante Geoff Tate, ex Queensrÿche, tocará por última vez en Buenos Aires el álbum completo \"Operation: Mindcrime\", el 14 de enero de 2027."
-    },
     "74ffa49ec4e6": {
       "resumen": "OncLive agrupa en su resumen semanal “Five Under 5” los cinco videos más vistos sobre oncología, con entrevistas breves a especialistas de distintos tumores. Sirve como puntapié rápido para detectar qué temas generaron más interés clínico esa semana.",
       "destacado": false
     },
-    "eefdeb8d1232": {
-      "resumen": "ORACLE es un ensayo clínico de fase II, aleatorizado, abierto y unicéntrico publicado en The Lancet Oncology que compara la quimioterapia adyuvante (posterior a la cirugía) guiada por el perfil de sensibilidad a drogas de organoides (cultivos tridimensionales derivados del propio tumor del paciente) contra la elección habitual del médico tratante, en cáncer de páncreas. Vale la pena mirarlo porque es uno de los primeros ensayos aleatorizados que testea la medicina de precisión basada en organoides para elegir el esquema de quimioterapia adyuvante.",
-      "destacado": false,
-      "analisis": "Diseño: Ensayo clínico fase II, aleatorizado, abierto (sin cegamiento) y unicéntrico (ORACLE); sin acceso al abstract no se puede precisar el número exacto de pacientes incluidos.\nPoblación: Pacientes con cáncer de páncreas resecado, candidatos a quimioterapia adyuvante.\nIntervención: Selección del esquema de quimioterapia adyuvante guiada por el perfil de sensibilidad a drogas de organoides (cultivos tridimensionales derivados del tumor del propio paciente), frente a la elección habitual del médico tratante (physicians' choice).\nResultados: No se dispone de cifras de supervivencia libre de recaída ni de supervivencia global por no haber podido acceder al abstract (host bloqueado por la política de red en esta corrida).\nLimitaciones: Diseño unicéntrico y abierto, lo que limita la generalización y expone a sesgo de selección; el tiempo y costo de generar organoides puede dificultar su aplicación fuera de centros especializados.\nMensaje: Si los resultados son positivos, aportaría la primera evidencia aleatorizada de que la medicina de precisión basada en organoides puede mejorar la selección de quimioterapia adyuvante en cáncer de páncreas, un tumor con pocas herramientas de personalización terapéutica.\nNota: análisis sin acceso al abstract."
-    },
-    "048d0aacff8b": {
-      "resumen": "Editorial de acompañamiento en The Lancet Oncology sobre el ensayo ORACLE, que discute el rol de los organoides derivados de tumor para guiar la quimioterapia adyuvante en cáncer de páncreas. Da contexto crítico sobre las fortalezas y los desafíos prácticos de este enfoque de medicina de precisión.",
-      "destacado": false
-    },
     "5d1ff3cd2133": {
       "resumen": "Vogue repasa el desfile otoño 1997 de Gucci, un clásico de archivo que sigue inspirando colecciones actuales."
-    },
-    "54ca53dafa07": {
-      "resumen": "La tendencia viral de desfiles de moda generados con inteligencia artificial, adoptada por famosos como Aaron Mercury y Kim Shantal, y cómo sumarse a ella."
-    },
-    "fb5360053467": {
-      "resumen": "GQ repasa las tendencias de moda masculina que quedarán atrás de cara a 2027."
-    },
-    "71933aaec67a": {
-      "resumen": "Especialistas en decoración de El Mueble advierten que tendencias de 2026 como el tapizado bouclé y las lámparas seta ya empiezan a sentirse sobreusadas."
     },
     "f57dfbfdfe55": {
       "resumen": "Vogue México presenta siete cortes de pelo en tendencia para arrancar 2027 con un cambio de look."
     },
     "66ef76877dd5": {
       "resumen": "Vogue repasa, en su edición en inglés, los siete cortes de pelo que serán tendencia en 2027."
-    },
-    "85a09ddd440c": {
-      "resumen": "Vogue España eligió los diez estilismos en pareja más recordados de 2026."
-    },
-    "736ee81434db": {
-      "resumen": "Vogue España entrevista a duna, la nueva incorporación del colectivo Rusia IDK, sobre su camino en la música sin apoyo económico inicial."
     },
     "2ebb3eddf613": {
       "resumen": "La banda de heavy metal Rata Blanca vuelve a presentarse en el Teatro Flores durante 2027."
@@ -113,6 +73,36 @@
     },
     "4608bb9dac62": {
       "resumen": "Time Out seleccionó siete shows de stand up para ver en Buenos Aires durante el verano."
+    },
+    "dc32e5a2437c": {
+      "resumen": "El doctor Daniel J. George, oncólogo especializado en tumores genitourinarios, conversa en OncLive sobre cómo construir una cultura de equipo que perdure en el tiempo y sobre el arte de sostener el equilibrio entre la práctica clínica y la vida personal. Vale la pena mirarlo por su mirada sobre el liderazgo y el bienestar profesional en oncología, un tema cada vez más presente en la conversación médica."
+    },
+    "4eb16a940e4e": {
+      "resumen": "Un repaso por los modelos de bolsos que se impondrán como tendencia este invierno."
+    },
+    "66ffa2a76ba5": {
+      "resumen": "Una costumbre nórdica para secar la ropa promete un aroma a limpio y suma bienestar a la rutina del hogar."
+    },
+    "b526f8320e8d": {
+      "resumen": "De cara al Año Nuevo 2027, un color nuevo le quita protagonismo al blanco y se impone en las tendencias de moda."
+    },
+    "8ecbd547db32": {
+      "resumen": "Las plumas se consolidaron como una de las grandes tendencias del año y estas celebridades las lucieron mejor que nadie."
+    },
+    "d12eb5ce283c": {
+      "resumen": "Las sillas de comedor quedan atrás: la tendencia de 2027 propone muebles que ahorran espacio y suman guardado."
+    },
+    "784bcd897118": {
+      "resumen": "La bailarina Marianela Núñez fue distinguida por el Teatro Colón con el Diploma de Honor en reconocimiento a su destacada trayectoria internacional."
+    },
+    "a1a04cbe80a0": {
+      "resumen": "La cantante Julia Zenko cuenta cómo sigue su agenda de shows y qué nuevos proyectos de teatro tiene en marcha."
+    },
+    "03645123b8ca": {
+      "resumen": "Un repaso por nueve restaurantes porteños con sus precios para cenar y recibir el Año Nuevo."
+    },
+    "3518f700ad68": {
+      "resumen": "Una guía de planes para este fin de semana en la Provincia, entre pan dulce, gauchos y carreras nocturnas."
     }
   }
 }
