@@ -1,10 +1,35 @@
 {
-  "generated_at": "2026-12-29T10:09:09Z",
+  "generated_at": "2026-12-29T22:09:34Z",
   "summaries": {
-    "620d96562692": {
-      "resumen": "Idecabtagene vicleucel (ide-cel) es una terapia CAR-T (células T con receptor de antígeno quimérico) dirigida contra BCMA (antígeno de maduración de células B), aprobada para el mieloma múltiple recaída o refractario. OncLive resume datos sobre neurotoxicidad que no cumple los criterios de ICANS (síndrome de neurotoxicidad asociado a células efectoras inmunes): sería poco frecuente pero potencialmente grave. Vale la pena mirarlo porque esta toxicidad atípica es una preocupación creciente con las terapias CAR-T anti-BCMA.",
+    "5d602dca651c": {
+      "resumen": "En OncLive, un oncólogo cuenta cómo su interés personal por la inmunología ayudó a impulsar el desarrollo del campo de la leucemia linfocítica crónica (LLC). Vale la pena mirarlo como mirada biográfica sobre cómo la investigación básica en inmunología terminó moldeando los tratamientos actuales de esta enfermedad.",
+      "destacado": false
+    },
+    "75facba7304b": {
+      "resumen": "OncLive repasa, a través de testimonios, cómo los vínculos personales entre mentores y mentoreados ayudan a formar a las nuevas generaciones de oncólogos. Sirve para pensar el rol de la mentoría en la formación médica más allá de lo estrictamente técnico.",
+      "destacado": false
+    },
+    "76c22e4a6be7": {
+      "resumen": "OncLive repasa el panorama de ensayos clínicos en curso y hacia dónde va el tratamiento del cáncer de pulmón a células pequeñas (CPCP), un tumor agresivo con pocas novedades terapéuticas en los últimos años. Vale la pena mirarlo como panorama general del pipeline de investigación en esta enfermedad.",
+      "destacado": false
+    },
+    "9f1573727972": {
+      "resumen": "Fe de erratas de JAMA Oncology que corrige errores en el resumen, los métodos, los resultados y la figura 3 de un artículo previo. Relevante solo para quienes siguen de cerca ese estudio puntual, ya que no aporta datos clínicos nuevos.",
+      "destacado": false
+    },
+    "fee07232889d": {
+      "resumen": "Ensayo clínico aleatorizado publicado en JAMA Oncology que compara sintilimab (un inhibidor de PD-1, la proteína de muerte celular programada 1) combinado con capecitabina versus capecitabina sola como tratamiento adyuvante en carcinoma nasofaríngeo localmente avanzado. Vale la pena mirarlo porque evalúa si sumar inmunoterapia después del tratamiento inicial mejora los resultados en una población con alto riesgo de recaída.",
+      "destacado": true,
+      "analisis": "Diseño: Ensayo clínico aleatorizado publicado en JAMA Oncology; el título no precisa la fase, el cegamiento ni el número de centros o de pacientes.\nPoblación: Pacientes con carcinoma nasofaríngeo localmente avanzado, en contexto adyuvante (después del tratamiento inicial).\nIntervención: Sintilimab (inhibidor de PD-1, la proteína de muerte celular programada 1) combinado con capecitabina, comparado contra capecitabina sola.\nResultados: No se dispone de cifras de supervivencia libre de enfermedad ni de supervivencia global por no haber podido acceder al abstract (host de PubMed bloqueado en esta sesión).\nLimitaciones: Sin el artículo completo no puede evaluarse el tamaño muestral, la duración del seguimiento ni la magnitud y significancia estadística del beneficio reportado.\nMensaje: Si se confirma el beneficio, sumar inmunoterapia a la quimioterapia adyuvante podría convertirse en una nueva opción para el carcinoma nasofaríngeo localmente avanzado con alto riesgo de recaída; a confirmar con el artículo completo.\nNota: análisis sin acceso al abstract."
+    },
+    "861c4b7a619f": {
+      "resumen": "Respuesta de los autores a una carta sobre la validación clínica de biomarcadores matemáticos para la terapia adaptativa (un enfoque que ajusta el tratamiento oncológico según la dinámica tumoral en tiempo real). Es un intercambio técnico entre especialistas, de interés para quienes siguen ese debate metodológico puntual.",
+      "destacado": false
+    },
+    "75005f4e1450": {
+      "resumen": "Resumen de autor en JAMA Oncology del mismo ensayo sobre sintilimab más capecitabina versus capecitabina sola en carcinoma nasofaríngeo localmente avanzado, pensado para una lectura rápida de los hallazgos principales del estudio completo.",
       "destacado": false,
-      "analisis": "Diseño: Análisis descriptivo/retrospectivo reportado por OncLive sobre la frecuencia y gravedad de neurotoxicidad no-ICANS asociada a ide-cel; sin acceso al abstract no se pueden precisar el tipo exacto de estudio (registro o cohorte institucional) ni el número de centros o pacientes.\nPoblación: Pacientes con mieloma múltiple recaída o refractario tratados con ide-cel (terapia CAR-T dirigida contra BCMA).\nIntervención: Ide-cel como terapia CAR-T; el artículo se centra en la toxicidad observada y no describe un comparador.\nResultados: No se dispone de cifras de incidencia ni de gravedad por no haber podido acceder al abstract.\nLimitaciones: Probable sesgo de reporte retrospectivo, posible subregistro de casos leves y dificultad para distinguir la causalidad de esta neurotoxicidad atípica de otras complicaciones neurológicas.\nMensaje: Alerta sobre una toxicidad neurológica infrecuente pero potencialmente grave tras CAR-T anti-BCMA que no se captura con los criterios estándar de ICANS, relevante para el monitoreo clínico de estos pacientes.\nNota: análisis sin acceso al abstract."
+      "analisis": "Diseño: Resumen de autor del mismo ensayo clínico aleatorizado sobre sintilimab más capecitabina versus capecitabina sola en carcinoma nasofaríngeo localmente avanzado, publicado en JAMA Oncology; no agrega metodología propia.\nPoblación: Pacientes con carcinoma nasofaríngeo localmente avanzado, en contexto adyuvante.\nIntervención: Sintilimab (inhibidor de PD-1) más capecitabina versus capecitabina sola.\nResultados: No se dispone de cifras por no haber podido acceder al abstract ni al artículo completo.\nLimitaciones: Al ser un resumen de autor, no reemplaza la lectura del artículo original para evaluar el detalle metodológico y estadístico.\nMensaje: Facilita la difusión rápida de los hallazgos del ensayo principal sobre sintilimab adyuvante en este tumor; ver el artículo completo para el análisis detallado.\nNota: análisis sin acceso al abstract."
     },
     "316d04e57694": {
       "resumen": "El doctor Nirav Shah comenta en The ASCO Post sobre una terapia CAR-T (células T con receptor de antígeno quimérico) en tándem, dirigida simultáneamente contra CD20 y CD19, para el linfoma de células del manto (LCM) recaída o refractario. Interesa porque busca superar la resistencia que aparece con las terapias CAR-T dirigidas a un solo antígeno.",
@@ -30,79 +55,59 @@
       "resumen": "Relato narrativo publicado en el Journal of Clinical Oncology (JCO) sobre un caso en el que un paciente derivado por sospecha de cáncer terminó sin ese diagnóstico. Aporta una reflexión sobre la incertidumbre diagnóstica y el impacto psicológico de la sospecha oncológica.",
       "destacado": false
     },
-    "75ab06d57d11": {
-      "resumen": "Estudio publicado en el Journal of Clinical Oncology (JCO) que evalúa cómo el ancho del margen quirúrgico se asocia con la necesidad de reoperación (re-excisión) en el carcinoma ductal in situ (una forma no invasiva de cáncer de mama). Importa porque puede ayudar a definir qué margen es suficiente para evitar cirugías repetidas.",
-      "destacado": false,
-      "analisis": "Diseño: Estudio retrospectivo; sin acceso al abstract no se puede precisar aleatorización, cegamiento ni número de centros o pacientes.\nPoblación: Pacientes con carcinoma ductal in situ (CDIS) tratadas con cirugía conservadora.\nIntervención: Evaluación del ancho del margen quirúrgico obtenido en la cirugía y su relación con la decisión de re-excisión.\nResultados: No disponibles sin el abstract.\nLimitaciones: Probable diseño retrospectivo y variabilidad entre centros en los criterios de margen considerado adecuado.\nMensaje: Podría aportar evidencia para ajustar el margen mínimo aceptable en CDIS y reducir reoperaciones innecesarias, a confirmar con el artículo completo.\nNota: análisis sin acceso al abstract."
-    },
-    "2f16a94c5b51": {
-      "resumen": "JUPITER-02 es un ensayo clínico de fase III que evaluó toripalimab (un inhibidor de PD-1, la proteína de muerte celular programada 1 que ayuda a reactivar la respuesta inmune contra el tumor) sumado a quimioterapia como primera línea en el carcinoma nasofaríngeo recurrente o metastásico. Esta publicación del Journal of Clinical Oncology (JCO) presenta el seguimiento a seis años de supervivencia y calidad de vida. Vale la pena mirarlo porque los datos de supervivencia a tan largo plazo son poco frecuentes en inmunoterapia para este tumor.",
-      "destacado": true,
-      "analisis": "Diseño: Ensayo clínico fase III, aleatorizado (JUPITER-02), con un nuevo reporte de seguimiento a seis años centrado en supervivencia y calidad de vida; el título no precisa el cegamiento ni el número de centros o de pacientes de este análisis de seguimiento.\nPoblación: Pacientes con carcinoma nasofaríngeo recurrente o metastásico tratados en primera línea.\nIntervención: Toripalimab (inhibidor de PD-1, la proteína de muerte celular programada 1) sumado a quimioterapia, frente al comparador original del estudio (quimioterapia más placebo).\nResultados: No se dispone de cifras (supervivencia global, razón de riesgo, intervalos de confianza) a partir del título; no se pudo acceder al abstract por una restricción de red en esta corrida.\nLimitaciones: Sin el abstract no puede precisarse la magnitud del beneficio a largo plazo, la proporción de pacientes con seguimiento completo a los seis años ni los resultados específicos de calidad de vida.\nMensaje: Un seguimiento a seis años en carcinoma nasofaríngeo avanzado aporta datos de durabilidad poco habituales en inmunoterapia para este tumor, relevantes para sostener a toripalimab más quimioterapia como estándar de primera línea.\nNota: análisis sin acceso al abstract."
-    },
-    "b572f93dc1ff": {
-      "resumen": "Página|12 repasa la agenda cultural de la provincia de Buenos Aires, con propuestas para disfrutar en estos días."
-    },
-    "f5f9539ba494": {
-      "resumen": "El Destape propone planes gratuitos para hacer en la Ciudad de Buenos Aires el fin de semana del 26 y 27 de diciembre, tras los festejos de Navidad."
-    },
-    "ced72493947f": {
-      "resumen": "El Destape propone cinco planes para disfrutar en la Ciudad antes de que termine 2026, en el último fin de semana del año."
-    },
-    "9643215af207": {
-      "resumen": "Vogue recupera el desfile prêt-à-porter de Gucci de la primavera 1997, un clásico de los archivos de la casa italiana."
-    },
-    "74ffa49ec4e6": {
-      "resumen": "OncLive agrupa en su resumen semanal “Five Under 5” los cinco videos más vistos sobre oncología, con entrevistas breves a especialistas de distintos tumores. Sirve como puntapié rápido para detectar qué temas generaron más interés clínico esa semana.",
-      "destacado": false
+    "8105c469d6d7": {
+      "resumen": "Vogue repasa el desfile de prêt-à-porter de Ralph Lauren del otoño 1995, un clásico de los archivos de la marca."
     },
     "5d1ff3cd2133": {
       "resumen": "Vogue repasa el desfile otoño 1997 de Gucci, un clásico de archivo que sigue inspirando colecciones actuales."
     },
-    "f57dfbfdfe55": {
-      "resumen": "Vogue México presenta siete cortes de pelo en tendencia para arrancar 2027 con un cambio de look."
+    "7e7689ad50a6": {
+      "resumen": "Un repaso de seis tendencias en zapatillas que se impondrán en la moda durante 2027."
     },
-    "66ef76877dd5": {
-      "resumen": "Vogue repasa, en su edición en inglés, los siete cortes de pelo que serán tendencia en 2027."
+    "88796fb24983": {
+      "resumen": "Las remeras básicas quedan atrás este verano: cuál es la prenda que se impone como la opción más elegante para 2027."
     },
-    "2ebb3eddf613": {
-      "resumen": "La banda de heavy metal Rata Blanca vuelve a presentarse en el Teatro Flores durante 2027."
+    "034c81d3fe99": {
+      "resumen": "Un repaso por diez looks de alfombra roja con los que Zendaya marcó tendencia y se consagró como ícono de estilo."
     },
-    "09be9c4a65e0": {
-      "resumen": "El Destape armó una guía de restaurantes porteños con menús y precios para festejar la llegada de 2027."
+    "72299e7da02e": {
+      "resumen": "Estilos, siluetas y terminaciones: así serán las zapatillas que van a dominar la moda en 2027."
     },
-    "4608bb9dac62": {
-      "resumen": "Time Out seleccionó siete shows de stand up para ver en Buenos Aires durante el verano."
+    "88d6dad43829": {
+      "resumen": "Vogue España presenta la 'Audi winter driving experience', una escapada de invierno para aprender a manejar sobre nieve y hielo."
     },
-    "dc32e5a2437c": {
-      "resumen": "El doctor Daniel J. George, oncólogo especializado en tumores genitourinarios, conversa en OncLive sobre cómo construir una cultura de equipo que perdure en el tiempo y sobre el arte de sostener el equilibrio entre la práctica clínica y la vida personal. Vale la pena mirarlo por su mirada sobre el liderazgo y el bienestar profesional en oncología, un tema cada vez más presente en la conversación médica."
+    "cfd184f505a9": {
+      "resumen": "Audi propone combinar una escapada a la nieve con una experiencia de manejo sobre hielo como plan de invierno."
     },
-    "4eb16a940e4e": {
-      "resumen": "Un repaso por los modelos de bolsos que se impondrán como tendencia este invierno."
+    "0d023181fe4d": {
+      "resumen": "La bailarina Marianela Núñez cierra el año con un reconocimiento especial y su despedida del Teatro Colón."
     },
-    "66ffa2a76ba5": {
-      "resumen": "Una costumbre nórdica para secar la ropa promete un aroma a limpio y suma bienestar a la rutina del hogar."
+    "a624f0000316": {
+      "resumen": "El Gobierno porteño condecoró a Marianela Núñez, considerada una de las mejores bailarinas del mundo y formada en el Teatro Colón."
     },
-    "b526f8320e8d": {
-      "resumen": "De cara al Año Nuevo 2027, un color nuevo le quita protagonismo al blanco y se impone en las tendencias de moda."
+    "c894944669c1": {
+      "resumen": "Marianela Núñez recibió un diploma de honor y una medalla de parte del Instituto Superior de Arte del Teatro Colón."
     },
-    "8ecbd547db32": {
-      "resumen": "Las plumas se consolidaron como una de las grandes tendencias del año y estas celebridades las lucieron mejor que nadie."
+    "5a3b96fd486b": {
+      "resumen": "La aclamada obra teatral 'Las gratitudes' vuelve a subirse al escenario del Picadero."
     },
-    "d12eb5ce283c": {
-      "resumen": "Las sillas de comedor quedan atrás: la tendencia de 2027 propone muebles que ahorran espacio y suman guardado."
-    },
-    "784bcd897118": {
-      "resumen": "La bailarina Marianela Núñez fue distinguida por el Teatro Colón con el Diploma de Honor en reconocimiento a su destacada trayectoria internacional."
-    },
-    "a1a04cbe80a0": {
-      "resumen": "La cantante Julia Zenko cuenta cómo sigue su agenda de shows y qué nuevos proyectos de teatro tiene en marcha."
+    "08e61cb9ef63": {
+      "resumen": "Una selección de restaurantes porteños para celebrar la llegada de 2027 con una cena especial."
     },
     "03645123b8ca": {
       "resumen": "Un repaso por nueve restaurantes porteños con sus precios para cenar y recibir el Año Nuevo."
     },
+    "09be9c4a65e0": {
+      "resumen": "El Destape armó una guía de restaurantes porteños con menús y precios para festejar la llegada de 2027."
+    },
     "3518f700ad68": {
       "resumen": "Una guía de planes para este fin de semana en la Provincia, entre pan dulce, gauchos y carreras nocturnas."
+    },
+    "ced72493947f": {
+      "resumen": "El Destape propone cinco planes para disfrutar en la Ciudad antes de que termine 2026, en el último fin de semana del año."
+    },
+    "b572f93dc1ff": {
+      "resumen": "Página|12 repasa la agenda cultural de la provincia de Buenos Aires, con propuestas para disfrutar en estos días."
     }
   }
 }
