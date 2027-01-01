@@ -1,17 +1,19 @@
 {
-  "generated_at": "2027-01-01T10:15:00Z",
+  "generated_at": "2027-01-01T22:09:29Z",
   "summaries": {
-    "d626b1f2f382": {
-      "resumen": "Perfil publicado en OncLive sobre un referente del manejo del dolor que impulsó a los cuidados paliativos a convertirse en un movimiento global dentro de la medicina. Vale la pena leerlo porque repasa cómo se fue consolidando esta disciplina, clave para el control de síntomas en pacientes con cáncer avanzado.",
+    "e77d8e64b055": {
+      "resumen": "Perfil de OncLive sobre un médico oriundo de Mississippi que fue clave para darle rigor metodológico a los ensayos clínicos en oncología ginecológica. Vale la pena leerlo porque repasa cómo se profesionalizó el diseño de estudios en un área donde la evidencia sólida tardó en consolidarse.",
       "destacado": false
     },
-    "9985346b9a11": {
-      "resumen": "Perfil de OncLive sobre una oncóloga e investigadora que redefinió el mapa del cáncer de mama a partir de su trabajo científico. Interesa porque repasa los hallazgos que cambiaron la forma de clasificar y entender esta enfermedad.",
-      "destacado": false
+    "6dd40d698e83": {
+      "resumen": "Artículo de OncLive que presenta datos de la vida real (fuera de ensayos clínicos controlados) sobre el uso de terapia CAR-T (células T con receptor de antígeno quimérico) en linfoma folicular. Interesa porque los resultados en la práctica habitual no siempre replican los de los ensayos pivotales, y esta enfermedad es una de las indicaciones más nuevas para este tipo de terapia.",
+      "destacado": false,
+      "analisis": "Diseño: Estudio de datos de vida real (probablemente retrospectivo, de registro o cohorte multicéntrico) sobre el uso de terapia CAR-T en la práctica clínica habitual; el título no detalla aleatorización, cegamiento ni número de centros o pacientes.\nPoblación: Pacientes con linfoma folicular tratados con terapia CAR-T (células T con receptor de antígeno quimérico) fuera del contexto de un ensayo clínico controlado.\nIntervención: Terapia CAR-T dirigida a antígenos de células B (habitualmente CD19), sin comparador definido al tratarse de una serie de vida real.\nResultados: No se dispone de cifras de respuesta, supervivencia libre de progresión ni supervivencia global por no haber podido acceder al artículo completo.\nLimitaciones: Los estudios de vida real suelen incluir poblaciones más heterogéneas y con más comorbilidades que los ensayos pivotales, lo que dificulta la comparación directa; además, al ser retrospectivos, pueden tener sesgos de selección y datos incompletos.\nMensaje: Los datos de vida real son claves para saber si los resultados de los ensayos pivotales de CAR-T se sostienen en la práctica diaria, fuera de los pacientes seleccionados para participar en estudios controlados.\nNota: análisis sin acceso al abstract."
     },
-    "8901c0bce0f6": {
-      "resumen": "Artículo de OncLive que repasa los criterios para elegir el tratamiento de primera línea en cáncer de pulmón de células no pequeñas (NSCLC, por su sigla en inglés) con mutación del gen HER2 (receptor 2 del factor de crecimiento epidérmico humano). Vale la pena mirarlo porque HER2 es un blanco terapéutico cada vez más relevante en este tumor, con nuevas drogas dirigidas disponibles.",
-      "destacado": false
+    "095282fb0f51": {
+      "resumen": "Artículo de OncLive sobre ensayos clínicos guiados por enfermedad residual mínima (ERM, conocida también por su sigla en inglés MRD) que buscan definir la duración óptima del tratamiento perioperatorio con pembrolizumab (un inhibidor de PD-1, la proteína de muerte celular programada 1). Vale la pena mirarlo porque ajustar la duración del tratamiento según biomarcadores podría evitar exposición innecesaria a toxicidad.",
+      "destacado": false,
+      "analisis": "Diseño: Artículo que discute el diseño de ensayos clínicos guiados por enfermedad residual mínima (ERM); no se trata de un estudio primario con resultados propios, sino de una discusión sobre cómo estructurar esos ensayos, sin detalle de aleatorización, cegamiento ni tamaño muestral.\nPoblación: Pacientes oncológicos candidatos a tratamiento perioperatorio (antes y después de la cirugía) con inmunoterapia.\nIntervención: Duración variable del tratamiento perioperatorio con pembrolizumab (inhibidor de PD-1), ajustada según el resultado de la enfermedad residual mínima, frente a esquemas de duración fija.\nResultados: No se dispone de cifras de eficacia o seguridad, por tratarse de una discusión conceptual sin acceso al artículo completo.\nLimitaciones: La enfermedad residual mínima todavía no está validada como biomarcador para guiar decisiones de tratamiento en todos los tumores, y su estandarización entre laboratorios sigue siendo un desafío.\nMensaje: Plantea un cambio de paradigma hacia tratamientos perioperatorios \"a medida\", guiados por biomarcadores, en lugar de duraciones fijas iguales para todos los pacientes.\nNota: análisis sin acceso al abstract."
     },
     "316d04e57694": {
       "resumen": "El doctor Nirav Shah comenta en The ASCO Post sobre una terapia CAR-T (células T con receptor de antígeno quimérico) en tándem, dirigida simultáneamente contra CD20 y CD19, para el linfoma de células del manto (LCM) recaída o refractario. Interesa porque busca superar la resistencia que aparece con las terapias CAR-T dirigidas a un solo antígeno.",
@@ -47,44 +49,44 @@
       "destacado": true,
       "analisis": "Diseño: Seguimiento a seis años del ensayo clínico aleatorizado, doble ciego, de fase III JUPITER-02, publicado en el Journal of Clinical Oncology (JCO); el título no detalla aquí el número de centros ni de pacientes del estudio original.\nPoblación: Pacientes con carcinoma nasofaríngeo recurrente o metastásico, en primera línea de tratamiento.\nIntervención: Toripalimab (inhibidor de PD-1, la proteína de muerte celular programada 1) combinado con quimioterapia, comparado contra placebo más quimioterapia.\nResultados: No se dispone de las cifras actualizadas de supervivencia global ni libre de progresión a seis años, ni de los datos de calidad de vida, por no haber podido acceder al abstract (host de PubMed no disponible en esta sesión).\nLimitaciones: Sin el artículo completo no puede evaluarse la tasa de seguimiento completo a seis años, la pérdida de pacientes durante el seguimiento ni la significancia estadística de las diferencias reportadas.\nMensaje: Si confirma el beneficio de supervivencia a largo plazo observado en el análisis inicial de JUPITER-02, consolidaría a toripalimab más quimioterapia como estándar de primera línea en esta enfermedad, con el valor adicional de datos de calidad de vida a largo plazo.\nNota: análisis sin acceso al abstract."
     },
-    "fffff71a38a6": {
-      "resumen": "Un repaso por la colección otoño 1999 de prêt-à-porter de Ralph Lauren."
+    "9d2ae2380fc5": {
+      "resumen": "Vogue repasa el desfile de prêt-à-porter primavera 1999 de Chanel, un clásico de sus archivos."
     },
     "6f111bf669cb": {
       "resumen": "Vogue repasa el desfile de prêt-à-porter de Balenciaga del otoño 1999, un clásico de sus archivos."
     },
-    "5e5ce2e61947": {
-      "resumen": "Las especialistas en moda comparten sus tips para combinar mocasines y zapatos clásicos con estilo durante este 2027."
+    "62b3d6c3b5c2": {
+      "resumen": "Juliana Awada posiciona los bolsos de rafia como el accesorio imprescindible de este verano."
     },
-    "4c0a998abaeb": {
-      "resumen": "Un repaso de las tendencias que se vienen para enero y consejos para sumarlas al placard con elegancia."
+    "3037265ab53c": {
+      "resumen": "Un repaso de las tendencias y modas que quedan atrás de cara al 2027."
     },
-    "1f47a9d58557": {
-      "resumen": "Una selección de looks con las tendencias que van a marcar el 2027, ideales para no quedarse sin opciones este enero."
+    "b2b54b4b2ce2": {
+      "resumen": "Valentina Barbier, hija de Juliana Awada, se luce con sus looks de verano en Punta del Este."
     },
-    "7735a6522ece": {
-      "resumen": "Desde la reina Máxima Zorreguieta hasta Pampita, un repaso de los looks que marcan tendencia esta temporada en Punta del Este."
+    "18a3c0d1953a": {
+      "resumen": "Estilistas anticipan cuáles van a ser los cortes de pelo tendencia para 2027."
     },
-    "0db8a68b8fb4": {
-      "resumen": "Todos los detalles del vestido que eligió Cristina Pedroche para conducir las Campanadas de fin de año en España."
+    "f0a7a7f7fc8e": {
+      "resumen": "Por qué mantener una actitud positiva ante la vida puede mejorar el bienestar, según Vogue España."
     },
-    "b6238fcd77f3": {
-      "resumen": "El histórico hotel The Shelborne de Miami se renueva para poner en valor su arquitectura Art Decó."
+    "a1853fe32c31": {
+      "resumen": "David Méndez Alonso, de Outsiders Division, reflexiona sobre cómo el uso del color se volvió casi un gesto activista en la moda actual."
     },
-    "a624f0000316": {
-      "resumen": "La Ciudad de Buenos Aires condecoró a Marianela Núñez, una de las mejores bailarinas del mundo, formada en el Teatro Colón."
+    "f610b8962782": {
+      "resumen": "Una guía de recitales y festivales de enero para quienes se quedan en Buenos Aires."
     },
-    "0d02774275a7": {
-      "resumen": "Qué supermercados, restaurantes y shoppings van a abrir el 1° de enero de 2027."
+    "a70788941a17": {
+      "resumen": "Claudio O'Connor presentará su show Antípodas en Vorterix el 20 de febrero, con DarloTodo como invitado."
     },
-    "777e60646d71": {
-      "resumen": "Harry Potter debuta en el teatro porteño: fechas de la obra, precios de las entradas y cómo sumarse al elenco."
+    "9283c60ae9e0": {
+      "resumen": "Una agenda de planes para el fin de semana del 1 al 3 de enero en Buenos Aires y la costa."
     },
-    "6260e4979046": {
-      "resumen": "Un repaso por el variado año de Maxi Leffe, entre los Backstreet Boys, el teatro de revista y un viaje imaginario."
+    "a78de8cc79bb": {
+      "resumen": "Propuestas de recitales, teatro, cine y muestras para el primer fin de semana del año en Buenos Aires y los centros turísticos."
     },
-    "56928e4bf781": {
-      "resumen": "Ocho propuestas sin costo para disfrutar en la Ciudad de Buenos Aires el fin de semana del 2 y 3 de enero."
+    "fcc1c953c973": {
+      "resumen": "Desde la Fiesta del Choripán hasta la bajada de Reyes: planes para el fin de semana largo en Buenos Aires."
     },
     "a313bc1c3ad6": {
       "resumen": "Una guía de los supermercados, shoppings y restaurantes que abren este viernes 1° de enero."
@@ -92,14 +94,8 @@
     "47027604799a": {
       "resumen": "Una selección de restaurantes porteños abiertos este 1° de enero para celebrar el Año Nuevo."
     },
-    "e10a7f860b32": {
-      "resumen": "Ocho propuestas para aprovechar el primer fin de semana del año en la Ciudad de Buenos Aires."
-    },
-    "a1a04cbe80a0": {
-      "resumen": "La cantante Julia Zenko cuenta los shows y proyectos teatrales que tiene por delante."
-    },
-    "5c354faaebfa": {
-      "resumen": "Una agenda de actividades de la cultura LGBTIQ para disfrutar este fin de semana en Buenos Aires."
+    "9e120e13298b": {
+      "resumen": "Buenos Aires quedó entre las 10 ciudades más amigables del mundo para visitar en 2027, según un ranking internacional."
     }
   }
 }
