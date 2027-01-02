@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T22:09:29Z",
+  "generated_at": "2027-01-02T10:09:00Z",
   "summaries": {
     "e77d8e64b055": {
       "resumen": "Perfil de OncLive sobre un médico oriundo de Mississippi que fue clave para darle rigor metodológico a los ensayos clínicos en oncología ginecológica. Vale la pena leerlo porque repasa cómo se profesionalizó el diseño de estudios en un área donde la evidencia sólida tardó en consolidarse.",
@@ -9,11 +9,6 @@
       "resumen": "Artículo de OncLive que presenta datos de la vida real (fuera de ensayos clínicos controlados) sobre el uso de terapia CAR-T (células T con receptor de antígeno quimérico) en linfoma folicular. Interesa porque los resultados en la práctica habitual no siempre replican los de los ensayos pivotales, y esta enfermedad es una de las indicaciones más nuevas para este tipo de terapia.",
       "destacado": false,
       "analisis": "Diseño: Estudio de datos de vida real (probablemente retrospectivo, de registro o cohorte multicéntrico) sobre el uso de terapia CAR-T en la práctica clínica habitual; el título no detalla aleatorización, cegamiento ni número de centros o pacientes.\nPoblación: Pacientes con linfoma folicular tratados con terapia CAR-T (células T con receptor de antígeno quimérico) fuera del contexto de un ensayo clínico controlado.\nIntervención: Terapia CAR-T dirigida a antígenos de células B (habitualmente CD19), sin comparador definido al tratarse de una serie de vida real.\nResultados: No se dispone de cifras de respuesta, supervivencia libre de progresión ni supervivencia global por no haber podido acceder al artículo completo.\nLimitaciones: Los estudios de vida real suelen incluir poblaciones más heterogéneas y con más comorbilidades que los ensayos pivotales, lo que dificulta la comparación directa; además, al ser retrospectivos, pueden tener sesgos de selección y datos incompletos.\nMensaje: Los datos de vida real son claves para saber si los resultados de los ensayos pivotales de CAR-T se sostienen en la práctica diaria, fuera de los pacientes seleccionados para participar en estudios controlados.\nNota: análisis sin acceso al abstract."
-    },
-    "095282fb0f51": {
-      "resumen": "Artículo de OncLive sobre ensayos clínicos guiados por enfermedad residual mínima (ERM, conocida también por su sigla en inglés MRD) que buscan definir la duración óptima del tratamiento perioperatorio con pembrolizumab (un inhibidor de PD-1, la proteína de muerte celular programada 1). Vale la pena mirarlo porque ajustar la duración del tratamiento según biomarcadores podría evitar exposición innecesaria a toxicidad.",
-      "destacado": false,
-      "analisis": "Diseño: Artículo que discute el diseño de ensayos clínicos guiados por enfermedad residual mínima (ERM); no se trata de un estudio primario con resultados propios, sino de una discusión sobre cómo estructurar esos ensayos, sin detalle de aleatorización, cegamiento ni tamaño muestral.\nPoblación: Pacientes oncológicos candidatos a tratamiento perioperatorio (antes y después de la cirugía) con inmunoterapia.\nIntervención: Duración variable del tratamiento perioperatorio con pembrolizumab (inhibidor de PD-1), ajustada según el resultado de la enfermedad residual mínima, frente a esquemas de duración fija.\nResultados: No se dispone de cifras de eficacia o seguridad, por tratarse de una discusión conceptual sin acceso al artículo completo.\nLimitaciones: La enfermedad residual mínima todavía no está validada como biomarcador para guiar decisiones de tratamiento en todos los tumores, y su estandarización entre laboratorios sigue siendo un desafío.\nMensaje: Plantea un cambio de paradigma hacia tratamientos perioperatorios \"a medida\", guiados por biomarcadores, en lugar de duraciones fijas iguales para todos los pacientes.\nNota: análisis sin acceso al abstract."
     },
     "316d04e57694": {
       "resumen": "El doctor Nirav Shah comenta en The ASCO Post sobre una terapia CAR-T (células T con receptor de antígeno quimérico) en tándem, dirigida simultáneamente contra CD20 y CD19, para el linfoma de células del manto (LCM) recaída o refractario. Interesa porque busca superar la resistencia que aparece con las terapias CAR-T dirigidas a un solo antígeno.",
@@ -55,38 +50,14 @@
     "6f111bf669cb": {
       "resumen": "Vogue repasa el desfile de prêt-à-porter de Balenciaga del otoño 1999, un clásico de sus archivos."
     },
-    "62b3d6c3b5c2": {
-      "resumen": "Juliana Awada posiciona los bolsos de rafia como el accesorio imprescindible de este verano."
-    },
-    "3037265ab53c": {
-      "resumen": "Un repaso de las tendencias y modas que quedan atrás de cara al 2027."
-    },
-    "b2b54b4b2ce2": {
-      "resumen": "Valentina Barbier, hija de Juliana Awada, se luce con sus looks de verano en Punta del Este."
-    },
-    "18a3c0d1953a": {
-      "resumen": "Estilistas anticipan cuáles van a ser los cortes de pelo tendencia para 2027."
-    },
-    "f0a7a7f7fc8e": {
-      "resumen": "Por qué mantener una actitud positiva ante la vida puede mejorar el bienestar, según Vogue España."
-    },
-    "a1853fe32c31": {
-      "resumen": "David Méndez Alonso, de Outsiders Division, reflexiona sobre cómo el uso del color se volvió casi un gesto activista en la moda actual."
-    },
     "f610b8962782": {
       "resumen": "Una guía de recitales y festivales de enero para quienes se quedan en Buenos Aires."
-    },
-    "a70788941a17": {
-      "resumen": "Claudio O'Connor presentará su show Antípodas en Vorterix el 20 de febrero, con DarloTodo como invitado."
     },
     "9283c60ae9e0": {
       "resumen": "Una agenda de planes para el fin de semana del 1 al 3 de enero en Buenos Aires y la costa."
     },
     "a78de8cc79bb": {
       "resumen": "Propuestas de recitales, teatro, cine y muestras para el primer fin de semana del año en Buenos Aires y los centros turísticos."
-    },
-    "fcc1c953c973": {
-      "resumen": "Desde la Fiesta del Choripán hasta la bajada de Reyes: planes para el fin de semana largo en Buenos Aires."
     },
     "a313bc1c3ad6": {
       "resumen": "Una guía de los supermercados, shoppings y restaurantes que abren este viernes 1° de enero."
@@ -96,6 +67,40 @@
     },
     "9e120e13298b": {
       "resumen": "Buenos Aires quedó entre las 10 ciudades más amigables del mundo para visitar en 2027, según un ranking internacional."
+    },
+    "b54047882f8e": {
+      "resumen": "Artículo de OncLive que resume los puntos clave para oncólogos de la comunidad sobre el manejo del cáncer de pulmón de células no pequeñas con mutación en el EGFR (receptor del factor de crecimiento epidérmico). Vale la pena mirarlo porque condensa recomendaciones prácticas para el día a día fuera de los centros académicos.",
+      "destacado": false
+    },
+    "97afc9fddb88": {
+      "resumen": "Un repaso de las modas virales que marcaron 2026 en San Pedro, del furor therian a las batallas de \"farmear aura\" entre los más jóvenes."
+    },
+    "36a45023dc0f": {
+      "resumen": "Las tendencias de peinado que se impondrán en 2027, según las proyecciones de belleza."
+    },
+    "37a5e9a99eb2": {
+      "resumen": "Skechers se adelanta a las rebajas con cinco modelos de zapatillas para caminar, abrigadas y alineadas con las tendencias de 2027."
+    },
+    "d40977488cd9": {
+      "resumen": "El scarf dressing se impone este verano: cómo convertir un simple pañuelo en la pieza protagonista del look."
+    },
+    "827fcc93d7d6": {
+      "resumen": "Cinco modelos de zapatillas blancas de los años 90 vuelven a ser furor en enero de 2027."
+    },
+    "ddabd4f5b9f0": {
+      "resumen": "El horóscopo del primer día del año, signo por signo."
+    },
+    "827487d4f084": {
+      "resumen": "Ocho planes gratuitos para disfrutar en la Ciudad de Buenos Aires el fin de semana del 2 y 3 de enero."
+    },
+    "f54bd9cc83bd": {
+      "resumen": "Una historia sobre cómo se transportaba hielo en barco desde Inglaterra y se almacenaba hasta 1.000 toneladas bajo el Teatro Colón para fabricar helado en Buenos Aires hace 170 años."
+    },
+    "0a2f8af06b98": {
+      "resumen": "Una guía de festivales, teatro, música y muestras de arte para disfrutar durante enero."
+    },
+    "e4c35e55a83a": {
+      "resumen": "Planes para el fin de semana largo en Buenos Aires, de la Fiesta del Choripán a los festejos por la bajada de Reyes."
     }
   }
 }
